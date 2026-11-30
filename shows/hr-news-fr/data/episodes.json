@@ -956,5 +956,184 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Budget de la Sécu sans compromis, SMIC relevé au premier décembre",
+    "summary": "La commission mixte paritaire a échoué sur le budget de la sécurité sociale 2027, qui repart en nouvelle lecture à l'Assemblée, pendant que le SMIC est relevé au premier décembre. Au programme aussi : une décision de la Cour de cassation sur le harcèlement moral, l'IA en recrutement, l'assurance chômage, le CPF et la transparence salariale.",
+    "headlines": [
+      "Budget de la Sécu sans compromis et SMIC relevé",
+      "Le harcèlement moral jugé sur les méthodes managériales",
+      "Les demandeurs d'emploi et le reste à charge du CPF"
+    ],
+    "themes": [
+      "Paie et cotisations",
+      "Droit du travail",
+      "IA et travail",
+      "Emploi et retraite",
+      "Formation",
+      "Europe"
+    ],
+    "topics": [
+      "PLFSS 2027",
+      "SMIC",
+      "Harcèlement moral",
+      "Licenciement nul",
+      "Obligation de prévention",
+      "Règlement européen sur l'IA",
+      "Recrutement et IA",
+      "Assurance chômage",
+      "Rupture conventionnelle",
+      "Compte personnel de formation",
+      "Transparence salariale"
+    ],
+    "sources": [
+      {
+        "title": "Assemblée nationale : Projet de loi de financement de la sécurité sociale pour 2027, dossier législatif",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
+        "primary": true
+      },
+      {
+        "title": "Public Sénat : Budget 2027 de la Sécurité sociale, députés et sénateurs échouent à trouver un compromis",
+        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs",
+        "primary": false
+      },
+      {
+        "title": "NosParlementaires : Calendrier du PLFSS 2027",
+        "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date",
+        "primary": false
+      },
+      {
+        "title": "Previssima : Budget de la Sécurité sociale 2027, les retraites au cœur des désaccords",
+        "url": "https://www.previssima.fr/actualite/budget-de-la-securite-sociale-2027-les-retraites-au-cur-des-desaccords-parlementaires.html",
+        "primary": false
+      },
+      {
+        "title": "Légifrance : Journal officiel du 26 novembre 2026, n° 0276",
+        "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/11/26/0276",
+        "primary": true
+      },
+      {
+        "title": "Hassan Kohen Avocats : Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du SMIC",
+        "url": "https://kohenavocats.com/journal-officiel/textes/decret-n-2026-1082-du-25-novembre-2026-portant-relevement-du-salaire-minimum-de-croissance/",
+        "primary": false
+      },
+      {
+        "title": "Hassan Kohen Avocats : Journal officiel du jeudi 26 novembre 2026",
+        "url": "https://kohenavocats.com/journal-officiel/26-novembre-2026/",
+        "primary": false
+      },
+      {
+        "title": "Smartlawyer : Cour de cassation, chambre sociale, 25 novembre 2026",
+        "url": "https://smartlawyer.ai/jurisprudence/cour-de-cassation/chambre-sociale/2026-11-25/25-11-038&gsessionid=1MFHWXgG6Un3v4-pYISTGvFSxx_cRGpmgRqnR3e_Fk_u3Aejv8sXmQ",
+        "primary": false
+      },
+      {
+        "title": "Juriotech : Omnibus IA, ce que le règlement 2026/1744 change au calendrier",
+        "url": "https://juriotech.com/articles/omnibus-ia-calendrier-reglement-ia",
+        "primary": false
+      },
+      {
+        "title": "Journal du Net : Le RIA et Digital Omnibus, un report qui n'exonère personne",
+        "url": "https://www.journaldunet.com/intelligence-artificielle/1554507-le-ria-et-digital-omnibus-un-report-qui-n-exonere-personne/",
+        "primary": false
+      },
+      {
+        "title": "Données personnelles : Omnibus IA, le nouveau calendrier de l'AI Act",
+        "url": "https://www.donneespersonnelles.fr/omnibus-numerique-ia",
+        "primary": false
+      },
+      {
+        "title": "Unedic : Les entrées à l'Assurance chômage au 2e trimestre 2026",
+        "url": "https://www.unedic.org/publications/les-entrees-a-lassurance-chomage-au-2e-trimestre-2026",
+        "primary": true
+      },
+      {
+        "title": "Unedic : Le montant d'indemnisation chômage au 2e trimestre 2026",
+        "url": "https://www.unedic.org/publications/le-montant-dindemnisation-chomage-au-2e-trimestre-2026",
+        "primary": true
+      },
+      {
+        "title": "Mon Pôle Formation : Reste à charge CPF des demandeurs d'emploi, ce que vote le Sénat",
+        "url": "https://monpoleformation.fr/reste-a-charge-cpf-demandeur-emploi/",
+        "primary": false
+      },
+      {
+        "title": "CP Formation : La Cour des comptes chiffre un ticket modérateur à 200 euros",
+        "url": "https://cpformation.com/cpf-la-cour-des-comptes-chiffre-un-ticket-moderateur-a-200-e-un-autre-mecanisme-que-larticle-89/",
+        "primary": false
+      },
+      {
+        "title": "Parthena : Transparence salariale, feuille de route des DRH",
+        "url": "https://www.parthena.com/fr/blog/transparence-salariale/",
+        "primary": false
+      },
+      {
+        "title": "Momento : Transparence des salaires, ce qui change pour vos recrutements en 2027",
+        "url": "https://momentofr.com/guide-transparence-salaires",
+        "primary": false
+      },
+      {
+        "title": "Épilogue : Transparence salariale, où en est-on ?",
+        "url": "https://www.epilogue.legal/actualites/transparence-salariale-ou-en-est-on/",
+        "primary": false
+      },
+      {
+        "title": "Insee : Au troisième trimestre 2026, l'emploi salarié est stable sur le trimestre et en recul sur un an",
+        "url": "https://www.insee.fr/fr/statistiques/9164251",
+        "primary": true
+      }
+    ],
+    "published_at": "2026-11-30T04:20:37+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#hr-news-fr-2026-11-30",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/hr-news-fr-2026-11-30/hr-news-fr-2026-11-30.mp3",
+    "audio_bytes": 8687011,
+    "duration_seconds": 542.9551020408163,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 18.0,
+        "title": "Sujet de la semaine : Budget de la Sécu sans compromis et SMIC relevé"
+      },
+      {
+        "start": 181.6,
+        "title": "Droit du travail : Harcèlement moral"
+      },
+      {
+        "start": 247.6,
+        "title": "IA et travail : Règlement européen sur l'IA"
+      },
+      {
+        "start": 295.1,
+        "title": "Emploi et retraite : Assurance chômage"
+      },
+      {
+        "start": 336.9,
+        "title": "Formation : Compte personnel de formation"
+      },
+      {
+        "start": 390.7,
+        "title": "Europe : Transparence salariale"
+      },
+      {
+        "start": 442.1,
+        "title": "Retour sur un dossier"
+      },
+      {
+        "start": 464.8,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 478.9,
+        "title": "À surveiller"
+      },
+      {
+        "start": 525.0,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]

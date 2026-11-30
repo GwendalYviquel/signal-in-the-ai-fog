@@ -420,5 +420,46 @@
    "limit": 127282,
    "reset": "2026-11-30"
   }
+ },
+ {
+  "time": "2026-11-30T03:30:08+00:00",
+  "mode": "publish",
+  "outcome": "ok",
+  "run_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/actions/runs/46344841331",
+  "claude": {
+   "model": "claude-sonnet-5-5",
+   "input_tokens": 58,
+   "output_tokens": 58687,
+   "cache_creation_input_tokens": 152601,
+   "cache_read_input_tokens": 1597589,
+   "web_search_requests": 15,
+   "api_calls": 3,
+   "factcheck": {
+    "model": "claude-haiku-5-5",
+    "input_tokens": 204510,
+    "output_tokens": 12844,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "web_search_requests": 0,
+    "api_calls": 14
+   },
+   "corrections": {
+    "model": "claude-haiku-5-5",
+    "input_tokens": 12906,
+    "output_tokens": 8005,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "web_search_requests": 0,
+    "api_calls": 1
+   },
+   "usd": 1.4702
+  },
+  "elevenlabs_characters": 9068,
+  "note": "voice check 6 + episode 9062 characters",
+  "elevenlabs_credits": {
+   "left": 45418,
+   "limit": 127282,
+   "reset": "2026-11-30"
+  }
  }
 ]

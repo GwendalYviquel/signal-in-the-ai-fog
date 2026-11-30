@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Ouverture"
+  },
+  {
+   "startTime": 18.0,
+   "title": "Sujet de la semaine : Budget de la S\u00e9cu sans compromis et SMIC relev\u00e9"
+  },
+  {
+   "startTime": 181.6,
+   "title": "Droit du travail : Harc\u00e8lement moral"
+  },
+  {
+   "startTime": 247.6,
+   "title": "IA et travail : R\u00e8glement europ\u00e9en sur l'IA"
+  },
+  {
+   "startTime": 295.1,
+   "title": "Emploi et retraite : Assurance ch\u00f4mage"
+  },
+  {
+   "startTime": 336.9,
+   "title": "Formation : Compte personnel de formation"
+  },
+  {
+   "startTime": 390.7,
+   "title": "Europe : Transparence salariale"
+  },
+  {
+   "startTime": 442.1,
+   "title": "Retour sur un dossier"
+  },
+  {
+   "startTime": 464.8,
+   "title": "Chiffre de la semaine"
+  },
+  {
+   "startTime": 478.9,
+   "title": "\u00c0 surveiller"
+  },
+  {
+   "startTime": 525.0,
+   "title": "Question pour votre \u00e9quipe"
+  }
+ ]
+}
