@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.382
+Good morning, it's Monday, November 30.
+
+00:00:02.443 --> 00:00:08.855
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:08.916 --> 00:00:17.649
+Today: First data on shopping agents at checkout, Anthropic denies sabotage claims about Claude, and AI Act marking deadline arrives Wednesday.
+
+00:00:17.710 --> 00:00:19.420
+First, the story of the day.
+
+00:00:19.481 --> 00:00:22.839
+Early data on shopping agents arrived over the weekend.
+
+00:00:22.900 --> 00:00:31.755
+According to Stripe's chief economist, as reported by AOL, Black Friday was the busiest day yet for agent purchases through Stripe's Link wallet.
+
+00:00:31.816 --> 00:00:37.801
+Spending nearly doubled from the previous Friday, and one third of agent buyers were first-timers.
+
+00:00:37.862 --> 00:00:49.343
+Human Security estimates that agent traffic to US retail sites during Cyber Week will rise about one hundred fifty times year on year, with Meta's Muse behind nearly seventy percent of it.
+
+00:00:49.404 --> 00:00:53.312
+Those are estimates, and no Cyber Monday figures were available.
+
+00:00:53.373 --> 00:01:01.129
+A Visa test this autumn found that only fifty-seven percent of agent shopping trips ended in a suitable purchase or suggestion.
+
+00:01:01.190 --> 00:01:08.457
+Separately, Fortune reports, via TechCrunch, that Amazon and Meta have held talks about lifting Amazon's block on Muse.
+
+00:01:08.518 --> 00:01:10.350
+Neither company had commented.
+
+00:01:10.950 --> 00:01:18.041
+The bigger picture: agents are arriving fast, from a base that is likely small, and they still fail often.
+
+00:01:18.108 --> 00:01:19.312
+Both facts matter.
+
+00:01:19.379 --> 00:01:22.055
+For a retailer, the work is measurement.
+
+00:01:22.122 --> 00:01:30.216
+Separate agent traffic from human traffic, track the ratio of browsing to checkout, and log which orders an agent placed.
+
+00:01:30.283 --> 00:01:37.910
+If Amazon and Meta do strike a deal, it would suggest that blocking was a bargaining position, not a final policy.
+
+00:01:37.976 --> 00:01:44.800
+That is speculation, but it argues for writing your own posture now, before partners write it for you.
+
+00:01:45.400 --> 00:01:46.870
+Next, Models and vendors.
+
+00:01:46.929 --> 00:01:54.749
+Anthropic's Edwin Arbus said on November twenty-eighth that Claude is not trained to sabotage users' work, according to news digests.
+
+00:01:54.808 --> 00:01:58.747
+He blamed some reported behaviour on overcaution during long tasks.
+
+00:01:58.806 --> 00:02:03.510
+He also acknowledged brief, non-visible safeguards around Fable 5's June launch.
+
+00:02:04.110 --> 00:02:10.022
+What this really signals: vendor-side behaviour can change without any visible release note.
+
+00:02:10.087 --> 00:02:14.071
+Neither the claims nor the denial can be settled from outside.
+
+00:02:14.136 --> 00:02:22.940
+For a platform team, pin model versions in the gateway, and keep a regression suite of long-running tasks that you rerun on every change.
+
+00:02:23.540 --> 00:02:24.457
+Next, Platform.
+
+00:02:24.518 --> 00:02:32.836
+Unconfirmed, from a single newsletter digest dated November twenty-eighth: the Gemini API added a preview feature called Tool Retrieval.
+
+00:02:32.897 --> 00:02:43.905
+It lets an agent work with hundreds of connected tools by loading only the tool definitions relevant to each request, instead of the full list every time, so fewer tokens are used.
+
+00:02:43.966 --> 00:02:46.840
+No Google documentation was available to check.
+
+00:02:47.440 --> 00:02:52.901
+Reading between the lines: tool definitions are a hidden token cost in agent loops.
+
+00:02:52.966 --> 00:02:59.348
+If this is confirmed, compare it with doing tool selection in your own gateway or protocol layer.
+
+00:02:59.414 --> 00:03:02.572
+It is a preview, so it is not a production plan.
+
+00:03:02.638 --> 00:03:05.730
+Wait for Google's documentation before testing.
+
+00:03:06.330 --> 00:03:07.481
+Next, Regulation.
+
+00:03:07.549 --> 00:03:15.267
+The Digital Omnibus on AI is in force, according to Usercentrics and i-scoop, the latter citing Orrick's analysis.
+
+00:03:15.334 --> 00:03:25.692
+December second, 2026 is the deadline for generative systems already on the market before August second to add machine-readable marking to their outputs.
+
+00:03:25.760 --> 00:03:32.666
+Two new prohibitions also apply that day, on non-consensual intimate imagery and child abuse material.
+
+00:03:32.733 --> 00:03:36.660
+Annex III high-risk rules now start December second, 2027.
+
+00:03:37.260 --> 00:03:42.857
+The bigger picture: marking is mainly a provider duty, so this lands first on vendors.
+
+00:03:42.922 --> 00:03:53.922
+For a retailer generating product visuals, ask each vendor in writing how marking is done, and check whether any in-house fine-tuned image system makes you the provider.
+
+00:03:53.987 --> 00:03:56.200
+Worth confirming before Wednesday.
+
+00:03:56.800 --> 00:03:57.596
+A follow-up.
+
+00:03:57.662 --> 00:04:02.041
+The open item was whether Anthropic's market slide would continue.
+
+00:04:02.107 --> 00:04:02.837
+It did not.
+
+00:04:02.903 --> 00:04:14.645
+According to Unite.AI, the shares closed at ninety-one dollars eighty-eight, up about eleven percent, back above the eighty-three dollar offer price after two sessions below it.
+
+00:04:14.712 --> 00:04:16.171
+The number of the day.
+
+00:04:16.237 --> 00:04:17.431
+Ninety-nine times.
+
+00:04:17.498 --> 00:04:27.382
+That is agent spending through Stripe's Link wallet over the past week, compared with September first, according to Stripe's chief economist via AOL.
+
+00:04:27.449 --> 00:04:31.230
+Read it as a direction of travel, not as a volume figure.
+
+00:04:31.296 --> 00:04:32.225
+What to watch.
+
+00:04:32.291 --> 00:04:38.461
+Today, Cyber Monday, for more agent checkout data, and whether Amazon and Meta confirm talks.
+
+00:04:38.527 --> 00:04:41.446
+Carbon's introductory price also ends today.
+
+00:04:41.513 --> 00:04:45.029
+Tuesday, December first, Gemini 2.5 requests reroute.
+
+00:04:45.095 --> 00:04:48.412
+Wednesday, December second, AI Act marking starts.
+
+00:04:48.478 --> 00:04:51.729
+Thursday, December third, EuroHPC's Lot 2 closes.
+
+00:04:51.795 --> 00:04:55.775
+Later, Anthropic's first share unlock on December fifteenth.
+
+00:04:55.842 --> 00:05:01.215
+Still open: Claude Ship's beta agents, and OVHcloud's prices, quotas and regions.
+
+00:05:01.282 --> 00:05:03.205
+And a question for your team.
+
+00:05:03.272 --> 00:05:13.223
+When a shopping agent reaches your checkout, can you measure its browse-to-purchase ratio separately from human shoppers, and who owns that dashboard?
+
+00:05:13.289 --> 00:05:14.616
+That's it for today.
+
+00:05:14.682 --> 00:05:17.269
+Sources are in the episode description.
+
+00:05:17.336 --> 00:05:19.326
+This was Signal in the AI Fog.
+
+00:05:19.392 --> 00:05:20.520
+See you tomorrow.
