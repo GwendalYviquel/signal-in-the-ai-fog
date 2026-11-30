@@ -981,5 +981,179 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Budget 2027 : le Sénat vote les recettes",
+    "summary": "Le Sénat a adopté la partie recettes du budget 2027, sans que le texte soit définitif. L'épisode revient aussi sur la surtaxe d'IS, la TVA sur la télévision payante, les petits colis, la facturation électronique et les réquisitions de la H2A.",
+    "headlines": [
+      "La partie recettes du budget 2027 votée au Sénat",
+      "Surtaxe d'IS et TVA télévision au Sénat",
+      "Des sanctions requises contre deux cabinets d'audit"
+    ],
+    "themes": [
+      "Fiscalité",
+      "E-commerce",
+      "Europe",
+      "Facturation électronique",
+      "Audit"
+    ],
+    "topics": [
+      "Projet de loi de finances 2027",
+      "Contribution exceptionnelle sur les bénéfices",
+      "Franchise des petits colis",
+      "Réforme de la facturation électronique",
+      "E-reporting",
+      "Haute autorité de l'audit",
+      "Contrôle légal des comptes"
+    ],
+    "sources": [
+      {
+        "title": "Sénat : Projet de loi de finances pour 2027",
+        "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+        "primary": true
+      },
+      {
+        "title": "CNews : La partie recettes du projet de budget de l'État pour 2027 adoptée au Sénat",
+        "url": "https://www.cnews.fr/france/2026-11-29/la-partie-recettes-du-projet-de-budget-de-letat-pour-2027-adoptee-au-senat",
+        "primary": false
+      },
+      {
+        "title": "franceinfo : Le Sénat approuve la partie recettes du budget 2027",
+        "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html",
+        "primary": false
+      },
+      {
+        "title": "Libnanews : Budget 2027, le Sénat vote les recettes et ouvre le débat sur les dépenses",
+        "url": "https://libnanews.com/budget-2027-le-senat-vote-les-recettes-et-ouvre-le-debat-sur-les-depenses/",
+        "primary": false
+      },
+      {
+        "title": "Ouest-France : Budget 2027, le Sénat adopte la partie recettes",
+        "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834",
+        "primary": false
+      },
+      {
+        "title": "Boursorama : Surtaxe sur les grandes entreprises, le Sénat valide un effort de 5 milliards d'euros dans le budget 2027",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/surtaxe-sur-les-grandes-entreprises-le-senat-valide-un-effort-de-5-milliards-d-euros-dans-le-budget-2027-6bf226b01fe926eb63ac42bbb1bf87ce",
+        "primary": false
+      },
+      {
+        "title": "Télésatellite : TVA sur la TV payante, le Sénat supprime à son tour le passage à 20 %",
+        "url": "https://www.telesatellite.com/actu/70324-tva-sur-la-tv-payante-le-senat-supprime-son-tour-le.html",
+        "primary": false
+      },
+      {
+        "title": "Télésatellite : TVA sur la TV payante, l'Assemblée supprime en séance le passage à 20 %",
+        "url": "https://www.telesatellite.com/actu/70104-tva-sur-la-tv-payante-assemblee-supprime-en-seance-le-passage.html",
+        "primary": false
+      },
+      {
+        "title": "Douane : Petits colis, ce qui change pour vos achats en ligne",
+        "url": "https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne",
+        "primary": true
+      },
+      {
+        "title": "Kohen Avocats : Taxe petit colis 2026, droit de douane 3 euros, frais de traitement 2 euros",
+        "url": "https://kohenavocats.fr/2026/11/26/taxe-petit-colis-2026-droit-douane-3-euros-frais-traitement-2-euros-qui-paie-recours/",
+        "primary": false
+      },
+      {
+        "title": "Kohen Avocats : Vinted, Leboncoin signalés au fisc, seuils DAC7 2026",
+        "url": "https://kohenavocats.com/vinted-leboncoin-ventes-ligne-fisc-redressement-seuils-contester-2026/",
+        "primary": false
+      },
+      {
+        "title": "Toute l'Europe : Petits colis importés hors UE, ce que change le droit de douane européen de 3 euros",
+        "url": "https://www.touteleurope.eu/economie-et-social/petits-colis-importes-hors-ue-ce-que-change-le-droit-de-douane-europeen-de-3-euros-sur-les-achats-de-moins-de-150-euros/",
+        "primary": false
+      },
+      {
+        "title": "Kintsugi : What is IOSS",
+        "url": "https://trykintsugi.com/blog/what-is-ioss-import-one-stop-shop",
+        "primary": false
+      },
+      {
+        "title": "LeMagIT : Facture électronique, un rodage freiné par l'interopérabilité des systèmes IT",
+        "url": "https://lemagit.fr/actualites/366655414/Facture-electronique-un-rodage-freine-par-linteroperabilite-des-systemes-IT",
+        "primary": false
+      },
+      {
+        "title": "DocuWare : Quelles sont les prochaines échéances de la facturation électronique",
+        "url": "https://start.docuware.com/fr/blog/quelles-sont-les-prochaines-echeances-de-la-facturation-electronique",
+        "primary": false
+      },
+      {
+        "title": "Compta-online : Facturation électronique, calendrier, obligations et sanctions",
+        "url": "https://www.compta-online.com/facturation-electronique-ao5562",
+        "primary": false
+      },
+      {
+        "title": "Qz : L'autorité de l'audit a demandé des sanctions dans l'affaire d'un groupe de cliniques",
+        "url": "https://fr.qz.com/autorite-audit-sanctions-deloitte-saint-honore-orpea-112826",
+        "primary": false
+      },
+      {
+        "title": "H2A : Agenda de la commission des sanctions",
+        "url": "https://h2a-france.org/commission-des-sanctions/agenda-de-la-commission-des-sanctions/",
+        "primary": true
+      },
+      {
+        "title": "Public Sénat : Budget 2027 de la Sécurité sociale, députés et sénateurs échouent à trouver un compromis",
+        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-11-30T04:10:35+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#accounting-news-fr-2026-11-30",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/accounting-news-fr-2026-11-30/accounting-news-fr-2026-11-30.mp3",
+    "audio_bytes": 7596972,
+    "duration_seconds": 474.82775510204084,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 14.7,
+        "title": "Sujet de la semaine : La partie recettes du budget 2027 votée au Sénat"
+      },
+      {
+        "start": 132.6,
+        "title": "Fiscalité : Contribution exceptionnelle sur les bénéfices"
+      },
+      {
+        "start": 194.9,
+        "title": "E-commerce : Franchise des petits colis"
+      },
+      {
+        "start": 249.0,
+        "title": "Europe : Franchise des petits colis"
+      },
+      {
+        "start": 292.6,
+        "title": "Facturation électronique : Réforme de la facturation électronique"
+      },
+      {
+        "start": 347.4,
+        "title": "Audit : Haute autorité de l'audit"
+      },
+      {
+        "start": 393.9,
+        "title": "Retour sur un dossier"
+      },
+      {
+        "start": 409.5,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 422.2,
+        "title": "À surveiller"
+      },
+      {
+        "start": 457.7,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]
