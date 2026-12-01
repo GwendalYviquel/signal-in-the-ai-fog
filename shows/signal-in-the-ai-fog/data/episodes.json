@@ -3484,5 +3484,138 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Gemini reroutes, and the AI Act marking clock",
+    "summary": "Google's Gemini API starts serving older 2.5 model names with newer models today, at the new models' prices. Also: Mistral's open multimodal embedding model, the AI Act marking deadline arriving tomorrow, and a Reuters test of a shopping agent that hit checkout dead ends. Plus a moved EuroHPC deadline.",
+    "headlines": [
+      "Gemini 2.5 calls reroute to newer models",
+      "AI Act marking deadline arrives tomorrow",
+      "Shopping agent test hits checkout dead ends"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Regulation",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Gemini",
+      "Google",
+      "AI gateways",
+      "Mistral",
+      "Open-weight models",
+      "EU AI Act",
+      "Digital Omnibus",
+      "Agentic commerce",
+      "Meta",
+      "Amazon"
+    ],
+    "sources": [
+      {
+        "title": "Google AI for Developers: Gemini deprecations",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+        "primary": true
+      },
+      {
+        "title": "HighCirc: Gemini 2.5 Pro deprecation, the 1 December reroute",
+        "url": "https://www.highcircl.com/en/blog/gemini-2-5-pro-flash-auto-route-december-2026",
+        "primary": false
+      },
+      {
+        "title": "Data Studios: Gemini API reroutes Gemini 2.5 Pro and 2.5 Flash on December 1",
+        "url": "https://www.datastudios.org/post/gemini-api-reroutes-gemini-2-5-pro-2-5-flash-december-1-3-8-flash-3-5-flash-lite",
+        "primary": false
+      },
+      {
+        "title": "Second Talent: Every Gemini AI Model Compared and Explained (Nov 2026)",
+        "url": "https://www.secondtalent.com/resources/every-gemini-ai-model-explained-compared/",
+        "primary": false
+      },
+      {
+        "title": "Pasquale Pillitteri: Mistral releases Clipstral, an open model that searches photos and video",
+        "url": "https://pasqualepillitteri.it/en/news/38052/mistral-clipstral-open-multimodal-embedding-model",
+        "primary": false
+      },
+      {
+        "title": "NIS2 Templates: AI Act 2 December 2026, marking deadline and new bans",
+        "url": "https://www.nis-2-templates.com/ai-act-december-2026-deadline/",
+        "primary": false
+      },
+      {
+        "title": "Elan1: EU AI Act on 2 December 2026, what changes",
+        "url": "https://www.elan1.ai/insights/regulation-watch/eu-ai-act-2-december-2026",
+        "primary": false
+      },
+      {
+        "title": "AI Crescent: EU AI Act compliance checklist, 2 December 2026 rules",
+        "url": "https://www.ai-crescent.com/guides/eu-ai-act-checklist",
+        "primary": false
+      },
+      {
+        "title": "Yahoo Finance (Moneywise): Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test",
+        "url": "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html",
+        "primary": false
+      },
+      {
+        "title": "bdnews24 (Reuters): Can an AI shopping assistant make Santa's job easier?",
+        "url": "https://bdnews24.com/technology/es7sd521x4",
+        "primary": false
+      },
+      {
+        "title": "Finimize: Meta's Muse is learning to shop, but retailers set the rules",
+        "url": "https://finimize.com/content/metas-muse-is-learning-to-shop-but-retailers-set-the-rules",
+        "primary": false
+      },
+      {
+        "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+        "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-01T04:06:28+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-01",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-01/episode-2026-12-01.mp3",
+    "audio_bytes": 5362653,
+    "duration_seconds": 335.1771428571429,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 18.7,
+        "title": "Story of the day: Gemini 2.5 calls reroute to newer models"
+      },
+      {
+        "start": 114.6,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 166.0,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 215.0,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 259.3,
+        "title": "Follow-up"
+      },
+      {
+        "start": 276.4,
+        "title": "Number of the day"
+      },
+      {
+        "start": 291.2,
+        "title": "What to watch"
+      },
+      {
+        "start": 316.3,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 18.7,
+   "title": "Story of the day: Gemini 2.5 calls reroute to newer models"
+  },
+  {
+   "startTime": 114.6,
+   "title": "Sovereignty and Europe: Mistral"
+  },
+  {
+   "startTime": 166.0,
+   "title": "Regulation: EU AI Act"
+  },
+  {
+   "startTime": 215.0,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 259.3,
+   "title": "Follow-up"
+  },
+  {
+   "startTime": 276.4,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 291.2,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 316.3,
+   "title": "Question for your team"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.543
+Good morning, it's Tuesday, December 1.
+
+00:00:02.608 --> 00:00:09.454
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.519 --> 00:00:18.582
+Today: Gemini 2.5 calls reroute to newer models, AI Act marking deadline arrives tomorrow, and Shopping agent test hits checkout dead ends.
+
+00:00:18.648 --> 00:00:20.473
+First, the story of the day.
+
+00:00:20.538 --> 00:00:24.646
+Google's Gemini API reroute takes effect today, December first.
+
+00:00:24.711 --> 00:00:28.754
+Requests naming gemini-2.5-pro are served by Gemini 3.8 Flash.
+
+00:00:28.819 --> 00:00:32.796
+Requests naming gemini-2.5-flash go to Gemini 3.5 Flash-Lite.
+
+00:00:32.861 --> 00:00:42.185
+Google announced both deprecations in its release notes on November second, and calls are billed at the successor's rates, not the old model's.
+
+00:00:42.250 --> 00:00:49.683
+Trackers report breaking changes in function calling, thought signatures, thinking levels and sampling parameters.
+
+00:00:49.749 --> 00:01:00.376
+They put the 3.8 Flash price at seventy-five cents per million input tokens and three dollars seventy-five per million output tokens through December thirty-first.
+
+00:01:00.442 --> 00:01:11.330
+For comparison, 2.5 Pro costs one dollar twenty-five per million input tokens and ten dollars per million output tokens, for prompts up to two hundred thousand tokens.
+
+00:01:11.396 --> 00:01:16.090
+One tracker says the 3.8 Flash price roughly doubles from January first.
+
+00:01:16.700 --> 00:01:20.044
+The read here: this is a model swap by contract.
+
+00:01:20.114 --> 00:01:26.314
+The name in your code stays the same, while the model behind it and the bill both change.
+
+00:01:26.383 --> 00:01:30.911
+Search gateways, configs and agent definitions for the old names.
+
+00:01:30.981 --> 00:01:40.107
+Log the model actually served, not only the one requested, and rerun your evaluation set on the successor, especially tool calling.
+
+00:01:40.177 --> 00:01:50.069
+Cost direction is worth watching: per token it likely falls in December for Pro callers, then rises in January if the reported doubling holds.
+
+00:01:50.139 --> 00:01:53.970
+Better to choose your own target than inherit Google's.
+
+00:01:54.570 --> 00:01:56.460
+Next, Sovereignty and Europe.
+
+00:01:56.525 --> 00:02:03.498
+On November thirtieth, Mistral announced on X a model called Mistral Multimodal Embed, nicknamed Clipstral.
+
+00:02:03.564 --> 00:02:13.209
+According to a report quoting that post, it has one point two billion parameters and embeds images, video and multilingual text in one shared space.
+
+00:02:13.274 --> 00:02:20.117
+Mistral says it released the weights, inference code and a technical report with its evaluation protocol.
+
+00:02:20.182 --> 00:02:23.180
+Mistral's own page was not available to check.
+
+00:02:23.780 --> 00:02:35.094
+Why it matters: a self-hostable embedding model for images and video fits product catalogue search and image-text quality checks, without sending assets to a third party.
+
+00:02:35.161 --> 00:02:40.485
+Worth checking: licence terms, and retrieval quality on your own product images.
+
+00:02:40.552 --> 00:02:45.410
+Compare it with your current embeddings on a sample before any migration.
+
+00:02:46.010 --> 00:02:47.094
+Next, Regulation.
+
+00:02:47.158 --> 00:02:56.026
+Tomorrow, December second, the AI Act marking duty starts for providers of generative systems placed on the EU market before August second.
+
+00:02:56.089 --> 00:02:58.641
+It comes from the Digital Omnibus on AI.
+
+00:02:58.705 --> 00:03:04.127
+Two new bans also apply, on non-consensual intimate imagery and child abuse material.
+
+00:03:04.191 --> 00:03:13.250
+Analysts say the Code of Practice expects two layers of machine-readable marking for images, audio and video, and a watermark for longer text.
+
+00:03:13.850 --> 00:03:17.400
+What this really signals: the duty falls on providers.
+
+00:03:17.466 --> 00:03:26.406
+Using a vendor's tool as delivered creates none, but building a generative feature under your own name will usually make you a provider.
+
+00:03:26.472 --> 00:03:33.111
+Ask vendors for written evidence of how they mark outputs, and list any in-house generative features.
+
+00:03:33.177 --> 00:03:34.360
+Worth doing today.
+
+00:03:34.960 --> 00:03:36.473
+Next, Retail and agents.
+
+00:03:36.536 --> 00:03:40.067
+Reuters published a test of Meta's Muse agent on Monday.
+
+00:03:40.130 --> 00:03:47.191
+Muse had a two hundred dollar budget for gifts for five made-up relatives, between November ninth and twentieth.
+
+00:03:47.254 --> 00:03:51.605
+It hit eleven checkout dead ends, and only two items arrived on time.
+
+00:03:51.668 --> 00:03:57.657
+Reuters says Amazon blocks outside agents from scanning its site, and Walmart requires sign-in.
+
+00:03:57.720 --> 00:03:59.990
+Meta disputed that Ulta blocks Muse.
+
+00:04:00.590 --> 00:04:05.835
+The bigger picture: access rules, not agent intelligence, shaped the result.
+
+00:04:05.904 --> 00:04:09.147
+Your bot rules are in effect your agent policy.
+
+00:04:09.216 --> 00:04:18.740
+Run a real agent through your own checkout, count dead ends per purchase, and verify each block, since Meta disputes at least one finding.
+
+00:04:19.340 --> 00:04:20.126
+A follow-up.
+
+00:04:20.191 --> 00:04:27.068
+The expectation was that EuroHPC's Lot 2 tender for large AI gigafactories would close on December third.
+
+00:04:27.134 --> 00:04:33.814
+According to Agence Europe and Rapporteur, EuroHPC has moved the Lot 2 deadline to December thirtieth.
+
+00:04:33.879 --> 00:04:36.302
+Lot 1 stays at February fourth, 2027.
+
+00:04:36.368 --> 00:04:37.809
+The number of the day.
+
+00:04:37.874 --> 00:04:38.791
+Eight percent.
+
+00:04:38.857 --> 00:04:49.466
+That is the share of US shoppers who use agents for purchases, per a Salesforce report cited by Reuters, against thirty-nine percent in China per Global Payments.
+
+00:04:49.532 --> 00:04:51.104
+Fast growth, small base.
+
+00:04:51.169 --> 00:04:52.086
+What to watch.
+
+00:04:52.152 --> 00:04:56.998
+Tomorrow, December second, the AI Act marking duty and two new bans start.
+
+00:04:57.064 --> 00:04:59.749
+Ask vendors for written marking evidence.
+
+00:04:59.814 --> 00:05:03.023
+December thirtieth, EuroHPC's new Lot 2 deadline.
+
+00:05:03.089 --> 00:05:08.328
+January first, when one tracker says the Gemini 3.8 Flash price roughly doubles.
+
+00:05:08.394 --> 00:05:16.253
+Still open: Claude Ship's beta agents, OVHcloud's prices, quotas and regions, and whether Amazon and Meta confirm talks.
+
+00:05:16.318 --> 00:05:18.218
+And a question for your team.
+
+00:05:18.283 --> 00:05:27.976
+Which model names are hard-coded in your services, and who is alerted when a vendor silently reroutes one to a different model at a different price?
+
+00:05:28.041 --> 00:05:29.351
+That's it for today.
+
+00:05:29.417 --> 00:05:31.971
+Sources are in the episode description.
+
+00:05:32.036 --> 00:05:34.001
+This was Signal in the AI Fog.
+
+00:05:34.067 --> 00:05:35.180
+See you tomorrow.

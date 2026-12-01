@@ -1,0 +1,148 @@
+{
+ "title": "Gemini reroutes, and the AI Act marking clock",
+ "summary": "Google's Gemini API starts serving older 2.5 model names with newer models today, at the new models' prices. Also: Mistral's open multimodal embedding model, the AI Act marking deadline arriving tomorrow, and a Reuters test of a shopping agent that hit checkout dead ends. Plus a moved EuroHPC deadline.",
+ "headlines": [
+  "Gemini 2.5 calls reroute to newer models",
+  "AI Act marking deadline arrives tomorrow",
+  "Shopping agent test hits checkout dead ends"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "Google's Gemini API reroute takes effect today, December first. Requests naming gemini-2.5-pro are served by Gemini 3.8 Flash. Requests naming gemini-2.5-flash go to Gemini 3.5 Flash-Lite. Google announced both deprecations in its release notes on November second, and calls are billed at the successor's rates, not the old model's. Trackers report breaking changes in function calling, thought signatures, thinking levels and sampling parameters. They put the 3.8 Flash price at seventy-five cents per million input tokens and three dollars seventy-five per million output tokens through December thirty-first. For comparison, 2.5 Pro costs one dollar twenty-five per million input tokens and ten dollars per million output tokens, for prompts up to two hundred thousand tokens. One tracker says the 3.8 Flash price roughly doubles from January first.",
+  "read": "The read here: this is a model swap by contract. The name in your code stays the same, while the model behind it and the bill both change. Search gateways, configs and agent definitions for the old names. Log the model actually served, not only the one requested, and rerun your evaluation set on the successor, especially tool calling. Cost direction is worth watching: per token it likely falls in December for Pro callers, then rises in January if the reported doubling holds. Better to choose your own target than inherit Google's.",
+  "label": "confirmed",
+  "topics": [
+   "Gemini",
+   "Google",
+   "AI gateways"
+  ],
+  "sources": [
+   {
+    "title": "Google AI for Developers: Gemini deprecations",
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "primary": true
+   },
+   {
+    "title": "HighCirc: Gemini 2.5 Pro deprecation, the 1 December reroute",
+    "url": "https://www.highcircl.com/en/blog/gemini-2-5-pro-flash-auto-route-december-2026",
+    "primary": false
+   },
+   {
+    "title": "Data Studios: Gemini API reroutes Gemini 2.5 Pro and 2.5 Flash on December 1",
+    "url": "https://www.datastudios.org/post/gemini-api-reroutes-gemini-2-5-pro-2-5-flash-december-1-3-8-flash-3-5-flash-lite",
+    "primary": false
+   },
+   {
+    "title": "Second Talent: Every Gemini AI Model Compared and Explained (Nov 2026)",
+    "url": "https://www.secondtalent.com/resources/every-gemini-ai-model-explained-compared/",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "On November thirtieth, Mistral announced on X a model called Mistral Multimodal Embed, nicknamed Clipstral. According to a report quoting that post, it has one point two billion parameters and embeds images, video and multilingual text in one shared space. Mistral says it released the weights, inference code and a technical report with its evaluation protocol. Mistral's own page was not available to check.",
+   "read": "Why it matters: a self-hostable embedding model for images and video fits product catalogue search and image-text quality checks, without sending assets to a third party. Worth checking: licence terms, and retrieval quality on your own product images. Compare it with your current embeddings on a sample before any migration.",
+   "label": "reported",
+   "topics": [
+    "Mistral",
+    "Open-weight models"
+   ],
+   "sources": [
+    {
+     "title": "Pasquale Pillitteri: Mistral releases Clipstral, an open model that searches photos and video",
+     "url": "https://pasqualepillitteri.it/en/news/38052/mistral-clipstral-open-multimodal-embedding-model",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "Tomorrow, December second, the AI Act marking duty starts for providers of generative systems placed on the EU market before August second. It comes from the Digital Omnibus on AI. Two new bans also apply, on non-consensual intimate imagery and child abuse material. Analysts say the Code of Practice expects two layers of machine-readable marking for images, audio and video, and a watermark for longer text.",
+   "read": "What this really signals: the duty falls on providers. Using a vendor's tool as delivered creates none, but building a generative feature under your own name will usually make you a provider. Ask vendors for written evidence of how they mark outputs, and list any in-house generative features. Worth doing today.",
+   "label": "reported",
+   "topics": [
+    "EU AI Act",
+    "Digital Omnibus"
+   ],
+   "sources": [
+    {
+     "title": "NIS2 Templates: AI Act 2 December 2026, marking deadline and new bans",
+     "url": "https://www.nis-2-templates.com/ai-act-december-2026-deadline/",
+     "primary": false
+    },
+    {
+     "title": "Elan1: EU AI Act on 2 December 2026, what changes",
+     "url": "https://www.elan1.ai/insights/regulation-watch/eu-ai-act-2-december-2026",
+     "primary": false
+    },
+    {
+     "title": "AI Crescent: EU AI Act compliance checklist, 2 December 2026 rules",
+     "url": "https://www.ai-crescent.com/guides/eu-ai-act-checklist",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "Reuters published a test of Meta's Muse agent on Monday. Muse had a two hundred dollar budget for gifts for five made-up relatives, between November ninth and twentieth. It hit eleven checkout dead ends, and only two items arrived on time. Reuters says Amazon blocks outside agents from scanning its site, and Walmart requires sign-in. Meta disputed that Ulta blocks Muse.",
+   "read": "The bigger picture: access rules, not agent intelligence, shaped the result. Your bot rules are in effect your agent policy. Run a real agent through your own checkout, count dead ends per purchase, and verify each block, since Meta disputes at least one finding.",
+   "label": "reported",
+   "topics": [
+    "Agentic commerce",
+    "Meta",
+    "Amazon"
+   ],
+   "sources": [
+    {
+     "title": "Yahoo Finance (Moneywise): Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test",
+     "url": "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html",
+     "primary": false
+    },
+    {
+     "title": "bdnews24 (Reuters): Can an AI shopping assistant make Santa's job easier?",
+     "url": "https://bdnews24.com/technology/es7sd521x4",
+     "primary": false
+    },
+    {
+     "title": "Finimize: Meta's Muse is learning to shop, but retailers set the rules",
+     "url": "https://finimize.com/content/metas-muse-is-learning-to-shop-but-retailers-set-the-rules",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Eight percent. That is the share of US shoppers who use agents for purchases, per a Salesforce report cited by Reuters, against thirty-nine percent in China per Global Payments. Fast growth, small base.",
+  "source": {
+   "title": "bdnews24 (Reuters): Can an AI shopping assistant make Santa's job easier?",
+   "url": "https://bdnews24.com/technology/es7sd521x4",
+   "primary": false
+  }
+ },
+ "follow_up": {
+  "text": "The expectation was that EuroHPC's Lot 2 tender for large AI gigafactories would close on December third. According to Agence Europe and Rapporteur, EuroHPC has moved the Lot 2 deadline to December thirtieth. Lot 1 stays at February fourth, 2027.",
+  "source": {
+   "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+   "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+   "primary": false
+  }
+ },
+ "what_to_watch": "Tomorrow, December second, the AI Act marking duty and two new bans start. Ask vendors for written marking evidence. December thirtieth, EuroHPC's new Lot 2 deadline. January first, when one tracker says the Gemini 3.8 Flash price roughly doubles. Still open: Claude Ship's beta agents, OVHcloud's prices, quotas and regions, and whether Amazon and Meta confirm talks.",
+ "agenda": [
+  {
+   "date": "2026-12-02",
+   "text": "AI Act marking duty and two new bans start"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC Lot 2 AI gigafactory tender deadline, as moved"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Reported Gemini 3.8 Flash price increase"
+  }
+ ],
+ "question": "Which model names are hard-coded in your services, and who is alerted when a vendor silently reroutes one to a different model at a different price?"
+}
