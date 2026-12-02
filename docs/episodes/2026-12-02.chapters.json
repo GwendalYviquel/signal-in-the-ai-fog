@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 18.8,
+   "title": "Story of the day: Cyber Monday gives first hard numbers on shopping agents"
+  },
+  {
+   "startTime": 130.1,
+   "title": "Models and vendors: Anthropic"
+  },
+  {
+   "startTime": 183.5,
+   "title": "Platform: AI cost control"
+  },
+  {
+   "startTime": 224.0,
+   "title": "Quality: Agentic commerce"
+  },
+  {
+   "startTime": 264.1,
+   "title": "Regulation: EU AI Act"
+  },
+  {
+   "startTime": 312.7,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 330.8,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 359.2,
+   "title": "Question for your team"
+  }
+ ]
+}
