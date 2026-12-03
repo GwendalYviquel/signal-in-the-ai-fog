@@ -3751,5 +3751,133 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Claude heads on-premises, Mistral starts marking",
+    "summary": "At AWS re:Invent, Anthropic and AWS announce Claude running in customer data centres, while OpenAI models arrive on Bedrock. Also: Nvidia and Cerebras pair up on inference, Mistral begins marking outputs under the AI Act, and Walmart pushes its agent gateway.",
+    "headlines": [
+      "Claude heads into customer data centres",
+      "Nvidia and Cerebras pair up on inference",
+      "Mistral starts marking its AI outputs"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Regulation",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Anthropic",
+      "OpenAI",
+      "Amazon",
+      "Inference engines",
+      "NVIDIA",
+      "Mistral",
+      "EU AI Act",
+      "Walmart",
+      "Agentic commerce"
+    ],
+    "sources": [
+      {
+        "title": "Mezha: AWS to bring Anthropic's Claude to customer data centers for the first time",
+        "url": "https://mezha.net/eng/news/mezha-48e73841b742e24868596ea2_aws_to_bring/",
+        "primary": false
+      },
+      {
+        "title": "Releasebot: Anthropic release notes, December 2026",
+        "url": "https://releasebot.io/updates/anthropic",
+        "primary": false
+      },
+      {
+        "title": "Digit: OpenAI announces GPT-6.2 Cyber AI model",
+        "url": "https://www.digit.in/news/general/openai-announces-gpt-62-cyber-ai-model-claims-it-offers-unprecedented-cybersecurity-capabilities.html",
+        "primary": false
+      },
+      {
+        "title": "Cybersecurity News: OpenAI Releases GPT-6.2 Cyber",
+        "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+        "primary": false
+      },
+      {
+        "title": "Sam on AI: AI Brief, December 2, 2026",
+        "url": "https://samonai.substack.com/p/ai-brief-december-2-2026",
+        "primary": false
+      },
+      {
+        "title": "Kill The AI: AI News Today, December 2, 2026",
+        "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/",
+        "primary": false
+      },
+      {
+        "title": "AI.info: The Daily, December 2, 2026",
+        "url": "https://ai.info/daily/2026-12-02",
+        "primary": false
+      },
+      {
+        "title": "ByteBrief: Mistral Launches AI Output Marking",
+        "url": "https://bytebrief.ai/article/eb2ca08d32d6855979a47c39075dc85fb505da4ede655d8c54e0c600eff3c1b8",
+        "primary": false
+      },
+      {
+        "title": "Dataconomy: EU ban on AI nudification apps takes effect today",
+        "url": "https://dataconomy.com/2026/12/02/eu-ban-on-ai-nudification-apps-takes-effect-today/",
+        "primary": false
+      },
+      {
+        "title": "Supermarket News: Walmart on agentic tech, we want to be the merchant of record",
+        "url": "https://www.supermarketnews.com/grocery-technology/walmart-on-agentic-tech-we-want-to-be-the-merchant-of-record-",
+        "primary": false
+      },
+      {
+        "title": "Tokenpost: Retail Data Systems Adapt as AI Agents Shop for Consumers",
+        "url": "https://www.tokenpost.com/news/technology/67264",
+        "primary": false
+      },
+      {
+        "title": "Dataconomy: AI shopping agents reached 55% of retailers but drove under 1% of sales",
+        "url": "https://dataconomy.com/2026/12/01/ai-shopping-agents-reached-55-of-retailers-but-drove-under",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-03T04:06:21+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-03",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-03/episode-2026-12-03.mp3",
+    "audio_bytes": 4945112,
+    "duration_seconds": 309.0808163265306,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 20.0,
+        "title": "Story of the day: Claude heads into customer data centres"
+      },
+      {
+        "start": 112.9,
+        "title": "Platform: Inference engines"
+      },
+      {
+        "start": 153.1,
+        "title": "Regulation: Mistral"
+      },
+      {
+        "start": 195.1,
+        "title": "Retail and agents: Walmart"
+      },
+      {
+        "start": 240.5,
+        "title": "Number of the day"
+      },
+      {
+        "start": 256.8,
+        "title": "What to watch"
+      },
+      {
+        "start": 286.4,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

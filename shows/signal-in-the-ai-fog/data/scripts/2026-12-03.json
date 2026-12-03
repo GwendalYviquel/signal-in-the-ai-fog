@@ -1,0 +1,149 @@
+{
+ "title": "Claude heads on-premises, Mistral starts marking",
+ "summary": "At AWS re:Invent, Anthropic and AWS announce Claude running in customer data centres, while OpenAI models arrive on Bedrock. Also: Nvidia and Cerebras pair up on inference, Mistral begins marking outputs under the AI Act, and Walmart pushes its agent gateway.",
+ "headlines": [
+  "Claude heads into customer data centres",
+  "Nvidia and Cerebras pair up on inference",
+  "Mistral starts marking its AI outputs"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "At AWS re:Invent on Tuesday, AWS and Anthropic announced that enterprises will be able to run Claude in their own data centres, through AWS AI Factories and Bedrock. The coverage I found gives no price or start date. Anthropic's release notes also list Claude Managed Agents in beta on Amazon Bedrock, with AWS handling operations, billing and access controls. Separately, OpenAI says eligible AWS customers can now use GPT-6 Cyber, GPT-6 Sol and GPT-6 Luna on Bedrock. GPT-6.2 Cyber is announced, with no release date, and no dedicated OpenAI post. OpenAI also funds up to twenty-five million dollars in AWS credits for essential-services customers, expiring March thirty-first, 2027. So far, only the GPT-6 access on Bedrock is stated as available now.",
+  "read": "The read here: private deployment of a frontier model is the headline, and it is still a promise. For a platform team, the open questions are which Claude models, on what hardware commitment, at what price, in which regions, and with which features compared with the cloud API. Meanwhile two vendors now sit behind one cloud control plane, and managed agents add yet another place where runtime, billing and access rules live. Worth watching: keep your gateway as the single point for quotas, logging and evaluation, whatever the hosting.",
+  "label": "reported",
+  "topics": [
+   "Anthropic",
+   "OpenAI",
+   "Amazon"
+  ],
+  "sources": [
+   {
+    "title": "Mezha: AWS to bring Anthropic's Claude to customer data centers for the first time",
+    "url": "https://mezha.net/eng/news/mezha-48e73841b742e24868596ea2_aws_to_bring/",
+    "primary": false
+   },
+   {
+    "title": "Releasebot: Anthropic release notes, December 2026",
+    "url": "https://releasebot.io/updates/anthropic",
+    "primary": false
+   },
+   {
+    "title": "Digit: OpenAI announces GPT-6.2 Cyber AI model",
+    "url": "https://www.digit.in/news/general/openai-announces-gpt-62-cyber-ai-model-claims-it-offers-unprecedented-cybersecurity-capabilities.html",
+    "primary": false
+   },
+   {
+    "title": "Cybersecurity News: OpenAI Releases GPT-6.2 Cyber",
+    "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+    "primary": false
+   },
+   {
+    "title": "Sam on AI: AI Brief, December 2, 2026",
+    "url": "https://samonai.substack.com/p/ai-brief-december-2-2026",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Platform",
+   "facts": "According to daily AI digests citing CNBC, Nvidia and Cerebras are pairing their systems to split inference work across their chips, and Cerebras shares rose nineteen percent on the news. I found no prices or availability dates for this pairing.",
+   "read": "Reading between the lines: inference is being divided across specialised silicon. For a platform team, that likely shows up later as new instance types and different cost-per-token curves, first through cloud providers. Nothing to act on without prices. Keep routing decisions based on measured latency and cost, not on a chip vendor.",
+   "label": "reported",
+   "topics": [
+    "Inference engines",
+    "NVIDIA",
+    "Amazon"
+   ],
+   "sources": [
+    {
+     "title": "Kill The AI: AI News Today, December 2, 2026",
+     "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/",
+     "primary": false
+    },
+    {
+     "title": "Sam on AI: AI Brief, December 2, 2026",
+     "url": "https://samonai.substack.com/p/ai-brief-december-2-2026",
+     "primary": false
+    },
+    {
+     "title": "AI.info: The Daily, December 2, 2026",
+     "url": "https://ai.info/daily/2026-12-02",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "According to a ByteBrief item, Mistral began marking content from its systems for serverless deployments, with a public detection page and an API. Self-hosted users manage their own signing certificates. Generated images rely on third-party marks, and source code stays unmarked. I could not check Mistral's own documentation.",
+   "read": "What this really signals: the first vendor evidence on AI Act marking shows a split by deployment mode. Hosted use is covered by the vendor, self-hosting moves part of the work to you. Ask every vendor the same written questions, and check who holds the keys in private deployments.",
+   "label": "reported",
+   "topics": [
+    "Mistral",
+    "EU AI Act"
+   ],
+   "sources": [
+    {
+     "title": "ByteBrief: Mistral Launches AI Output Marking",
+     "url": "https://bytebrief.ai/article/eb2ca08d32d6855979a47c39075dc85fb505da4ede655d8c54e0c600eff3c1b8",
+     "primary": false
+    },
+    {
+     "title": "Dataconomy: EU ban on AI nudification apps takes effect today",
+     "url": "https://dataconomy.com/2026/12/02/eu-ban-on-ai-nudification-apps-takes-effect-today/",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "Walmart officially launched its Agent Gateway last week, according to Supermarket News. It lets an assistant find products, build a cart and potentially complete a purchase without the shopper using Walmart.com. At a Morgan Stanley conference on Tuesday, CEO John Furner said it spares agents from signing in and operating the site like a person. He said Walmart wants to be the merchant of record.",
+   "read": "The bigger picture: Walmart is replacing scraping with a controlled doorway, on its terms. For a retailer, an agent API with clear catalogue, price and stock data is the alternative to blocking. The open question is who owns the customer relationship and the order record.",
+   "label": "reported",
+   "topics": [
+    "Walmart",
+    "Agentic commerce"
+   ],
+   "sources": [
+    {
+     "title": "Supermarket News: Walmart on agentic tech, we want to be the merchant of record",
+     "url": "https://www.supermarketnews.com/grocery-technology/walmart-on-agentic-tech-we-want-to-be-the-merchant-of-record-",
+     "primary": false
+    },
+    {
+     "title": "Tokenpost: Retail Data Systems Adapt as AI Agents Shop for Consumers",
+     "url": "https://www.tokenpost.com/news/technology/67264",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Fifty-five percent. Agents placed orders at that share of online retailers in Accertify's Black Friday sample, yet made up well under one percent of purchases. Wide reach, tiny volume, according to Dataconomy.",
+  "source": {
+   "title": "Dataconomy: AI shopping agents reached 55% of retailers but drove under 1% of sales",
+   "url": "https://dataconomy.com/2026/12/01/ai-shopping-agents-reached-55-of-retailers-but-drove-under",
+   "primary": false
+  }
+ },
+ "what_to_watch": "December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives. December thirtieth: EuroHPC's new Lot 2 deadline. January first: one tracker says the Gemini 3.8 Flash price roughly doubles. Ongoing: price and date for Claude on-premises, GPT-6.2 Cyber reaching Bedrock, whether Claude Ship's two agents leave public beta, and OVHcloud's prices, quotas and regions.",
+ "agenda": [
+  {
+   "date": "2026-12-15",
+   "text": "OpenAI stops new self-serve fine-tuning jobs"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Anthropic first share unlock"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC Lot 2 tender deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash price reportedly roughly doubles"
+  }
+ ],
+ "question": "If a vendor offered to run its model inside your own data centre, which gateway features, quotas, logging and evaluation hooks, would still work, and who would test that before signing?"
+}
