@@ -153,5 +153,10 @@
   "title": "Claude heads on-premises, Mistral starts marking",
   "first_seen_live": "2026-12-04T03:05:28+00:00",
   "minutes_after_publication": 1439
+ },
+ "2026-12-04": {
+  "title": "The gateway becomes a cloud product",
+  "first_seen_live": "2026-12-04T13:46:38+00:00",
+  "minutes_after_publication": 640
  }
 }
