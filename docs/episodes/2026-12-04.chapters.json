@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 19.2,
+   "title": "Story of the day: AWS turns the AI gateway into a product"
+  },
+  {
+   "startTime": 116.9,
+   "title": "Models and vendors: Amazon"
+  },
+  {
+   "startTime": 162.2,
+   "title": "Sovereignty and Europe: Mistral"
+  },
+  {
+   "startTime": 203.7,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 241.7,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 255.7,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 284.7,
+   "title": "Question for your team"
+  }
+ ]
+}

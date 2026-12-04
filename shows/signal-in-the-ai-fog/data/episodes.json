@@ -3879,5 +3879,121 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "The gateway becomes a cloud product",
+    "summary": "This week the AI gateway turned into a product sold by the cloud: AWS previews budget limits and smart routing in Bedrock, on top of agent policy enforcement. Also: Amazon's open-weight Ergo model with a published price, Mistral's first physics model, and Salesforce's full Cyber Week figures on shopping agents.",
+    "headlines": [
+      "AWS turns the AI gateway into a product",
+      "Amazon's open-weight Ergo lands on Bedrock",
+      "Salesforce publishes first agentic Cyber Week results"
+    ],
+    "themes": [
+      "Platform",
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Retail and agents"
+    ],
+    "topics": [
+      "AI gateways",
+      "AWS European Sovereign Cloud",
+      "AI cost control",
+      "Amazon",
+      "Open-weight models",
+      "Mistral",
+      "Agentic commerce"
+    ],
+    "sources": [
+      {
+        "title": "Amazon: AWS re:Invent 2026, AI innovations, AWS news and launches",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+        "primary": true
+      },
+      {
+        "title": "TBreak: AWS re:Invent 2026, key announcements from Matt Garman's keynote",
+        "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+        "primary": false
+      },
+      {
+        "title": "Constellation Research: AWS says AI agent optimization will move to cost per task over tokens",
+        "url": "https://www.constellationr.com/insights/news/aws-ai-agent-optimization-will-move-cost-task-over-tokens",
+        "primary": false
+      },
+      {
+        "title": "TechRepublic: AWS Greenlight gives AI agents rules they can't simply ignore",
+        "url": "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/",
+        "primary": false
+      },
+      {
+        "title": "AWS: Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "primary": true
+      },
+      {
+        "title": "Amazon: Introducing Amazon Ergo",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "primary": true
+      },
+      {
+        "title": "CNBC: Amazon releases open-weight AI model as potential China crackdown looms",
+        "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+        "primary": false
+      },
+      {
+        "title": "SiliconANGLE: Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+        "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering",
+        "primary": false
+      },
+      {
+        "title": "Salesforce: The First Agentic Holiday Season, record Cyber Week",
+        "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+        "primary": true
+      },
+      {
+        "title": "Retail Dive: AI power shoppers will remain scant in 2027, but that's not stopping retailers",
+        "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-04T04:07:00+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-04",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-04/episode-2026-12-04.mp3",
+    "audio_bytes": 4889105,
+    "duration_seconds": 305.5804081632653,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 19.2,
+        "title": "Story of the day: AWS turns the AI gateway into a product"
+      },
+      {
+        "start": 116.9,
+        "title": "Models and vendors: Amazon"
+      },
+      {
+        "start": 162.2,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 203.7,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 241.7,
+        "title": "Number of the day"
+      },
+      {
+        "start": 255.7,
+        "title": "What to watch"
+      },
+      {
+        "start": 284.7,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
