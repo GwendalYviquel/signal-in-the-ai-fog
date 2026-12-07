@@ -1,0 +1,95 @@
+{
+ "title": "Agents at the checkout gate",
+ "summary": "A quiet weekend, with one clear signal: Amazon's block on Meta's Muse shopping agent may be negotiated away. Also: agent rules enforced outside the prompt, a shift towards cost per outcome, and the fine print on an AI physics benchmark claim.",
+ "headlines": [
+  "Amazon's block on Meta's Muse agent",
+  "Agent rules enforced outside the prompt",
+  "A physics benchmark claim under scrutiny"
+ ],
+ "story_of_the_day": {
+  "theme": "Retail and agents",
+  "facts": "According to Yahoo Tech, earlier reporting says Amazon blocks Meta's Muse agent from transacting for customers. Amazon and Meta have discussed lifting that block, but Amazon reportedly wants a few things sorted first. No agreement has been announced. Separately, a Klaviyo survey published last week found only six percent of consumers comfortable letting an agent complete a purchase. The Klaviyo release is the company's own announcement.",
+  "read": "The read here: agent checkout depends on gatekeepers, and the clearest one right now is the marketplace itself. It has closed the door on a third-party agent and may reopen it only on conditions. For a retailer, an agent-completed order depends on consent, authentication and an audit trail, not only on a clean product feed. Three questions follow. Who proved the customer authorised the agent? Who holds the record? Who carries the loss if the agent buys the wrong thing? For a platform team, watch whether a common standard emerges for proving that authorisation. Until then, expect friction at the final step, and log refusals as data about where your flows depend on someone else's trust rules.",
+  "label": "reported",
+  "topics": [
+   "Agentic commerce",
+   "Meta",
+   "Amazon"
+  ],
+  "sources": [
+   {
+    "title": "Yahoo Tech: Amazon might reopen its doors to Meta's Muse, but it wants a few things sorted first",
+    "url": "https://tech.yahoo.com/ai/meta-ai/articles/amazon-might-reopen-doors-meta-225911665.html",
+    "primary": false
+   },
+   {
+    "title": "Klaviyo via FinancialContent: Consumer brands put AI agents to work over Black Friday Cyber Monday",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-consumer-brands-put-ai-agents-to-work-over-black-friday-cyber-monday-and-the-revenue-began-to-show-klaviyo-data-finds",
+    "primary": true
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Platform",
+   "facts": "Unconfirmed: the Independent AI's December seventh digest lists many items. Among them is Parlant 4, described as a release for support agents whose rules the agent cannot ignore. It also carries a remark attributed to Satya Nadella that the race is now about cost per outcome, and OpenAI's mcpfs, which turns Model Context Protocol servers into folders and files. I could not check any primary source for these.",
+   "read": "What this really signals: three small items point the same way. Rules should live outside the prompt, as AWS suggested with Greenlight last week. Cost should be measured per outcome, echoing AWS's cost per task. And tool access is being simplified. Treat all three as leads. For a platform team, the design question is where rules live, and whether you can test and replay them.",
+   "label": "unconfirmed",
+   "topics": [
+    "AI gateways",
+    "Model Context Protocol"
+   ],
+   "sources": [
+    {
+     "title": "The Independent AI: AI news, 7 December 2026",
+     "url": "https://theindependentai.com/news/2026-12-07",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Quality",
+   "facts": "The Independent AI says it checked the paper and Science News coverage behind a claim that AI agents solved forty-nine of fifty unpublished physics problems. It reports that the problems were routine, solved with known methods, not open questions. Each agent got a single run. The authors themselves flag possible memorisation.",
+   "read": "Reading between the lines: unpublished does not mean novel, and one run does not measure reliability. For an evaluation team, the same checks apply to your own benchmarks. Run each task several times, look for contamination, and report the spread, not only the best score. A headline pass rate hides all three weaknesses at once, and a vendor figure deserves the same suspicion.",
+   "label": "reported",
+   "topics": [
+    "Model evaluation"
+   ],
+   "sources": [
+    {
+     "title": "The Independent AI: AI news, 7 December 2026",
+     "url": "https://theindependentai.com/news/2026-12-07",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "From sixty-four thousand lines of code to six thousand. That is the reduction Google says Gemini achieved in one part of its iPhone app, according to the Independent AI. It is Google's own claim, so treat it as a lead, not a benchmark.",
+  "source": {
+   "title": "The Independent AI: AI news, 7 December 2026",
+   "url": "https://theindependentai.com/news/2026-12-07",
+   "primary": false
+  }
+ },
+ "what_to_watch": "This week I found no new dated launches to add, so the open dates still stand. December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives. December thirtieth: EuroHPC's new Lot 2 deadline. January first: one tracker says the Gemini 3.8 Flash price roughly doubles. Ongoing: whether Amazon and Meta agree a Muse deal, pricing and regions for Bedrock Gateway, and price and date for Claude on-premises.",
+ "question": "If a marketplace or a merchant blocked unidentified agents tomorrow, could you show which of your agents act for a customer, under which credentials, and with what record of consent?",
+ "agenda": [
+  {
+   "date": "2026-12-15",
+   "text": "OpenAI stops new self-serve fine-tuning jobs"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Anthropic first share unlock"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC new Lot 2 deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash price reportedly roughly doubles"
+  }
+ ]
+}

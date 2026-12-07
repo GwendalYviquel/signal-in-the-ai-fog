@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 18.2,
+   "title": "Story of the day: Amazon's block on Meta's Muse agent"
+  },
+  {
+   "startTime": 98.8,
+   "title": "Platform: AI gateways"
+  },
+  {
+   "startTime": 155.2,
+   "title": "Quality: Model evaluation"
+  },
+  {
+   "startTime": 203.6,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 221.4,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 253.2,
+   "title": "Question for your team"
+  }
+ ]
+}

@@ -3995,5 +3995,80 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Agents at the checkout gate",
+    "summary": "A quiet weekend, with one clear signal: Amazon's block on Meta's Muse shopping agent may be negotiated away. Also: agent rules enforced outside the prompt, a shift towards cost per outcome, and the fine print on an AI physics benchmark claim.",
+    "headlines": [
+      "Amazon's block on Meta's Muse agent",
+      "Agent rules enforced outside the prompt",
+      "A physics benchmark claim under scrutiny"
+    ],
+    "themes": [
+      "Retail and agents",
+      "Platform",
+      "Quality"
+    ],
+    "topics": [
+      "Agentic commerce",
+      "Meta",
+      "Amazon",
+      "AI gateways",
+      "Model Context Protocol",
+      "Model evaluation"
+    ],
+    "sources": [
+      {
+        "title": "Yahoo Tech: Amazon might reopen its doors to Meta's Muse, but it wants a few things sorted first",
+        "url": "https://tech.yahoo.com/ai/meta-ai/articles/amazon-might-reopen-doors-meta-225911665.html",
+        "primary": false
+      },
+      {
+        "title": "Klaviyo via FinancialContent: Consumer brands put AI agents to work over Black Friday Cyber Monday",
+        "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-consumer-brands-put-ai-agents-to-work-over-black-friday-cyber-monday-and-the-revenue-began-to-show-klaviyo-data-finds",
+        "primary": true
+      },
+      {
+        "title": "The Independent AI: AI news, 7 December 2026",
+        "url": "https://theindependentai.com/news/2026-12-07",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-07T04:06:23+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-07",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-07/episode-2026-12-07.mp3",
+    "audio_bytes": 4402647,
+    "duration_seconds": 275.17387755102044,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 18.2,
+        "title": "Story of the day: Amazon's block on Meta's Muse agent"
+      },
+      {
+        "start": 98.8,
+        "title": "Platform: AI gateways"
+      },
+      {
+        "start": 155.2,
+        "title": "Quality: Model evaluation"
+      },
+      {
+        "start": 203.6,
+        "title": "Number of the day"
+      },
+      {
+        "start": 221.4,
+        "title": "What to watch"
+      },
+      {
+        "start": 253.2,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
