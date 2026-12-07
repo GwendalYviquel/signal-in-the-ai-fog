@@ -1135,5 +1135,160 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Budget de la Sécu sans majorité, le 49.3 autorisé",
+    "summary": "Le budget de la sécurité sociale 2027 a été rejeté une nouvelle fois en commission à l'Assemblée, et le Conseil des ministres a autorisé un éventuel recours au quarante-neuf trois. Au programme aussi : les arrêts de novembre de la chambre sociale, les indemnités de rupture, l'échéance IA du deux décembre et le calendrier du CPF.",
+    "headlines": [
+      "Budget de la Sécu rejeté en commission et 49.3 autorisé",
+      "Performance collective et grève devant la Cour de cassation",
+      "L'échéance du deux décembre du règlement européen sur l'IA"
+    ],
+    "themes": [
+      "Paie et cotisations",
+      "Droit du travail",
+      "IA et travail",
+      "Formation"
+    ],
+    "topics": [
+      "PLFSS 2027",
+      "Licenciement nul",
+      "Plafond de la sécurité sociale",
+      "Rupture conventionnelle",
+      "Règlement européen sur l'IA",
+      "Recrutement et IA",
+      "Compte personnel de formation"
+    ],
+    "sources": [
+      {
+        "title": "Sénat : Financement de la sécurité sociale pour 2027, dossier législatif",
+        "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+        "primary": true
+      },
+      {
+        "title": "Public Sénat : Budget 2027 de la Sécurité sociale, députés et sénateurs échouent à trouver un compromis",
+        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs",
+        "primary": false
+      },
+      {
+        "title": "Concours pluripro : PLFSS 2027, après un nouveau rejet en commission, le texte pourrait passer au 49.3",
+        "url": "https://www.concourspluripro.fr/exercice-pluriprofessionnel/coordination/plfss-2027-apres-un-nouveau-rejet-en-commission-le-texte",
+        "primary": false
+      },
+      {
+        "title": "NosParlementaires : Calendrier du PLFSS 2027",
+        "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date",
+        "primary": false
+      },
+      {
+        "title": "Legifiscal : Budget 2027, le Conseil des ministres autorise le recours au 49.3 sur le PLF et le PLFSS",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html",
+        "primary": false
+      },
+      {
+        "title": "Libnanews : Budgets 2027, le gouvernement français ouvre la voie au 49.3",
+        "url": "https://libnanews.com/budgets-2027-le-gouvernement-francais-ouvre-la-voie-au-49-3/",
+        "primary": false
+      },
+      {
+        "title": "LCP : Budget 2027, Sébastien Lecornu prêt à recourir au 49.3",
+        "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
+        "primary": false
+      },
+      {
+        "title": "France Mag : Budget 2027, ce que le Conseil des ministres a acté sur le 49.3",
+        "url": "https://www.francemag.fr/article/4305/budget-2027-ce-que-le-conseil-des-ministres-a-acte-sur-le-49-3",
+        "primary": false
+      },
+      {
+        "title": "ACG Avocat : Veille de jurisprudence, droit du travail (arrêts de novembre 2026)",
+        "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+        "primary": false
+      },
+      {
+        "title": "Le Club des Juristes : Lanceurs d'alerte, jusqu'où va la protection du salarié ?",
+        "url": "https://www.leclubdesjuristes.com/societe/droit-et-justice/lanceurs-dalerte-jusquou-va-la-protection-du-salarie-18711/",
+        "primary": false
+      },
+      {
+        "title": "EY Avocats : PLFSS 2027, mesures sociales après la première lecture",
+        "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+        "primary": false
+      },
+      {
+        "title": "Legisocial : L'actualité en social, paie et RH",
+        "url": "https://www.legisocial.fr/infos-conseils/",
+        "primary": false
+      },
+      {
+        "title": "EUR-Lex : Règlement (UE) 2026/1744 (omnibus numérique sur l'IA)",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R1744",
+        "primary": true
+      },
+      {
+        "title": "DPO Partage : AI Act 2 décembre 2026, marquage des contenus IA, le guide",
+        "url": "https://www.dpo-partage.fr/ai-act-2-decembre-2026-marquage-des-contenus-ia-le-guide/",
+        "primary": false
+      },
+      {
+        "title": "UNCCAS : PLF et PLFSS 2027, le Sénat à la manœuvre, les ordonnances se profilent",
+        "url": "https://www.unccas.org/plf-et-plfss-2027-le-senat-la-manoeuvre-les-ordonnances-se-profilent",
+        "primary": false
+      },
+      {
+        "title": "Juritravail : Budget 2027, que prévoit le projet de loi de finances",
+        "url": "https://www.juritravail.com/Actualite/budget-2027-que-prevoit-le-projet-de-loi-de-finances/Id/378603",
+        "primary": false
+      },
+      {
+        "title": "Se Domicilier : PLFSS au Sénat, ce que la commission change pour les entreprises",
+        "url": "https://sedomicilier.fr/articles/plfss-senat",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-07T04:21:15+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#hr-news-fr-2026-12-07",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/hr-news-fr-2026-12-07/hr-news-fr-2026-12-07.mp3",
+    "audio_bytes": 7917591,
+    "duration_seconds": 494.8636734693878,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 19.0,
+        "title": "Sujet de la semaine : Budget de la Sécu rejeté en commission et 49.3 autorisé"
+      },
+      {
+        "start": 179.4,
+        "title": "Droit du travail : Licenciement nul"
+      },
+      {
+        "start": 248.6,
+        "title": "Paie et cotisations : Plafond de la sécurité sociale"
+      },
+      {
+        "start": 308.4,
+        "title": "IA et travail : Règlement européen sur l'IA"
+      },
+      {
+        "start": 370.5,
+        "title": "Formation : Compte personnel de formation"
+      },
+      {
+        "start": 423.6,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 438.5,
+        "title": "À surveiller"
+      },
+      {
+        "start": 476.3,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]

@@ -1,0 +1,437 @@
+{
+ "items": [
+  {
+   "title": "Budget de la Sécu 2027 : nouvelle lecture à l'Assemblée après le rejet en commission",
+   "theme": "Paie et cotisations",
+   "facts": [
+    {
+     "statement": "La commission mixte paritaire réunie le 26 novembre 2026 sur le PLFSS 2027 s'est soldée par un échec.",
+     "quote": "réunie ce 26 novembre s’est soldée par un échec",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs",
+     "status": "verified"
+    },
+    {
+     "statement": "Le Sénat avait adopté le PLFSS 2027 en première lecture par 201 voix contre 124 avant l'échec de la CMP.",
+     "quote": "Le Sénat l’a adopté le 18 novembre, par 201 voix contre 124.",
+     "url": "https://www.legisocial.fr/actualites-sociales/8272-plfss-2027-echec-commission-mixte-paritaire-mesures-paie-discussion.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Les députés de la commission des affaires sociales ont de nouveau rejeté le PLFSS 2027 le mercredi 2 décembre, en nouvelle lecture.",
+     "quote": "rejeté, mercredi 2 décembre, le projet de loi de financement de la Sécurité sociale",
+     "url": "https://www.concourspluripro.fr/exercice-pluriprofessionnel/coordination/plfss-2027-apres-un-nouveau-rejet-en-commission-le-texte",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon le rapporteur général Thibault Bazin, les votes en commission ramèneraient le déficit de la Sécurité sociale à 13 milliards d'euros, contre 14 milliards dans la version du Sénat.",
+     "quote": "ramèneraient le déficit de la Sécurité sociale à 13 milliards d’euros, contre 14 milliards",
+     "url": "https://www.concourspluripro.fr/exercice-pluriprofessionnel/coordination/plfss-2027-apres-un-nouveau-rejet-en-commission-le-texte",
+     "status": "verified"
+    },
+    {
+     "statement": "En séance publique, l'Assemblée repart de la copie du Sénat ; selon un cabinet, l'examen débute le 8 décembre 2026 (d'autres sources parlent du 7 décembre).",
+     "quote": "en partant de la copie du Sénat",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+     "status": "verified"
+    },
+    {
+     "statement": "Le délai constitutionnel de 50 jours du PLFSS a expiré, sans ordonnance à ce stade selon NosParlementaires.",
+     "quote": "Le délai de 50 jours a expiré",
+     "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon un cabinet, le Sénat a modifié le texte sur plusieurs points structurants : indemnités de rupture, allègements généraux, retraites, arrêts de travail, plateformes. Ces mesures ne sont pas définitives.",
+     "quote": "le Sénat a modifié le texte sur plusieurs points structurants",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon Legisocial, les mesures de paie restent en discussion après l'échec de la CMP.",
+     "quote": "Les mesures de paie restent donc en discussion",
+     "url": "https://www.legisocial.fr/actualites-sociales/8272-plfss-2027-echec-commission-mixte-paritaire-mesures-paie-discussion.html",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sénat : Financement de la sécurité sociale pour 2027, dossier législatif",
+     "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+     "primary": true
+    },
+    {
+     "title": "Public Sénat : Budget 2027 de la Sécurité sociale, députés et sénateurs échouent à trouver un compromis",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs",
+     "primary": false
+    },
+    {
+     "title": "Concours pluripro : PLFSS 2027, après un nouveau rejet en commission, le texte pourrait passer au 49.3",
+     "url": "https://www.concourspluripro.fr/exercice-pluriprofessionnel/coordination/plfss-2027-apres-un-nouveau-rejet-en-commission-le-texte",
+     "primary": false
+    },
+    {
+     "title": "EY Avocats : PLFSS 2027, mesures sociales après la première lecture",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+     "primary": false
+    },
+    {
+     "title": "Legisocial : PLFSS 2027, échec de la CMP et mesures paie en discussion",
+     "url": "https://www.legisocial.fr/actualites-sociales/8272-plfss-2027-echec-commission-mixte-paritaire-mesures-paie-discussion.html",
+     "primary": false
+    },
+    {
+     "title": "NosParlementaires : Calendrier du PLFSS 2027",
+     "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date",
+     "primary": false
+    }
+   ],
+   "context": "Candidat sujet de la semaine. Le texte n'est pas adopté : rejet en commission à l'Assemblée le 2 décembre, séance publique à partir de cette semaine (les sources divergent entre le 7 et le 8 décembre : ne pas donner de jour précis), puis nouvelle lecture au Sénat et lecture définitive à l'Assemblée. Aucun texte voté ne stabilise les règles de paie 2027 (indemnités de rupture, allègements généraux, IJ). Pour un service paie : scénarios de paramétrage avec et sans chaque mesure, date d'arbitrage avec l'éditeur, information des directions financières. Le déficit chiffré (13 contre 14 milliards d'euros) vient du rapporteur général, rapporté par la presse. Voir l'item suivant sur le 49.3."
+  },
+  {
+   "title": "49.3 autorisé en Conseil des ministres sur le PLF et le PLFSS, consultations à Matignon",
+   "theme": "Droit du travail",
+   "facts": [
+    {
+     "statement": "Le Conseil des ministres du 2 décembre 2026 a délibéré sur l'éventuel engagement de la responsabilité du Gouvernement sur le PLF et le PLFSS pour 2027.",
+     "quote": "Le Conseil des ministres a délibéré sur l'éventuel engagement de la responsabilité du Gouvernement",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Le Premier ministre n'a pas annoncé, à l'issue du Conseil, qu'il engageait la responsabilité de son gouvernement.",
+     "quote": "Sébastien Lecornu n’a pas annoncé qu’il engageait la responsabilité de son gouvernement.",
+     "url": "https://libnanews.com/budgets-2027-le-gouvernement-francais-ouvre-la-voie-au-49-3/",
+     "status": "verified"
+    },
+    {
+     "statement": "Si le 49.3 est activé, les députés disposent de vingt-quatre heures pour déposer une motion de censure.",
+     "quote": "les députés disposent de vingt-quatre heures pour déposer une motion de censure",
+     "url": "https://libnanews.com/budgets-2027-le-gouvernement-francais-ouvre-la-voie-au-49-3/",
+     "status": "verified"
+    },
+    {
+     "statement": "Le porte-parole du Gouvernement a fixé deux limites : un déficit public de 5 % du PIB en 2027 et la stabilité fiscale.",
+     "quote": "maintenir l’objectif d’un déficit public de 5 % du PIB en 2027 et préserver la stabilité fiscale",
+     "url": "https://libnanews.com/budgets-2027-le-gouvernement-francais-ouvre-la-voie-au-49-3/",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon LCP, les négociations visent prioritairement le Parti socialiste et le Rassemblement national, pour éviter la censure.",
+     "quote": "prioritairement auprès du Parti socialiste et du Rassemblement national",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon France Mag, le Premier ministre souhaite faire adopter les budgets avant Noël.",
+     "quote": "Le Premier ministre souhaite faire adopter les budgets avant Noël.",
+     "url": "https://www.francemag.fr/article/4305/budget-2027-ce-que-le-conseil-des-ministres-a-acte-sur-le-49-3",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Legifiscal : Budget 2027, le Conseil des ministres autorise le recours au 49.3 sur le PLF et le PLFSS",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html",
+     "primary": false
+    },
+    {
+     "title": "Libnanews : Budgets 2027, le gouvernement français ouvre la voie au 49.3",
+     "url": "https://libnanews.com/budgets-2027-le-gouvernement-francais-ouvre-la-voie-au-49-3/",
+     "primary": false
+    },
+    {
+     "title": "Legifiscal : PLF 2027, consultations à Matignon, 49-3 ou ordonnances",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4755-plf-2027-consultations-matignon-49-3-ordonnances.html",
+     "primary": false
+    },
+    {
+     "title": "LCP : Budget 2027, Sébastien Lecornu prêt à recourir au 49.3",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
+     "primary": false
+    },
+    {
+     "title": "France Mag : Budget 2027, ce que le Conseil des ministres a acté sur le 49.3",
+     "url": "https://www.francemag.fr/article/4305/budget-2027-ce-que-le-conseil-des-ministres-a-acte-sur-le-49-3",
+     "primary": false
+    }
+   ],
+   "context": "Retour sur un dossier possible : le point ouvert du 30 novembre était le choix du Gouvernement entre 49.3, ordonnances ou autre voie. Ce qui s'est passé : le Conseil des ministres a autorisé le 2 décembre l'éventuel recours au 49.3 sur les deux textes, sans que le Premier ministre ait annoncé l'engager. Le 49.3 n'est donc pas déclenché à la date de rédaction ; les ordonnances restent juridiquement possibles pour le PLFSS (délai de 50 jours dépassé). Théme rattaché à Droit du travail faute de rubrique budgétaire ; à fusionner avec le sujet de la semaine plutôt que le traiter à part. Pour la paie : un 49.3 suivi d'une absence de censure fixerait le texte, sinon scénarios par défaut au premier janvier 2027."
+  },
+  {
+   "title": "Accord de performance collective et grève : les arrêts de novembre de la chambre sociale",
+   "theme": "Droit du travail",
+   "facts": [
+    {
+     "statement": "Une revue de cabinet recense les arrêts de la chambre sociale de novembre 2026 ; tous sont publiés au Bulletin.",
+     "quote": "Cette revue porte sur les arrêts rendus par la chambre sociale de la Cour de cassation en novembre 2026.",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Tous les arrêts de la revue sont publiés au Bulletin, deux au Rapport annuel.",
+     "quote": "Tous sont publiés au Bulletin, deux d'entre eux également au Rapport annuel.",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "status": "verified"
+    },
+    {
+     "statement": "La Cour casse au visa de l'article L deux mille deux cent cinquante-quatre tiret deux du Code du travail, sur l'accord de performance collective.",
+     "quote": "Cassation au visa de l'article L. 2254-2 du code du travail",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon la Cour, l'absence de suppression de poste après les licenciements des salariés qui refusent n'est pas une condition de validité de l'accord de performance collective.",
+     "quote": "ne constitue pas une condition de validité de cet accord",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Dans les transports, un gréviste qui n'a pas prévenu quarante-huit heures à l'avance ne peut être licencié qu'en cas de faute lourde, selon la revue.",
+     "quote": "le gréviste qui n'a pas prévenu quarante-huit heures à l'avance ne peut être licencié qu'en cas de faute lourde",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Le licenciement prononcé en l'absence de faute lourde est nul de plein droit, selon la revue.",
+     "quote": "Le licenciement prononcé en l'absence de faute lourde est nul de plein droit.",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Dans un arrêt du 10 novembre 2026, la chambre sociale a jugé que la réforme de 2022 sur les lanceurs d'alerte s'applique au salarié licencié après son entrée en vigueur.",
+     "quote": "Dans son arrêt du 10 novembre 2026, la chambre sociale de la Cour de cassation juge",
+     "url": "https://www.leclubdesjuristes.com/societe/droit-et-justice/lanceurs-dalerte-jusquou-va-la-protection-du-salarie-18711/",
+     "status": "verified"
+    },
+    {
+     "statement": "Le licenciement prononcé en violation de la protection du lanceur d'alerte est nul.",
+     "quote": "Le licenciement prononcé en violation de cette protection est nul.",
+     "url": "https://www.leclubdesjuristes.com/societe/droit-et-justice/lanceurs-dalerte-jusquou-va-la-protection-du-salarie-18711/",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ACG Avocat : Veille de jurisprudence, droit du travail (arrêts de novembre 2026)",
+     "url": "https://www.acg-avocat.com/actualites-juridiques/veille-de-jurisprudence-droit-du-travail.html",
+     "primary": false
+    },
+    {
+     "title": "Le Club des Juristes : Lanceurs d'alerte, jusqu'où va la protection du salarié ?",
+     "url": "https://www.leclubdesjuristes.com/societe/droit-et-justice/lanceurs-dalerte-jusquou-va-la-protection-du-salarie-18711/",
+     "primary": false
+    }
+   ],
+   "context": "Sources secondaires (cabinet d'avocats, Club des Juristes), textes d'arrêts non relus : label reported. Dates précises des arrêts APC et grève non vérifiées (novembre 2026). Portée pratique : l'APC reste valable même si les licenciements consécutifs aux refus ne suppriment pas de postes ; vérifier la rédaction des accords APC et les motifs de rupture. Grève dans les transports : sans faute lourde, nullité du licenciement ; vérifier le préavis et la convention applicable. Lanceur d'alerte : la loi de 2022 s'applique aux licenciements postérieurs au 1er septembre 2022 même pour des alertes antérieures. Éviter de nommer les parties."
+  },
+  {
+   "title": "Règlement européen sur l'IA : échéance du 2 décembre 2026",
+   "theme": "IA et travail",
+   "facts": [
+    {
+     "statement": "Le règlement omnibus IA est le règlement (UE) 2026/1744 du 8 juillet 2026, publié au Journal officiel de l'UE le 24 juillet 2026.",
+     "quote": "JO L, 2026/1744, 24.7.2026",
+     "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R1744",
+     "status": "verified"
+    },
+    {
+     "statement": "Il modifie le règlement (UE) 2024/1689 sur l'IA pour simplifier sa mise en œuvre.",
+     "quote": "modifiant les règlements (UE) 2024/1689, (UE) 2018/1139 et (UE) 2023/1230",
+     "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R1744",
+     "status": "verified"
+    },
+    {
+     "statement": "L'une des interdictions du 2 décembre vise les systèmes générant des images intimes sans consentement.",
+     "quote": "Interdiction des systèmes générant des images intimes sans consentement",
+     "url": "https://www.dpo-partage.fr/ai-act-2-decembre-2026-marquage-des-contenus-ia-le-guide/",
+     "status": "verified"
+    },
+    {
+     "statement": "Le marquage concerne d'abord les éditeurs d'IA générative, c'est-à-dire les fournisseurs.",
+     "quote": "L’échéance AI Act du 2 décembre 2026 concerne d’abord les éditeurs d’IA générative.",
+     "url": "https://www.dpo-partage.fr/ai-act-2-decembre-2026-marquage-des-contenus-ia-le-guide/",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "EUR-Lex : Règlement (UE) 2026/1744 (omnibus numérique sur l'IA)",
+     "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32026R1744",
+     "primary": true
+    },
+    {
+     "title": "NewsIA : AI Act au 2 décembre 2026, ce qui change, la checklist",
+     "url": "https://newsia.fr/news/ai-act-2-decembre-2026-ce-qui-change",
+     "primary": false
+    },
+    {
+     "title": "DPO Partage : AI Act 2 décembre 2026, marquage des contenus IA, le guide",
+     "url": "https://www.dpo-partage.fr/ai-act-2-decembre-2026-marquage-des-contenus-ia-le-guide/",
+     "primary": false
+    }
+   ],
+   "context": "Le point ouvert des épisodes précédents (deux décembre : marquage aux systèmes existants, deux pratiques interdites) est arrivé à échéance ; peut servir de retour sur un dossier ou de rubrique IA, pas des deux. Ces règles visent surtout les fournisseurs ; pour les RH, utile pour les contenus générés (communication interne, offres d'emploi, formation) et le choix d'éditeurs. Les obligations à haut risque en matière d'emploi (recrutement, gestion du personnel) restent fixées au deux décembre deux mille vingt-sept, date rappelée dans les épisodes précédents mais non revérifiée cette semaine. Le RGPD s'applique déjà aux outils de recrutement. Pratique : registre des outils IA, information du CSE avant déploiement. Sources de détail secondaires, texte du règlement 2024/1689 à relire."
+  },
+  {
+   "title": "Indemnités de rupture et allègements généraux : mesures de paie toujours en discussion",
+   "theme": "Paie et cotisations",
+   "facts": [
+    {
+     "statement": "Selon Legisocial, plusieurs mesures de paie, notamment sur les indemnités de rupture et la réduction générale, restent en discussion.",
+     "quote": "plusieurs mesures de paie, notamment sur les indemnités de rupture et la réduction générale, restent en discussion",
+     "url": "https://www.legisocial.fr/infos-conseils/",
+     "status": "verified"
+    },
+    {
+     "statement": "Le Sénat a revu le régime des indemnités de rupture : plafond unique d'exonération, dispositif transitoire pour les PSE, durcissement pour les dirigeants.",
+     "quote": "plafond unique d'exonération, dispositif transitoire pour les PSE et durcissement pour les dirigeants",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+     "status": "verified"
+    },
+    {
+     "statement": "Le texte unifie les plafonds d'exonération à un PASS, soit 48 060 euros en 2026, pour les ruptures prenant effet à compter du 1er janvier 2027.",
+     "quote": "ruptures prenant effet à partir du 1er janvier 2027",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+     "status": "verified"
+    },
+    {
+     "statement": "Le plafond de la sécurité sociale 2027 est de 4 075 euros par mois selon Legisocial.",
+     "quote": "Plafond de la sécurité sociale 2027 : 4 075 € par mois et impacts en paie",
+     "url": "https://www.legisocial.fr/infos-conseils/",
+     "status": "verified"
+    },
+    {
+     "statement": "Le rapport de la commission du Sénat évoque 9 milliards d'euros d'indemnités exonérées en 2024, versées à 811 000 salariés.",
+     "quote": "9 milliards d’euros d’indemnités exonérées en 2024, versées à 811 000 salariés",
+     "url": "https://sedomicilier.fr/articles/plfss-senat",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Legisocial : L'actualité en social, paie et RH",
+     "url": "https://www.legisocial.fr/infos-conseils/",
+     "primary": false
+    },
+    {
+     "title": "EY Avocats : PLFSS 2027, mesures sociales après la première lecture",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-mesures-sociales-premiere-lecture-2027",
+     "primary": false
+    },
+    {
+     "title": "Se Domicilier : PLFSS au Sénat, ce que la commission change pour les entreprises",
+     "url": "https://sedomicilier.fr/articles/plfss-senat",
+     "primary": false
+    }
+   ],
+   "context": "Rien n'est voté : mesures adoptées par le Sénat en première lecture, à rediscuter à l'Assemblée. Critère pour les ruptures : date d'effet (1er janvier 2027), pas date de signature. Pour la paie : simuler l'écart sur les départs prévus, relire les accords PSE en cours, préparer le paramétrage du plafond 2027 (arrêté attendu avant le 31 décembre). Le chiffre 9 milliards / 811 000 salariés donne l'ordre de grandeur de l'enjeu budgétaire. À présenter comme anticipation, sans certitude sur le résultat final."
+  },
+  {
+   "title": "PLF 2027 : texte complémentaire au Conseil d'État et délai du 17 décembre",
+   "theme": "Formation",
+   "facts": [
+    {
+     "statement": "Un texte complémentaire a été transmis au Conseil d'État, certaines dispositions du PLF initial étant devenues caduques.",
+     "quote": "Un texte complémentaire a été transmis au Conseil d'État",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Les délais constitutionnels sont de 70 jours pour le PLF et 50 jours pour le PLFSS.",
+     "quote": "70 jours pour le PLF, 50 jours pour le PLFSS",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon l'UNCCAS, passé le 17 décembre, le Gouvernement pourra recourir aux ordonnances.",
+     "quote": "Passé le 17 décembre, le Gouvernement pourra recourir aux ordonnances",
+     "url": "https://www.unccas.org/plf-et-plfss-2027-le-senat-la-manoeuvre-les-ordonnances-se-profilent",
+     "status": "verified"
+    },
+    {
+     "statement": "La date butoir de publication de la loi de finances est le 31 décembre.",
+     "quote": "Date butoir de publication de la Loi de finances",
+     "url": "https://www.juritravail.com/Actualite/budget-2027-que-prevoit-le-projet-de-loi-de-finances/Id/378603",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Legifiscal : Budget 2027, le Conseil des ministres autorise le recours au 49.3",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html",
+     "primary": false
+    },
+    {
+     "title": "UNCCAS : PLF et PLFSS 2027, le Sénat à la manœuvre, les ordonnances se profilent",
+     "url": "https://www.unccas.org/plf-et-plfss-2027-le-senat-la-manoeuvre-les-ordonnances-se-profilent",
+     "primary": false
+    },
+    {
+     "title": "Juritravail : Budget 2027, que prévoit le projet de loi de finances",
+     "url": "https://www.juritravail.com/Actualite/budget-2027-que-prevoit-le-projet-de-loi-de-finances/Id/378603",
+     "primary": false
+    }
+   ],
+   "context": "Le projet de loi de finances porte l'article sur le reste à charge du CPF (suivi dans les épisodes précédents). Aucune nouvelle information vérifiée cette semaine sur le contenu CPF lui-même : ne rien affirmer sur le montant ou le principe. Seul le calendrier a bougé : texte complémentaire, délai de 70 jours (échéance du 17 décembre selon la presse), 49.3 possible. Pour un service formation : pas de règle stable avant le texte final ; informer prudemment les salariés. Rubrique à sauter si la rédaction juge l'apport trop faible."
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-12-17",
+   "text": "Échéance du délai constitutionnel du projet de loi de finances"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Date limite de parution de l'arrêté fixant le plafond de la sécurité sociale 2027"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Entrée en vigueur du plafond de la sécurité sociale 2027"
+  },
+  {
+   "date": "2027-02-16",
+   "text": "Publication du prochain taux de chômage par l'Insee"
+  },
+  {
+   "date": "2027-12-02",
+   "text": "Application des obligations IA à haut risque en matière d'emploi"
+  }
+ ],
+ "checked": {
+  "verified": 35,
+  "unread": 0,
+  "dropped": 5
+ },
+ "dropped": [
+  {
+   "item": "Budget de la Sécu 2027 : nouvelle lecture à l'Assemblée après le rejet en commission",
+   "statement": "Le Sénat indique que le texte du PLFSS 2027 a été considéré comme rejeté par l'Assemblée nationale en première lecture le 23 octobre 2026.",
+   "quote": "considéré comme rejeté par l'Assemblée nationale le 23 octobre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html"
+  },
+  {
+   "item": "49.3 autorisé en Conseil des ministres sur le PLF et le PLFSS, consultations à Matignon",
+   "statement": "Le Premier ministre a reçu les groupes politiques à Matignon du 30 novembre au 3 décembre 2026.",
+   "quote": "le Premier ministre reçoit les groupes politiques du 30 novembre au 3 décembre 2026",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4755-plf-2027-consultations-matignon-49-3-ordonnances.html"
+  },
+  {
+   "item": "Règlement européen sur l'IA : échéance du 2 décembre 2026",
+   "statement": "Le 2 décembre 2026, deux interdictions s'ajoutent et le délai de grâce sur le marquage des contenus générés expire.",
+   "quote": "deux interdictions s'ajoutent à la liste noire et le délai de grâce sur le marquage des contenus générés expire",
+   "url": "https://newsia.fr/news/ai-act-2-decembre-2026-ce-qui-change"
+  },
+  {
+   "item": "Règlement européen sur l'IA : échéance du 2 décembre 2026",
+   "statement": "Les fournisseurs de systèmes génératifs mis sur le marché avant le 2 août 2026 doivent marquer leurs contenus de façon lisible par machine au plus tard le 2 décembre 2026.",
+   "quote": "doivent appliquer un marquage lisible par machine au plus tard le 2 décembre 2026",
+   "url": "https://newsia.fr/news/ai-act-2-decembre-2026-ce-qui-change"
+  },
+  {
+   "item": "Règlement européen sur l'IA : échéance du 2 décembre 2026",
+   "statement": "Un appel à candidatures pour tester le questionnaire de l'article 27 (analyse d'impact) est mentionné au 4 décembre 2026 pour les déployeurs volontaires.",
+   "quote": "Candidatures pour tester le questionnaire article 27",
+   "url": "https://newsia.fr/news/ai-act-2-decembre-2026-ce-qui-change"
+  }
+ ]
+}
