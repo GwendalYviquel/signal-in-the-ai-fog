@@ -1,0 +1,138 @@
+{
+ "title": "Introductory prices end, agents share context",
+ "summary": "Google's introductory Gemini prices have ended, and a January step is next, which matters for budgets. Also: big vendors pledge agents that share context, Google brings back a free course on testing agents, and where the AI Act deadlines stand after the Digital Omnibus.",
+ "headlines": [
+  "Gemini introductory prices double",
+  "Big vendors pledge agents that share context",
+  "Google's free course on testing agents"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "According to several price trackers, introductory rates ended on December first. Gemini 4 Carbon and Gemini 4 Argon went from two dollars per million input tokens and ten dollars per million output tokens, to four dollars per million input tokens and twenty dollars per million output tokens. One tracker says the Batch, Flex and Priority prices doubled with them. Gemini 4 Neon is listed at three dollars per million input tokens and fifteen dollars per million output tokens. Gemini 4 Hydrogen is listed at one dollar fifty per million input tokens and seven dollars fifty per million output tokens. Gemini 3.8 Flash and 3.6 Flash cost seventy-five cents per million input tokens and three dollars seventy-five per million output tokens through December thirty-first. From January first, 2027, trackers list them at one dollar fifty per million input tokens and seven dollars fifty per million output tokens. I could not open Google's page myself.",
+  "read": "The read here: introductory pricing is a budget trap. A model that was cheap when you approved the use case can double on a fixed date, with no new model and no change in quality. For a platform team, that argues for keeping a price schedule with effective dates next to every model in the gateway, and alerts well before each step. It also argues for rerunning your evaluation set on the cheaper tiers before the January step lands. Worth watching: whether other vendors follow with similar promotional windows.",
+  "label": "reported",
+  "topics": [
+   "Gemini",
+   "Google",
+   "AI cost control"
+  ],
+  "sources": [
+   {
+    "title": "Bearly: Gemini API pricing, cost per million tokens for every Gemini model",
+    "url": "https://bearly.ai/guides/gemini-api-pricing",
+    "primary": false
+   },
+   {
+    "title": "Maximem: Gemini API pricing 2026",
+    "url": "https://www.maximem.ai/blog/gemini-api-pricing-2026",
+    "primary": false
+   },
+   {
+    "title": "IntuitionLabs: LLM API pricing 2026, OpenAI, Gemini, Claude and Grok",
+    "url": "https://intuitionlabs.ai/articles/llm-api-pricing-comparison-2025",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Platform",
+   "facts": "According to The Independent AI, citing Bloomberg and The Verge, a group led by Notion's Ivan Zhao, and joined by Nvidia, Microsoft and OpenAI, published an open letter. It commits to agents from different companies sharing context. Another daily briefing calls it an agent interoperability alliance. The summaries I found name no specification, no protocol and no delivery date.",
+   "read": "What this really signals: vendors that compete on agents are admitting that closed context is a blocker for buyers. For now it is a pledge, not a standard. For a platform team, keep agent memory and context in formats you own, and ask each vendor how a shared context would pass through your gateway, logs and access rules.",
+   "label": "reported",
+   "topics": [
+    "Agent interoperability",
+    "NVIDIA",
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "title": "The Independent AI: Nvidia, Microsoft, OpenAI and Notion promise agents that share context",
+     "url": "https://theindependentai.com/news/2026-12-08/interoperable-context-agents-share-context",
+     "primary": false
+    },
+    {
+     "title": "WorldAttention: Daily Technology and Business Briefing, 2026-12-08",
+     "url": "https://worldattention.com/daily-briefing/2026-12-08",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Quality",
+   "facts": "According to The Independent AI, which cites a post by a Google employee, Google and Kaggle are bringing back their free five-day course as an AI Evaluation Intensive. It runs from January twenty-fifth to January twenty-ninth, 2027, and focuses on testing AI agents. I found no programme details or Google announcement.",
+   "read": "Reading between the lines: evaluation is now taught as its own discipline, aimed at agents rather than single answers. For an evaluation team, it is a cheap way to compare your practice with a vendor's curriculum. Check how it handles repeated runs, contamination and judge bias. Treat the content as a vendor's view until you have seen the programme.",
+   "label": "reported",
+   "topics": [
+    "Model evaluation",
+    "Google"
+   ],
+   "sources": [
+    {
+     "title": "The Independent AI: Google and Kaggle's free five-day course on testing AI agents",
+     "url": "https://theindependentai.com/news/2026-12-08/google-kaggle-ai-evaluation-intensive",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "Reports on the Digital Omnibus say the Council gave final approval on June twenty-ninth, 2026. The adopted text moves the Annex III high-risk deadline from August second, 2026 to December second, 2027. One analysis gives August second, 2028 for AI built into regulated products, and says the list of banned practices grew. Marking duties and the new bans started on December second, 2026.",
+   "read": "Why it matters: the delay helps with high-risk systems, not with transparency or bans. For a retailer, that means sorting use cases into three piles. Those that need marking now, those that sit in a high-risk list with an extra year, and those that touch a banned practice. Treat the extra year as time to build documentation, not a pause.",
+   "label": "reported",
+   "topics": [
+    "EU AI Act",
+    "Digital Omnibus"
+   ],
+   "sources": [
+    {
+     "title": "Cloud Security Alliance: EU AI Act high-risk deadline pushed to December 2027",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-omnibus-vii-deadline-delay-20260/",
+     "primary": false
+    },
+    {
+     "title": "Usercentrics: EU AI Act deal, Digital Omnibus now in force",
+     "url": "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/",
+     "primary": false
+    },
+    {
+     "title": "Elevate Consult: Digital Omnibus AI Act, what changed and new deadlines",
+     "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Twenty dollars per million output tokens. That is the price trackers list for Gemini 4 Carbon and Gemini 4 Argon once introductory rates ended, up from ten dollars. Output tokens often drive the bill, so price schedules belong in your gateway.",
+  "source": {
+   "title": "Bearly: Gemini API pricing, cost per million tokens for every Gemini model",
+   "url": "https://bearly.ai/guides/gemini-api-pricing",
+   "primary": false
+  }
+ },
+ "what_to_watch": "December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives. December thirtieth: EuroHPC's new Lot 2 deadline. January first: Gemini 3.8 Flash and 3.6 Flash move to one dollar fifty per million input tokens, according to price trackers. January twenty-fifth: Google and Kaggle's evaluation course starts. Ongoing: whether Amazon and Meta agree a Muse deal, pricing and regions for Bedrock Gateway, and details of the agent context pledge.",
+ "agenda": [
+  {
+   "date": "2026-12-15",
+   "text": "OpenAI stops new self-serve fine-tuning jobs"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Anthropic first share unlock"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC new Lot 2 deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash prices reported to double"
+  },
+  {
+   "date": "2027-01-25",
+   "text": "Google and Kaggle AI Evaluation Intensive starts"
+  }
+ ],
+ "question": "Does your gateway hold each model's price schedule with effective dates, and would it warn you before the next scheduled increase, rather than after the invoice?"
+}

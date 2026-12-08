@@ -4070,5 +4070,118 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Introductory prices end, agents share context",
+    "summary": "Google's introductory Gemini prices have ended, and a January step is next, which matters for budgets. Also: big vendors pledge agents that share context, Google brings back a free course on testing agents, and where the AI Act deadlines stand after the Digital Omnibus.",
+    "headlines": [
+      "Gemini introductory prices double",
+      "Big vendors pledge agents that share context",
+      "Google's free course on testing agents"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Quality",
+      "Regulation"
+    ],
+    "topics": [
+      "Gemini",
+      "Google",
+      "AI cost control",
+      "Agent interoperability",
+      "NVIDIA",
+      "OpenAI",
+      "Model evaluation",
+      "EU AI Act",
+      "Digital Omnibus"
+    ],
+    "sources": [
+      {
+        "title": "Bearly: Gemini API pricing, cost per million tokens for every Gemini model",
+        "url": "https://bearly.ai/guides/gemini-api-pricing",
+        "primary": false
+      },
+      {
+        "title": "Maximem: Gemini API pricing 2026",
+        "url": "https://www.maximem.ai/blog/gemini-api-pricing-2026",
+        "primary": false
+      },
+      {
+        "title": "IntuitionLabs: LLM API pricing 2026, OpenAI, Gemini, Claude and Grok",
+        "url": "https://intuitionlabs.ai/articles/llm-api-pricing-comparison-2025",
+        "primary": false
+      },
+      {
+        "title": "The Independent AI: Nvidia, Microsoft, OpenAI and Notion promise agents that share context",
+        "url": "https://theindependentai.com/news/2026-12-08/interoperable-context-agents-share-context",
+        "primary": false
+      },
+      {
+        "title": "WorldAttention: Daily Technology and Business Briefing, 2026-12-08",
+        "url": "https://worldattention.com/daily-briefing/2026-12-08",
+        "primary": false
+      },
+      {
+        "title": "The Independent AI: Google and Kaggle's free five-day course on testing AI agents",
+        "url": "https://theindependentai.com/news/2026-12-08/google-kaggle-ai-evaluation-intensive",
+        "primary": false
+      },
+      {
+        "title": "Cloud Security Alliance: EU AI Act high-risk deadline pushed to December 2027",
+        "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-omnibus-vii-deadline-delay-20260/",
+        "primary": false
+      },
+      {
+        "title": "Usercentrics: EU AI Act deal, Digital Omnibus now in force",
+        "url": "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/",
+        "primary": false
+      },
+      {
+        "title": "Elevate Consult: Digital Omnibus AI Act, what changed and new deadlines",
+        "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-08T04:06:15+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-08",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-08/episode-2026-12-08.mp3",
+    "audio_bytes": 5353875,
+    "duration_seconds": 334.62857142857143,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 17.7,
+        "title": "Story of the day: Gemini introductory prices double"
+      },
+      {
+        "start": 112.9,
+        "title": "Platform: Agent interoperability"
+      },
+      {
+        "start": 161.9,
+        "title": "Quality: Model evaluation"
+      },
+      {
+        "start": 207.1,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 260.8,
+        "title": "Number of the day"
+      },
+      {
+        "start": 279.2,
+        "title": "What to watch"
+      },
+      {
+        "start": 313.9,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
