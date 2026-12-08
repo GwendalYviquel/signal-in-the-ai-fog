@@ -163,5 +163,10 @@
   "title": "Agents at the checkout gate",
   "first_seen_live": "2026-12-07T11:26:42+00:00",
   "minutes_after_publication": 500
+ },
+ "2026-12-08": {
+  "title": "Introductory prices end, agents share context",
+  "first_seen_live": "2026-12-08T13:06:51+00:00",
+  "minutes_after_publication": 601
  }
 }
