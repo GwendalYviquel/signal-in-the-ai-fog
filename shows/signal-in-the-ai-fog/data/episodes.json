@@ -4183,5 +4183,118 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "GPT-6.2 prices, and a retirement on Friday",
+    "summary": "OpenAI publishes GPT-6.2 Astra and Sol prices, with a deep discount on cached input, while a tracker lists GPT-5 and o3 retirements for Friday. Also: Mistral's open-weight Clipstral and Crashtral plans, an unconfirmed claim that agents now dominate router traffic, and a reminder to test vendor retrieval scores.",
+    "headlines": [
+      "OpenAI's GPT-6.2 prices and GPT-5 retirement",
+      "Mistral's open-weight Clipstral and Crashtral",
+      "Agents may now dominate router traffic"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Quality",
+      "Regulation"
+    ],
+    "topics": [
+      "OpenAI",
+      "AI cost control",
+      "Mistral",
+      "Open-weight models",
+      "OpenRouter",
+      "AI gateways",
+      "Model evaluation",
+      "EU AI Act",
+      "Digital Omnibus"
+    ],
+    "sources": [
+      {
+        "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+        "primary": true
+      },
+      {
+        "title": "Erratums: AI Model Shutdowns in December 2026, is your app affected",
+        "url": "https://www.erratums.com/blogs/ai-model-shutdowns-december-2026",
+        "primary": false
+      },
+      {
+        "title": "Dataconomy: Mistral releases Clipstral for image, video and text search",
+        "url": "https://dataconomy.com/2026/12/08/mistral-releases-clipstral-for-image-video-and-text-search/",
+        "primary": false
+      },
+      {
+        "title": "Neoteo: Mistral announces Clipstral for image and video search",
+        "url": "https://www.neoteo.com/en/mistral-announces-clipstral-for-image-and-video-search",
+        "primary": false
+      },
+      {
+        "title": "WorldAttention: Mistral AI unveils Crashtral physics model",
+        "url": "https://worldattention.com/stories/mistral-ai-crashtral-physics-foundation-model-launch-december-2026-09d41ccf44",
+        "primary": false
+      },
+      {
+        "title": "AGI Hunt: AI News Daily 2026-12-09",
+        "url": "https://agihunt.info/en/daily/2026-12-09",
+        "primary": false
+      },
+      {
+        "title": "AI Chamber: AI Act, what applies from 2 December 2026",
+        "url": "https://aichamber.eu/ai-act-what-applies-from-2-december-2026/",
+        "primary": false
+      },
+      {
+        "title": "CASRAI: EU AI Act December 2 deadline, Article 50 marking and bans",
+        "url": "https://casrai.org/news/eu-ai-act-december-2-article-50-synthetic-content-marking-deadline-2026",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-09T04:06:24+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-09",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-09/episode-2026-12-09.mp3",
+    "audio_bytes": 5888401,
+    "duration_seconds": 368.0391836734694,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 21.1,
+        "title": "Story of the day: OpenAI's GPT-6.2 prices and GPT-5 retirement"
+      },
+      {
+        "start": 125.8,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 173.6,
+        "title": "Platform: OpenRouter"
+      },
+      {
+        "start": 213.9,
+        "title": "Quality: Mistral"
+      },
+      {
+        "start": 248.1,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 291.8,
+        "title": "Number of the day"
+      },
+      {
+        "start": 311.9,
+        "title": "What to watch"
+      },
+      {
+        "start": 347.8,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

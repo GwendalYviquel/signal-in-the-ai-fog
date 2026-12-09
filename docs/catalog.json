@@ -16,6 +16,122 @@
  },
  "episodes": [
   {
+   "date": "2026-12-09",
+   "status": "published",
+   "title": "GPT-6.2 prices, and a retirement on Friday",
+   "summary": "OpenAI publishes GPT-6.2 Astra and Sol prices, with a deep discount on cached input, while a tracker lists GPT-5 and o3 retirements for Friday. Also: Mistral's open-weight Clipstral and Crashtral plans, an unconfirmed claim that agents now dominate router traffic, and a reminder to test vendor retrieval scores.",
+   "headlines": [
+    "OpenAI's GPT-6.2 prices and GPT-5 retirement",
+    "Mistral's open-weight Clipstral and Crashtral",
+    "Agents may now dominate router traffic"
+   ],
+   "themes": [
+    "Models and vendors",
+    "Sovereignty and Europe",
+    "Platform",
+    "Quality",
+    "Regulation"
+   ],
+   "topics": [
+    "OpenAI",
+    "AI cost control",
+    "Mistral",
+    "Open-weight models",
+    "OpenRouter",
+    "AI gateways",
+    "Model evaluation",
+    "EU AI Act",
+    "Digital Omnibus"
+   ],
+   "page": "episodes/2026-12-09.html",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Opening"
+    },
+    {
+     "start": 21.1,
+     "title": "Story of the day: OpenAI's GPT-6.2 prices and GPT-5 retirement"
+    },
+    {
+     "start": 125.8,
+     "title": "Sovereignty and Europe: Mistral"
+    },
+    {
+     "start": 173.6,
+     "title": "Platform: OpenRouter"
+    },
+    {
+     "start": 213.9,
+     "title": "Quality: Mistral"
+    },
+    {
+     "start": 248.1,
+     "title": "Regulation: EU AI Act"
+    },
+    {
+     "start": 291.8,
+     "title": "Number of the day"
+    },
+    {
+     "start": 311.9,
+     "title": "What to watch"
+    },
+    {
+     "start": 347.8,
+     "title": "Question for your team"
+    }
+   ],
+   "corrections": [],
+   "duration_seconds": 368,
+   "downloads": null,
+   "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-09/episode-2026-12-09.mp3",
+   "spotify_url": "",
+   "sources": [
+    {
+     "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+     "primary": true
+    },
+    {
+     "title": "Erratums: AI Model Shutdowns in December 2026, is your app affected",
+     "url": "https://www.erratums.com/blogs/ai-model-shutdowns-december-2026",
+     "primary": false
+    },
+    {
+     "title": "Dataconomy: Mistral releases Clipstral for image, video and text search",
+     "url": "https://dataconomy.com/2026/12/08/mistral-releases-clipstral-for-image-video-and-text-search/",
+     "primary": false
+    },
+    {
+     "title": "Neoteo: Mistral announces Clipstral for image and video search",
+     "url": "https://www.neoteo.com/en/mistral-announces-clipstral-for-image-and-video-search",
+     "primary": false
+    },
+    {
+     "title": "WorldAttention: Mistral AI unveils Crashtral physics model",
+     "url": "https://worldattention.com/stories/mistral-ai-crashtral-physics-foundation-model-launch-december-2026-09d41ccf44",
+     "primary": false
+    },
+    {
+     "title": "AGI Hunt: AI News Daily 2026-12-09",
+     "url": "https://agihunt.info/en/daily/2026-12-09",
+     "primary": false
+    },
+    {
+     "title": "AI Chamber: AI Act, what applies from 2 December 2026",
+     "url": "https://aichamber.eu/ai-act-what-applies-from-2-december-2026/",
+     "primary": false
+    },
+    {
+     "title": "CASRAI: EU AI Act December 2 deadline, Article 50 marking and bans",
+     "url": "https://casrai.org/news/eu-ai-act-december-2-article-50-synthetic-content-marking-deadline-2026",
+     "primary": false
+    }
+   ],
+   "transcript": "Good morning, it's Wednesday, December 9. This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI. Today: OpenAI's GPT-6.2 prices and GPT-5 retirement, Mistral's open-weight Clipstral and Crashtral, and Agents may now dominate router traffic.\n\nFirst, the story of the day.\n\nOpenAI's launch page for GPT-6.2 Astra and GPT-6.2 Sol lists the API prices. Astra costs eight dollars per million input tokens, forty cents per million cached input tokens, and forty dollars per million output tokens. OpenAI says that is twenty percent lower than GPT-6 Astra on input and output, with a sixty percent cut on cached input. Sol keeps the GPT-6.1 Sol rates: two dollars per million input tokens, ten cents per million cached input tokens, and ten dollars per million output tokens. Both models are available in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu plans. OpenAI cites a Cognition coding benchmark where Sol comes within half a point of Astra at about one fifth of the cost. Separately, a deprecation tracker lists the GPT-5 family and o3 as shut down on December eleventh, with gpt-6.2-sol named as the main replacement. I did not check that against OpenAI's own deprecations page.\n\nThe read here: the headline discount matters less than the cached-input price, which makes long, repeated agent context far cheaper. The cost-per-task claim comes from OpenAI, so test it. For a platform team, three jobs follow. Update the price table in your gateway. Rerun your own evaluation set on Sol before paying for Astra. And check whether anything still calls GPT-5 or o3 by name before Friday. Alias routing, rather than hard-coded model names, makes forced migrations a configuration change.\n\nNext, Sovereignty and Europe.\n\nPress reports say Mistral has announced Clipstral, a model for image, video and text search. Weights and inference code are open under Apache 2.0. Mistral says it can run on a single NVIDIA H100 or H200, on-premises or in a private cloud. Separately, reports say Crashtral is an early preview for enterprise evaluation, with open weights planned for January 2027.\n\nWhy it matters: a European lab is shipping models you can host yourself, under a permissive licence, on one GPU. For a platform team, that makes a sovereign retrieval layer realistic. Worth watching: whether the Crashtral weights actually appear in January, and under which licence.\n\nNext, Platform.\n\nUnconfirmed: a daily digest from AGI Hunt says OpenRouter's State of AI 2026 report finds agents now send seventy-nine percent of tokens. It reports an average of eighty-six thousand tokens per request, about twenty-four times human usage. I could not open the report itself.\n\nReading between the lines: if the figures hold, traffic shaped by agents looks very different from chat. Large requests and long contexts mean quotas, caching and budgets should be set per agent and per task, not per user. Treat the figures as a lead until you see the report.\n\nNext, Quality.\n\nMistral reports that Clipstral scores eighty point two for image retrieval and sixty-four for video retrieval, measured as top-ranked matches. The video test used sixteen evenly spaced frames per clip.\n\nWhat this really signals: a vendor score tells you how the model did on the vendor's data. For a retailer with product images or short clips, build a small labelled set from your own catalogue. Compare against your current embedder, and report results at several cut-offs, not only the top match.\n\nNext, Regulation.\n\nAccording to analyses from the AI Chamber and CASRAI, since December second the AI Act's Article 50 marking duty applies to every generative system on the EU market, including those launched before August second, 2026. Two new bans also apply, on non-consensual intimate imagery and child abuse material. The legal vehicle is the Digital Omnibus. I found no vendor publishing marking evidence.\n\nThe bigger picture: the grace period is over, and the burden now sits with whoever puts the output in front of a customer. For a platform team, ask each model vendor how outputs are marked, and keep that evidence on file.\n\nThe number of the day.\n\nSixty percent. That is OpenAI's cited cut on cached input for GPT-6.2 Astra, compared with GPT-6 Astra. Cached input now costs forty cents per million tokens, against eight dollars for standard input. For agents resending long context, caching drives the bill.\n\nWhat to watch.\n\nDecember eleventh: a tracker lists the shutdown of the GPT-5 family and o3. December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives. December thirtieth: EuroHPC's new Lot 2 deadline. January first: Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers. January twenty-fifth: Google and Kaggle's evaluation course. Ongoing: Mistral's Crashtral weights in January, whether Amazon and Meta agree a Muse deal, and Bedrock Gateway pricing.\n\nAnd a question for your team.\n\nWhich model names are hard-coded in your applications today, and could you move them to a new model within a day, with evaluation results in hand?\n\nThat's it for today. Sources are in the episode description. This was Signal in the AI Fog. See you tomorrow."
+  },
+  {
    "date": "2026-12-08",
    "status": "published",
    "title": "Introductory prices end, agents share context",

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 21.1,
+   "title": "Story of the day: OpenAI's GPT-6.2 prices and GPT-5 retirement"
+  },
+  {
+   "startTime": 125.8,
+   "title": "Sovereignty and Europe: Mistral"
+  },
+  {
+   "startTime": 173.6,
+   "title": "Platform: OpenRouter"
+  },
+  {
+   "startTime": 213.9,
+   "title": "Quality: Mistral"
+  },
+  {
+   "startTime": 248.1,
+   "title": "Regulation: EU AI Act"
+  },
+  {
+   "startTime": 291.8,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 311.9,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 347.8,
+   "title": "Question for your team"
+  }
+ ]
+}
