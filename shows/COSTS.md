@@ -23,6 +23,6 @@ Every run counts, failed ones and checks included: they are part of what an epis
 
 | Show | Episodes published | Claude per episode | ElevenLabs characters per episode | Downloads | Claude per download |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Signal in the AI Fog | 38 | $0.59 | 4,942 | 89 | $0.253 |
+| Signal in the AI Fog | 38 | $0.59 | 4,942 | 92 | $0.245 |
 | Signal in the Tax Fog | 8 | $1.23 | 8,417 | 17 | $0.580 |
 | Signal in the HR Fog | 8 | $1.60 | 8,534 | 18 | $0.712 |
