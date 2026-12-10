@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 18.7,
+   "title": "Story of the day: Nvidia's delayed filing flags export probes"
+  },
+  {
+   "startTime": 108.2,
+   "title": "Models and vendors: OpenAI"
+  },
+  {
+   "startTime": 160.6,
+   "title": "Sovereignty and Europe: Mistral"
+  },
+  {
+   "startTime": 206.0,
+   "title": "Quality: Model evaluation"
+  },
+  {
+   "startTime": 252.3,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 285.1,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 301.3,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 338.3,
+   "title": "Question for your team"
+  }
+ ]
+}

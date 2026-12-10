@@ -1,0 +1,146 @@
+{
+ "title": "Nvidia's late filing, and a GPT-5 deadline",
+ "summary": "Nvidia's delayed quarterly filing puts export-control probes and possible customer audits on the record, which matters for GPU capacity planning. Also: OpenAI retires GPT-5 and o3 tomorrow, Mistral Cloud serves a third-party model from day zero, a new Kaggle fund for benchmarks, and a closer look at how agent shopping is measured.",
+ "headlines": [
+  "Nvidia's delayed filing flags export probes",
+  "OpenAI retires GPT-5 and o3 tomorrow",
+  "Mistral Cloud serves GLM-5.4 from day zero"
+ ],
+ "story_of_the_day": {
+  "theme": "Platform",
+  "facts": "According to CNBC, Nvidia has filed its delayed 10-Q. According to the filing, an investigation is reviewing whether export control rules were violated, and the company found material weaknesses in its internal controls over financial reporting. Those weaknesses did not change previously issued financial statements. CNBC reports that the SEC, the Justice Department and the Commerce Department are looking into matters related to Megaspeed and others. Nvidia says it is reviewing Taiwan deliveries of its most powerful chips and would self-report any violations. It warns of fines it views as potentially material, and of extra due diligence and audits on customers that could suspend or cancel sales. It says it cannot estimate a loss. I found no announced change to supply or pricing.",
+  "read": "The read here: this is a risk disclosure, not a supply cut. But it puts a possible tightening of GPU sales on the record. For a platform team, three checks follow. How much of your inference capacity depends on one chip vendor and one cloud? Do your capacity contracts say what happens if a provider's own allocation shrinks? And can your gateway shift load to other hardware, or to hosted APIs, without a rewrite? Most likely nothing changes next quarter. But these questions are cheaper to ask now than during a shortage.",
+  "label": "confirmed",
+  "topics": [
+   "NVIDIA",
+   "GPU pricing"
+  ],
+  "sources": [
+   {
+    "title": "SEC: NVIDIA quarterly report for the period ended October 25, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+    "primary": true
+   },
+   {
+    "title": "CNBC: Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Models and vendors",
+   "facts": "Trackers citing OpenAI's deprecations page say six API models stop accepting requests tomorrow, December eleventh: gpt-5, its mini, nano and pro versions, o3 and o3-pro. The notice was posted on June eleventh. Suggested replacements are gpt-6.2-sol, gpt-6.1-terra and gpt-6-luna. Custom GPTs in ChatGPT also retire that day, with approved Enterprise deferrals to February twenty-eighth. I did not open OpenAI's page itself.",
+   "read": "What this really signals: six months of notice still ends in a scramble when model names are hard-coded. For a platform team, check gateway logs today for calls to the retired names. Then confirm the replacement was evaluated, not just substituted.",
+   "label": "reported",
+   "topics": [
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "title": "FourWeekMBA: OpenAI shuts off GPT-5, o3 and 4 other API models on Dec. 11",
+     "url": "https://fourweekmba.com/ai-openai-shuts-off-gpt-5-o3-and-4-other-api-models-on-dec-11/",
+     "primary": false
+    },
+    {
+     "title": "TecAdmin: OpenAI shuts down GPT-5, GPT-5 mini and o3 on 11 December 2026",
+     "url": "https://tecadmin.net/openai-gpt-5-o3-shutdown-december-2026/",
+     "primary": false
+    },
+    {
+     "title": "Bearly: AI model deprecations, shutdown dates for OpenAI, Claude and Gemini",
+     "url": "https://bearly.ai/guides/ai-model-deprecations",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "Mistral's own news page lists Multimodal Embed, also called Clipstral, as an open-weight model of one point two billion parameters for images, video and multilingual text. It also lists GLM-5.4, Z.ai's coding and agentic model, available on Mistral Cloud from day zero, with image input and a one million token context window. I did not see prices or regions.",
+   "read": "Why it matters: a European platform is serving another lab's open model on launch day, next to its own. For a platform team, that makes a European-hosted route plausible beyond Mistral's models. Check residency terms and the model's licence before routing anything sensitive.",
+   "label": "confirmed",
+   "topics": [
+    "Mistral",
+    "Open-weight models"
+   ],
+   "sources": [
+    {
+     "title": "Mistral: Latest news",
+     "url": "https://mistral.ai/news/",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "theme": "Quality",
+   "facts": "According to The Independent AI, Google, Kaggle and Google DeepMind launched a five million dollar Kaggle Benchmark Fund covering 2026 and 2027. It offers funding, compute, engineering help and leaderboard upkeep to researchers, nonprofits, practitioners and companies building new evaluations. Applications are rolling. I found no Google announcement.",
+   "read": "Reading between the lines: evaluation work is moving into funded public benchmarks, alongside the course announced on Tuesday. For an evaluation team, public tests will still miss your catalogue, languages and tone. Consider a domain test, if your data rules allow, and ask who owns the results.",
+   "label": "reported",
+   "topics": [
+    "Model evaluation",
+    "Google"
+   ],
+   "sources": [
+    {
+     "title": "The Independent AI: Kaggle's $5M fund to pay builders to create AI tests",
+     "url": "https://theindependentai.com/news/2026-12-10/kaggle-5m-benchmark-fund",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "In its own Cyber Week release, Salesforce says one in five shoppers started shopping with AI, and brands with AI shopper agents grew sales sixty-nine percent faster than traditional ones.",
+   "read": "The bigger picture: discovery and purchase are different measures. Shoppers starting with AI does not mean agents placed the order. For a retailer, count agent-referred visits and agent-placed orders separately. Treat vendor uplift figures as claims until you see the comparison group.",
+   "label": "reported",
+   "topics": [
+    "Agentic commerce"
+   ],
+   "sources": [
+    {
+     "title": "Salesforce: The first agentic holiday season, record Cyber Week",
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+     "primary": true
+    },
+    {
+     "title": "Agentic Commerce Frontier: Black Friday 2026, what the agentic commerce data really tells us",
+     "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "One hundred eighty-three days. That is the notice OpenAI gave, from June eleventh, before retiring gpt-5 and o3 tomorrow. Even a six-month warning ends in breakage when model names are hard-coded.",
+  "source": {
+   "title": "FourWeekMBA: OpenAI shuts off GPT-5, o3 and 4 other API models on Dec. 11",
+   "url": "https://fourweekmba.com/ai-openai-shuts-off-gpt-5-o3-and-4-other-api-models-on-dec-11/",
+   "primary": false
+  }
+ },
+ "what_to_watch": "December eleventh: OpenAI retires gpt-5 and o3 in its API. December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives. December thirtieth: EuroHPC's new Lot 2 deadline. January first: Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers. January fourteenth: a tracker lists GPT-4o and GPT-4.1 snapshot shutdowns. Ongoing: Nvidia's investigations, Mistral's Crashtral weights, an Amazon and Meta Muse deal, and Bedrock Gateway pricing.",
+ "agenda": [
+  {
+   "date": "2026-12-11",
+   "text": "OpenAI retires gpt-5, o3 and related API models"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "OpenAI ends new self-serve fine-tuning jobs; Anthropic first share unlock"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC new Lot 2 deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash price step-up, per trackers"
+  },
+  {
+   "date": "2027-01-14",
+   "text": "GPT-4o and GPT-4.1 snapshot shutdowns, per a tracker"
+  }
+ ],
+ "question": "If a provider cut your GPU allocation by a quarter next month, which workloads would you move first, and where would they run?"
+}
