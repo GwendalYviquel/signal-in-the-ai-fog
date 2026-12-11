@@ -4413,5 +4413,112 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "The AI gateway becomes a cloud product",
+    "summary": "Friday's deeper look: Microsoft makes its AI gateway generally available while AWS opens a gated preview, and what that means for owning your cost and routing policy. Also: Claude Duet drops its waitlist, reported EU AI Act probes of OpenAI and Anthropic, and a new retail initiative on agentic commerce.",
+    "headlines": [
+      "Hyperscalers turn the AI gateway into a product",
+      "Claude Duet drops its waitlist",
+      "Brussels weighs first AI Act probes of OpenAI and Anthropic"
+    ],
+    "themes": [
+      "Platform",
+      "Models and vendors",
+      "Regulation",
+      "Retail and agents"
+    ],
+    "topics": [
+      "AI gateways",
+      "AI cost control",
+      "Microsoft Foundry",
+      "Claude Duet",
+      "Anthropic",
+      "EU AI Act",
+      "AI Office",
+      "Agentic commerce"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft Tech Community: Azure AI Gateway is now generally available",
+        "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644",
+        "primary": true
+      },
+      {
+        "title": "AWS: Amazon Bedrock Gateway preview",
+        "url": "https://pages.awscloud.com/Amazon-Bedrock-Gateway-Preview.html",
+        "primary": true
+      },
+      {
+        "title": "Langfuse: Launching the Langfuse AI Gateway, public beta",
+        "url": "https://langfuse.com/changelog/2026-11-04-ai-gateway-public-beta",
+        "primary": true
+      },
+      {
+        "title": "AWS News: Amazon Bedrock Gateway and smart routing are now available in gated preview",
+        "url": "https://aws-news.com/article/2026-12-01-amazon-bedrock-gateway-and-smart-routing-are-now-available-in-gated-preview",
+        "primary": false
+      },
+      {
+        "title": "Beri: AWS previews Bedrock Gateway to cap spend before model calls",
+        "url": "https://www.beri.net/article/amazon-bedrock-gateway-per-user-dollar-spend-limits-smart-routing-40-50-percent-claim-shadow-mode-gated-preview-no-pricing-okta-entra-litellm-gateway",
+        "primary": false
+      },
+      {
+        "title": "XDA Developers: You no longer have to wait for Claude Duet as Anthropic expands access",
+        "url": "https://xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access",
+        "primary": false
+      },
+      {
+        "title": "NeoTeo: EU AI Act enforcement, what the Commission has confirmed about OpenAI and Anthropic",
+        "url": "https://www.neoteo.com/en/eu-ai-act-enforcement-what-the-commission-has-confirmed-about-openai-and-anthropic",
+        "primary": false
+      },
+      {
+        "title": "Mass Market Retailers: NRF, PwC launch trusted agentic commerce initiative",
+        "url": "https://massmarketretailers.com/nrf-pwc-launch-trusted-agentic-commerce-initiative/",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-11T04:06:23+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-11",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-11/episode-2026-12-11.mp3",
+    "audio_bytes": 5428273,
+    "duration_seconds": 339.2783673469388,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 20.3,
+        "title": "Story of the day: Hyperscalers turn the AI gateway into a product"
+      },
+      {
+        "start": 131.9,
+        "title": "Models and vendors: Claude Duet"
+      },
+      {
+        "start": 177.3,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 220.4,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 268.3,
+        "title": "Number of the day"
+      },
+      {
+        "start": 284.2,
+        "title": "What to watch"
+      },
+      {
+        "start": 317.8,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.644
+Good morning, it's Friday, December 11.
+
+00:00:02.712 --> 00:00:09.831
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.898 --> 00:00:20.203
+Today: Hyperscalers turn the AI gateway into a product, Claude Duet drops its waitlist, and Brussels weighs first AI Act probes of OpenAI and Anthropic.
+
+00:00:20.271 --> 00:00:22.170
+First, the story of the day.
+
+00:00:22.237 --> 00:00:27.051
+Microsoft announced general availability of Azure AI Gateway at Ignite.
+
+00:00:27.119 --> 00:00:31.661
+It is now a standalone service, no longer a tier of API Management.
+
+00:00:31.729 --> 00:00:42.915
+It routes apps and agents to models and tools from Foundry, OpenAI, Anthropic, Amazon Bedrock, Google Vertex AI, or any OpenAI-compatible endpoint, with cost limits.
+
+00:00:42.983 --> 00:00:50.848
+It runs in seventeen Azure regions, with per-use pricing and ten thousand free requests per subscription each month.
+
+00:00:50.915 --> 00:00:56.407
+On December first, AWS opened Bedrock Gateway and smart routing in gated preview.
+
+00:00:56.475 --> 00:01:04.204
+The gateway enforces daily, weekly or monthly dollar limits per user, group or role, and supports fallback models.
+
+00:01:04.271 --> 00:01:10.102
+AWS reports forty to fifty percent lower inference cost from routing in early results.
+
+00:01:10.170 --> 00:01:15.797
+One report says AWS has published no pricing, regions or general availability date.
+
+00:01:15.865 --> 00:01:22.780
+On November fourth, Langfuse put its own gateway in public beta, hosted in the EU among other regions.
+
+00:01:23.380 --> 00:01:28.176
+The bigger picture: the gateway is leaving the do-it-yourself layer.
+
+00:01:28.247 --> 00:01:36.851
+Both big clouds now sell one, and each fronts rival models while tying identity, spend limits and logs to its own console.
+
+00:01:36.922 --> 00:01:47.360
+This week's other stories, a price step on Gemini, cached-input discounts, a model retirement today, are exactly the events a gateway should absorb.
+
+00:01:47.431 --> 00:01:49.970
+So the question is not build or buy.
+
+00:01:50.040 --> 00:01:55.965
+It is where your policy lives: price schedules, quotas, fallbacks, retirement dates.
+
+00:01:56.035 --> 00:01:59.633
+Keep that as portable configuration you can export.
+
+00:01:59.703 --> 00:02:07.179
+Treat the routing savings as a vendor claim, and test them in shadow mode against your own evaluation set.
+
+00:02:07.250 --> 00:02:11.270
+Worth watching: Bedrock pricing and general availability.
+
+00:02:11.870 --> 00:02:13.599
+Next, Models and vendors.
+
+00:02:13.669 --> 00:02:24.944
+According to XDA Developers, Anthropic has removed the waitlist for Claude Duet for Pro, Max, Ultra and Team subscribers, and opened it in more than 150 countries.
+
+00:02:25.013 --> 00:02:26.742
+Duet had been in preview.
+
+00:02:26.811 --> 00:02:32.138
+It acts proactively, finishing tasks and reminding users of what needs doing.
+
+00:02:32.207 --> 00:02:37.810
+I found no Anthropic announcement, and nothing on API access or enterprise terms.
+
+00:02:38.410 --> 00:02:46.855
+Reading between the lines: a proactive agent reaching individual subscribers is a shadow-IT question before it is a platform one.
+
+00:02:46.920 --> 00:02:56.740
+For a platform team, check which staff already use it, what data it can reach, and whether your policy covers assistants that act without being asked.
+
+00:02:57.350 --> 00:02:58.373
+Next, Regulation.
+
+00:02:58.433 --> 00:03:10.408
+According to NeoTeo, the European Commission said on November twenty-fifth that OpenAI and Anthropic each answered two AI Act information requests, the latest replies arriving November twenty-fourth.
+
+00:03:10.469 --> 00:03:15.223
+Bloomberg reports formal proceedings could open in December or slip to January.
+
+00:03:15.283 --> 00:03:21.120
+The Commission's enforcement powers over general-purpose models applied from August second, 2026.
+
+00:03:21.720 --> 00:03:27.085
+Why it matters: this would be the first live test of the general-purpose model rules.
+
+00:03:27.148 --> 00:03:31.187
+For a retailer building on these vendors, nothing changes today.
+
+00:03:31.250 --> 00:03:39.770
+Ask each vendor what it will share on evaluation and monitoring, and keep a fallback model ready in your gateway if a dispute drags on.
+
+00:03:40.370 --> 00:03:41.951
+Next, Retail and agents.
+
+00:03:42.017 --> 00:03:49.591
+On December tenth, the National Retail Federation and PwC US announced the NRF Trusted Agentic Commerce Initiative.
+
+00:03:49.656 --> 00:03:53.806
+It aims to help retailers shape the agentic commerce ecosystem.
+
+00:03:53.872 --> 00:04:04.278
+Possible future work includes educating lawmakers, policy recommendations, shaping technical and industry standards, and assessing retailer-specific guidance.
+
+00:04:04.343 --> 00:04:07.900
+The coverage I found gives no member list or timeline.
+
+00:04:08.500 --> 00:04:15.151
+What this really signals: retailers do not want payment firms and platforms to write the rules alone.
+
+00:04:15.217 --> 00:04:18.708
+It is a US effort, so watch for European equivalents.
+
+00:04:18.774 --> 00:04:27.730
+For a retailer, write your own position now: which agents you admit, with what limits, and who answers when an agent's order goes wrong.
+
+00:04:28.330 --> 00:04:29.808
+The number of the day.
+
+00:04:29.875 --> 00:04:31.421
+Forty to fifty percent.
+
+00:04:31.488 --> 00:04:40.760
+That is the inference cost reduction AWS reports from Bedrock smart routing in early results, against always using the most capable model.
+
+00:04:40.827 --> 00:04:44.052
+It is a vendor claim, so test it in shadow mode.
+
+00:04:44.119 --> 00:04:45.060
+What to watch.
+
+00:04:45.127 --> 00:04:52.450
+December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives.
+
+00:04:52.518 --> 00:04:55.810
+December thirtieth: EuroHPC's new Lot 2 deadline.
+
+00:04:55.877 --> 00:05:00.916
+January first: Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers.
+
+00:05:00.983 --> 00:05:05.485
+January twenty-fifth: Google and Kaggle's evaluation course starts.
+
+00:05:05.552 --> 00:05:17.713
+Ongoing: Bedrock Gateway pricing and availability, possible Commission proceedings against OpenAI and Anthropic, Mistral's Crashtral weights in January, and Nvidia's investigations.
+
+00:05:17.780 --> 00:05:19.728
+And a question for your team.
+
+00:05:19.796 --> 00:05:31.822
+If you had to move budgets, fallbacks and model retirement dates from your gateway to another product next month, which parts are exportable configuration and which are locked in?
+
+00:05:31.889 --> 00:05:33.233
+That's it for today.
+
+00:05:33.300 --> 00:05:35.921
+Sources are in the episode description.
+
+00:05:35.988 --> 00:05:38.003
+This was Signal in the AI Fog.
+
+00:05:38.071 --> 00:05:39.280
+See you on Monday.

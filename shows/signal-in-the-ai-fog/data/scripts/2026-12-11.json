@@ -1,0 +1,132 @@
+{
+ "title": "The AI gateway becomes a cloud product",
+ "summary": "Friday's deeper look: Microsoft makes its AI gateway generally available while AWS opens a gated preview, and what that means for owning your cost and routing policy. Also: Claude Duet drops its waitlist, reported EU AI Act probes of OpenAI and Anthropic, and a new retail initiative on agentic commerce.",
+ "headlines": [
+  "Hyperscalers turn the AI gateway into a product",
+  "Claude Duet drops its waitlist",
+  "Brussels weighs first AI Act probes of OpenAI and Anthropic"
+ ],
+ "story_of_the_day": {
+  "theme": "Platform",
+  "facts": "Microsoft announced general availability of Azure AI Gateway at Ignite. It is now a standalone service, no longer a tier of API Management. It routes apps and agents to models and tools from Foundry, OpenAI, Anthropic, Amazon Bedrock, Google Vertex AI, or any OpenAI-compatible endpoint, with cost limits. It runs in seventeen Azure regions, with per-use pricing and ten thousand free requests per subscription each month. On December first, AWS opened Bedrock Gateway and smart routing in gated preview. The gateway enforces daily, weekly or monthly dollar limits per user, group or role, and supports fallback models. AWS reports forty to fifty percent lower inference cost from routing in early results. One report says AWS has published no pricing, regions or general availability date. On November fourth, Langfuse put its own gateway in public beta, hosted in the EU among other regions.",
+  "read": "The bigger picture: the gateway is leaving the do-it-yourself layer. Both big clouds now sell one, and each fronts rival models while tying identity, spend limits and logs to its own console. This week's other stories, a price step on Gemini, cached-input discounts, a model retirement today, are exactly the events a gateway should absorb. So the question is not build or buy. It is where your policy lives: price schedules, quotas, fallbacks, retirement dates. Keep that as portable configuration you can export. Treat the routing savings as a vendor claim, and test them in shadow mode against your own evaluation set. Worth watching: Bedrock pricing and general availability.",
+  "label": "confirmed",
+  "topics": [
+   "AI gateways",
+   "AI cost control",
+   "Microsoft Foundry"
+  ],
+  "sources": [
+   {
+    "title": "Microsoft Tech Community: Azure AI Gateway is now generally available",
+    "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644",
+    "primary": true
+   },
+   {
+    "title": "AWS: Amazon Bedrock Gateway preview",
+    "url": "https://pages.awscloud.com/Amazon-Bedrock-Gateway-Preview.html",
+    "primary": true
+   },
+   {
+    "title": "Langfuse: Launching the Langfuse AI Gateway, public beta",
+    "url": "https://langfuse.com/changelog/2026-11-04-ai-gateway-public-beta",
+    "primary": true
+   },
+   {
+    "title": "AWS News: Amazon Bedrock Gateway and smart routing are now available in gated preview",
+    "url": "https://aws-news.com/article/2026-12-01-amazon-bedrock-gateway-and-smart-routing-are-now-available-in-gated-preview",
+    "primary": false
+   },
+   {
+    "title": "Beri: AWS previews Bedrock Gateway to cap spend before model calls",
+    "url": "https://www.beri.net/article/amazon-bedrock-gateway-per-user-dollar-spend-limits-smart-routing-40-50-percent-claim-shadow-mode-gated-preview-no-pricing-okta-entra-litellm-gateway",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Models and vendors",
+   "facts": "According to XDA Developers, Anthropic has removed the waitlist for Claude Duet for Pro, Max, Ultra and Team subscribers, and opened it in more than 150 countries. Duet had been in preview. It acts proactively, finishing tasks and reminding users of what needs doing. I found no Anthropic announcement, and nothing on API access or enterprise terms.",
+   "read": "Reading between the lines: a proactive agent reaching individual subscribers is a shadow-IT question before it is a platform one. For a platform team, check which staff already use it, what data it can reach, and whether your policy covers assistants that act without being asked.",
+   "label": "reported",
+   "topics": [
+    "Claude Duet",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "title": "XDA Developers: You no longer have to wait for Claude Duet as Anthropic expands access",
+     "url": "https://xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "According to NeoTeo, the European Commission said on November twenty-fifth that OpenAI and Anthropic each answered two AI Act information requests, the latest replies arriving November twenty-fourth. Bloomberg reports formal proceedings could open in December or slip to January. The Commission's enforcement powers over general-purpose models applied from August second, 2026.",
+   "read": "Why it matters: this would be the first live test of the general-purpose model rules. For a retailer building on these vendors, nothing changes today. Ask each vendor what it will share on evaluation and monitoring, and keep a fallback model ready in your gateway if a dispute drags on.",
+   "label": "reported",
+   "topics": [
+    "EU AI Act",
+    "AI Office",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "title": "NeoTeo: EU AI Act enforcement, what the Commission has confirmed about OpenAI and Anthropic",
+     "url": "https://www.neoteo.com/en/eu-ai-act-enforcement-what-the-commission-has-confirmed-about-openai-and-anthropic",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "On December tenth, the National Retail Federation and PwC US announced the NRF Trusted Agentic Commerce Initiative. It aims to help retailers shape the agentic commerce ecosystem. Possible future work includes educating lawmakers, policy recommendations, shaping technical and industry standards, and assessing retailer-specific guidance. The coverage I found gives no member list or timeline.",
+   "read": "What this really signals: retailers do not want payment firms and platforms to write the rules alone. It is a US effort, so watch for European equivalents. For a retailer, write your own position now: which agents you admit, with what limits, and who answers when an agent's order goes wrong.",
+   "label": "reported",
+   "topics": [
+    "Agentic commerce"
+   ],
+   "sources": [
+    {
+     "title": "Mass Market Retailers: NRF, PwC launch trusted agentic commerce initiative",
+     "url": "https://massmarketretailers.com/nrf-pwc-launch-trusted-agentic-commerce-initiative/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Forty to fifty percent. That is the inference cost reduction AWS reports from Bedrock smart routing in early results, against always using the most capable model. It is a vendor claim, so test it in shadow mode.",
+  "source": {
+   "title": "AWS News: Amazon Bedrock Gateway and smart routing are now available in gated preview",
+   "url": "https://aws-news.com/article/2026-12-01-amazon-bedrock-gateway-and-smart-routing-are-now-available-in-gated-preview",
+   "primary": false
+  }
+ },
+ "what_to_watch": "December fifteenth: OpenAI stops new self-serve fine-tuning jobs, and Anthropic's first share unlock arrives. December thirtieth: EuroHPC's new Lot 2 deadline. January first: Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers. January twenty-fifth: Google and Kaggle's evaluation course starts. Ongoing: Bedrock Gateway pricing and availability, possible Commission proceedings against OpenAI and Anthropic, Mistral's Crashtral weights in January, and Nvidia's investigations.",
+ "agenda": [
+  {
+   "date": "2026-12-15",
+   "text": "OpenAI stops new self-serve fine-tuning jobs"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Anthropic's first share unlock"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC new Lot 2 deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers"
+  },
+  {
+   "date": "2027-01-25",
+   "text": "Google and Kaggle evaluation course starts"
+  }
+ ],
+ "question": "If you had to move budgets, fallbacks and model retirement dates from your gateway to another product next month, which parts are exportable configuration and which are locked in?"
+}

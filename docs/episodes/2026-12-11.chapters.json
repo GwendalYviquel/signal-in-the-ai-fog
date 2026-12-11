@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 20.3,
+   "title": "Story of the day: Hyperscalers turn the AI gateway into a product"
+  },
+  {
+   "startTime": 131.9,
+   "title": "Models and vendors: Claude Duet"
+  },
+  {
+   "startTime": 177.3,
+   "title": "Regulation: EU AI Act"
+  },
+  {
+   "startTime": 220.4,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 268.3,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 284.2,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 317.8,
+   "title": "Question for your team"
+  }
+ ]
+}
