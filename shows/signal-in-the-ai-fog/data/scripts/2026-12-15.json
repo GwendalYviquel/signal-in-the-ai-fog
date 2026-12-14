@@ -1,0 +1,149 @@
+{
+ "title": "OpenAI closes the fine-tuning door",
+ "summary": "OpenAI stops new self-serve fine-tuning jobs today, freezing existing tuned models on their base snapshots. Also: Mistral's physics model finds its first integrator, the AI Act's high-risk dates as now amended, and a payments suite for agent-placed orders.",
+ "headlines": [
+  "OpenAI ends self-serve fine-tuning today",
+  "Mistral's Crash Dynamics gets a first integrator",
+  "AI Act high-risk rules slip to 2027"
+ ],
+ "story_of_the_day": {
+  "theme": "Platform",
+  "facts": "According to OpenAI's deprecations page, today, December fifteenth, OpenAI stops accepting new self-serve fine-tuning jobs and removes the Fine-tuning tab from its Platform dashboard. The cutoff had been January sixth. The page lists the self-serve fine-tuning API as restricted access. After today, you can no longer create jobs, look up past jobs, or list their events and checkpoints, and the standalone grader endpoints stop too. Existing fine-tuned models keep serving until their base model retires. Separately, Compound reports that OpenAI switched off Agent Builder, its Evals dashboard and stored prompts on November thirtieth.",
+  "read": "The read here: this freezes every tuned model you have on OpenAI. You can serve it, but you cannot retrain it on a newer base, and its life ends with the base snapshot. For a platform team, three actions. Inventory tuned models and the base each one sits on. Make sure training data, evaluation sets and job metadata live in your own storage, not in a vendor dashboard. And test whether prompting, or an open-weight model you host, matches the tuned quality. Then put the retirement dates in your gateway configuration.",
+  "label": "confirmed",
+  "topics": [
+   "OpenAI",
+   "Model evaluation"
+  ],
+  "sources": [
+   {
+    "title": "OpenAI: Deprecations",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "primary": true
+   },
+   {
+    "title": "Compound: OpenAI switched off Agent Builder and Evals. Fine-tuning is next",
+    "url": "https://compound.ie/wealth/openai-developer-platform-shutdowns-fine-tuning/",
+    "primary": false
+   },
+   {
+    "title": "Ideabro: OpenAI ends self-serve fine-tuning on December 15, inventory your tuned models now",
+    "url": "https://www.ideabro.ai/article/openai-ends-self-serve-fine-tuning-on-december-15-inventory-your-tuned-models-now",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "Mistral's news page lists Crash Dynamics, a physics foundation model from its Forged family, introduced on December third. Semafor reports 1.5 billion parameters, trained on 40,000 full vehicle crash simulations. Manufacturing Digital reports Tata Consultancy Services will be the first systems integrator to build on it. A weekly digest says it is partners only for now, with open weights due in January.",
+   "read": "Why it matters: Mistral is extending from language models into industrial models, sold through integrators. For a platform team, European vendors may soon ship non-language models too. Check whether your gateway and evaluation tooling can handle them, and watch the January weights.",
+   "label": "reported",
+   "topics": [
+    "Mistral",
+    "Open-weight models"
+   ],
+   "sources": [
+    {
+     "title": "Mistral: Latest news",
+     "url": "https://mistral.ai/news/",
+     "primary": true
+    },
+    {
+     "title": "Semafor: Mistral's latest AI model tackles physics instead of language",
+     "url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+     "primary": false
+    },
+    {
+     "title": "Manufacturing Digital: TSMC, Mistral and Schneider, top manufacturing news this week",
+     "url": "https://manufacturingdigital.com/operations/tsmc-mistral-schneider-top-manufacturing-news-this-week",
+     "primary": false
+    },
+    {
+     "title": "Build Fast With AI: AI News This Week, December 13",
+     "url": "https://buildfastwithai.com/blogs/ai-news-this-week-december-13-2026",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "According to Atlan, the Digital Omnibus is now law, as Regulation 2026/1744, in force since July twenty-seventh. High-risk systems listed in Annex III now apply from December second, twenty twenty-seven. Systems built into regulated products move to August second, twenty twenty-eight. Two new prohibitions and a transition deadline for generative AI took effect on December second, 2026.",
+   "read": "The bigger picture: the high-risk delay is now settled text, not a proposal. For a retailer, do not pause. Classify your use cases, such as staff management or hiring, and keep documentation moving, because the generative AI transparency date has already passed.",
+   "label": "reported",
+   "topics": [
+    "EU AI Act",
+    "Digital Omnibus"
+   ],
+   "sources": [
+    {
+     "title": "Atlan: What is the EU AI Act digital omnibus delay",
+     "url": "https://atlan.com/know/ai-agent/ai-agent-governance/eu-ai-act-digital-omnibus-delay-governance-program",
+     "primary": false
+    },
+    {
+     "title": "European Parliament Legislative Train: Digital Omnibus on AI",
+     "url": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "On December ninth, payments company ACI Worldwide announced ACI Agentic Commerce, a suite for merchants. It combines payments orchestration, fraud controls aware of AI agents, and AI-enabled commerce operations, to authenticate and complete purchases started in AI shopping experiences. The release gives no pricing, regions or customer names in the excerpt I found.",
+   "read": "What this really signals: the agentic commerce race is moving from discovery to the payment step. For a retailer, ask your payment provider how an agent-initiated order is authenticated, how fraud rules treat it, and who bears the loss on a disputed order.",
+   "label": "confirmed",
+   "topics": [
+    "Agentic commerce"
+   ],
+   "sources": [
+    {
+     "title": "ACI Worldwide: ACI Worldwide launches ACI Agentic Commerce to help merchants capture the AI shopping opportunity",
+     "url": "https://investor.aciworldwide.com/news-releases/news-release-details/aci-worldwide-launches-aci-agentic-commerce-help-merchants",
+     "primary": true
+    },
+    {
+     "title": "Investing.com: ACI Worldwide launches agentic commerce suite for AI purchases",
+     "url": "https://uk.investing.com/news/stock-market-news/aci-worldwide-launches-agentic-commerce-suite-for-ai-purchases-93CH-5026",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "follow_up": {
+  "text": "Anthropic's second share unlock was due today, per FinanceFeeds. Early holders could sell up to ten percent of their shares from November nineteenth. The unlock today is the first big one for other pre-IPO holders, up to three hundred three million shares. It is a market event, not a product or API change.",
+  "source": {
+   "title": "FinanceFeeds: 303 million shares unlock Tuesday, Anthropic's biggest week since its IPO",
+   "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/",
+   "primary": false
+  }
+ },
+ "number_of_the_day": {
+  "text": "Fifteen. That is the December day on which OpenAI stopped accepting new self-serve fine-tuning jobs, pulled forward from January sixth. Vendor timelines can shorten, so keep your own copies of training data.",
+  "source": {
+   "title": "OpenAI: Deprecations",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "primary": true
+  }
+ },
+ "what_to_watch": "December thirtieth: EuroHPC's new Lot 2 deadline. January first: Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers. January fifth: the next Anthropic share unlock. January fourteenth: GPT-4.1 fine-tuned snapshots and GPT-4o are listed for shutdown. Ongoing: possible Commission proceedings against OpenAI and Anthropic, with nothing announced so far, Bedrock Gateway pricing, and Mistral's Crash Dynamics weights in January.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC new Lot 2 deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Next Anthropic share unlock"
+  },
+  {
+   "date": "2027-01-14",
+   "text": "GPT-4.1 fine-tuned snapshots and GPT-4o shutdowns listed"
+  }
+ ],
+ "question": "Which of your applications depend on a vendor-hosted fine-tuned model, and could you rebuild an equivalent on another base within a month if the vendor froze it?"
+}

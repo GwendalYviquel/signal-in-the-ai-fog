@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.708
+Good morning, it's Tuesday, December 15.
+
+00:00:02.775 --> 00:00:09.883
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.950 --> 00:00:19.359
+Today: OpenAI ends self-serve fine-tuning today, Mistral's Crash Dynamics gets a first integrator, and AI Act high-risk rules slip to 2027.
+
+00:00:19.427 --> 00:00:21.322
+First, the story of the day.
+
+00:00:21.390 --> 00:00:33.777
+According to OpenAI's deprecations page, today, December fifteenth, OpenAI stops accepting new self-serve fine-tuning jobs and removes the Fine-tuning tab from its Platform dashboard.
+
+00:00:33.845 --> 00:00:36.146
+The cutoff had been January sixth.
+
+00:00:36.214 --> 00:00:40.749
+The page lists the self-serve fine-tuning API as restricted access.
+
+00:00:40.817 --> 00:00:50.699
+After today, you can no longer create jobs, look up past jobs, or list their events and checkpoints, and the standalone grader endpoints stop too.
+
+00:00:50.767 --> 00:00:55.573
+Existing fine-tuned models keep serving until their base model retires.
+
+00:00:55.640 --> 00:01:04.440
+Separately, Compound reports that OpenAI switched off Agent Builder, its Evals dashboard and stored prompts on November thirtieth.
+
+00:01:05.040 --> 00:01:09.366
+The read here: this freezes every tuned model you have on OpenAI.
+
+00:01:09.432 --> 00:01:16.221
+You can serve it, but you cannot retrain it on a newer base, and its life ends with the base snapshot.
+
+00:01:16.287 --> 00:01:18.616
+For a platform team, three actions.
+
+00:01:18.683 --> 00:01:22.210
+Inventory tuned models and the base each one sits on.
+
+00:01:22.277 --> 00:01:29.597
+Make sure training data, evaluation sets and job metadata live in your own storage, not in a vendor dashboard.
+
+00:01:29.664 --> 00:01:35.520
+And test whether prompting, or an open-weight model you host, matches the tuned quality.
+
+00:01:35.587 --> 00:01:39.580
+Then put the retirement dates in your gateway configuration.
+
+00:01:40.180 --> 00:01:42.158
+Next, Sovereignty and Europe.
+
+00:01:42.226 --> 00:01:50.547
+Mistral's news page lists Crash Dynamics, a physics foundation model from its Forged family, introduced on December third.
+
+00:01:50.616 --> 00:01:56.686
+Semafor reports 1.5 billion parameters, trained on 40,000 full vehicle crash simulations.
+
+00:01:56.754 --> 00:02:04.121
+Manufacturing Digital reports Tata Consultancy Services will be the first systems integrator to build on it.
+
+00:02:04.189 --> 00:02:09.850
+A weekly digest says it is partners only for now, with open weights due in January.
+
+00:02:10.460 --> 00:02:17.555
+Why it matters: Mistral is extending from language models into industrial models, sold through integrators.
+
+00:02:17.622 --> 00:02:22.661
+For a platform team, European vendors may soon ship non-language models too.
+
+00:02:22.728 --> 00:02:29.160
+Check whether your gateway and evaluation tooling can handle them, and watch the January weights.
+
+00:02:29.760 --> 00:02:30.975
+Next, Regulation.
+
+00:02:31.047 --> 00:02:39.052
+According to Atlan, the Digital Omnibus is now law, as Regulation 2026/1744, in force since July twenty-seventh.
+
+00:02:39.124 --> 00:02:45.557
+High-risk systems listed in Annex III now apply from December second, twenty twenty-seven.
+
+00:02:45.628 --> 00:02:51.418
+Systems built into regulated products move to August second, twenty twenty-eight.
+
+00:02:51.489 --> 00:02:58.780
+Two new prohibitions and a transition deadline for generative AI took effect on December second, 2026.
+
+00:02:59.380 --> 00:03:04.549
+The bigger picture: the high-risk delay is now settled text, not a proposal.
+
+00:03:04.617 --> 00:03:06.590
+For a retailer, do not pause.
+
+00:03:06.658 --> 00:03:17.200
+Classify your use cases, such as staff management or hiring, and keep documentation moving, because the generative AI transparency date has already passed.
+
+00:03:17.800 --> 00:03:19.328
+Next, Retail and agents.
+
+00:03:19.391 --> 00:03:26.012
+On December ninth, payments company ACI Worldwide announced ACI Agentic Commerce, a suite for merchants.
+
+00:03:26.075 --> 00:03:37.597
+It combines payments orchestration, fraud controls aware of AI agents, and AI-enabled commerce operations, to authenticate and complete purchases started in AI shopping experiences.
+
+00:03:37.661 --> 00:03:42.690
+The release gives no pricing, regions or customer names in the excerpt I found.
+
+00:03:43.290 --> 00:03:49.587
+What this really signals: the agentic commerce race is moving from discovery to the payment step.
+
+00:03:49.652 --> 00:03:59.910
+For a retailer, ask your payment provider how an agent-initiated order is authenticated, how fraud rules treat it, and who bears the loss on a disputed order.
+
+00:04:00.510 --> 00:04:01.328
+A follow-up.
+
+00:04:01.397 --> 00:04:05.762
+Anthropic's second share unlock was due today, per FinanceFeeds.
+
+00:04:05.830 --> 00:04:11.559
+Early holders could sell up to ten percent of their shares from November nineteenth.
+
+00:04:11.627 --> 00:04:18.857
+The unlock today is the first big one for other pre-IPO holders, up to three hundred three million shares.
+
+00:04:18.925 --> 00:04:22.335
+It is a market event, not a product or API change.
+
+00:04:22.404 --> 00:04:23.904
+The number of the day.
+
+00:04:23.972 --> 00:04:24.518
+Fifteen.
+
+00:04:24.586 --> 00:04:33.180
+That is the December day on which OpenAI stopped accepting new self-serve fine-tuning jobs, pulled forward from January sixth.
+
+00:04:33.248 --> 00:04:38.090
+Vendor timelines can shorten, so keep your own copies of training data.
+
+00:04:38.159 --> 00:04:39.114
+What to watch.
+
+00:04:39.182 --> 00:04:42.524
+December thirtieth: EuroHPC's new Lot 2 deadline.
+
+00:04:42.592 --> 00:04:47.707
+January first: Gemini 3.8 Flash and 3.6 Flash prices step up, per trackers.
+
+00:04:47.775 --> 00:04:50.981
+January fifth: the next Anthropic share unlock.
+
+00:04:51.049 --> 00:04:56.778
+January fourteenth: GPT-4.1 fine-tuned snapshots and GPT-4o are listed for shutdown.
+
+00:04:56.847 --> 00:05:08.782
+Ongoing: possible Commission proceedings against OpenAI and Anthropic, with nothing announced so far, Bedrock Gateway pricing, and Mistral's Crash Dynamics weights in January.
+
+00:05:08.851 --> 00:05:10.828
+And a question for your team.
+
+00:05:10.897 --> 00:05:21.878
+Which of your applications depend on a vendor-hosted fine-tuned model, and could you rebuild an equivalent on another base within a month if the vendor froze it?
+
+00:05:21.946 --> 00:05:23.310
+That's it for today.
+
+00:05:23.378 --> 00:05:26.038
+Sources are in the episode description.
+
+00:05:26.106 --> 00:05:28.152
+This was Signal in the AI Fog.
+
+00:05:28.221 --> 00:05:29.380
+See you tomorrow.

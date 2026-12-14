@@ -4643,5 +4643,135 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "OpenAI closes the fine-tuning door",
+    "summary": "OpenAI stops new self-serve fine-tuning jobs today, freezing existing tuned models on their base snapshots. Also: Mistral's physics model finds its first integrator, the AI Act's high-risk dates as now amended, and a payments suite for agent-placed orders.",
+    "headlines": [
+      "OpenAI ends self-serve fine-tuning today",
+      "Mistral's Crash Dynamics gets a first integrator",
+      "AI Act high-risk rules slip to 2027"
+    ],
+    "themes": [
+      "Platform",
+      "Sovereignty and Europe",
+      "Regulation",
+      "Retail and agents"
+    ],
+    "topics": [
+      "OpenAI",
+      "Model evaluation",
+      "Mistral",
+      "Open-weight models",
+      "EU AI Act",
+      "Digital Omnibus",
+      "Agentic commerce"
+    ],
+    "sources": [
+      {
+        "title": "OpenAI: Deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "primary": true
+      },
+      {
+        "title": "Compound: OpenAI switched off Agent Builder and Evals. Fine-tuning is next",
+        "url": "https://compound.ie/wealth/openai-developer-platform-shutdowns-fine-tuning/",
+        "primary": false
+      },
+      {
+        "title": "Ideabro: OpenAI ends self-serve fine-tuning on December 15, inventory your tuned models now",
+        "url": "https://www.ideabro.ai/article/openai-ends-self-serve-fine-tuning-on-december-15-inventory-your-tuned-models-now",
+        "primary": false
+      },
+      {
+        "title": "Mistral: Latest news",
+        "url": "https://mistral.ai/news/",
+        "primary": true
+      },
+      {
+        "title": "Semafor: Mistral's latest AI model tackles physics instead of language",
+        "url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+        "primary": false
+      },
+      {
+        "title": "Manufacturing Digital: TSMC, Mistral and Schneider, top manufacturing news this week",
+        "url": "https://manufacturingdigital.com/operations/tsmc-mistral-schneider-top-manufacturing-news-this-week",
+        "primary": false
+      },
+      {
+        "title": "Build Fast With AI: AI News This Week, December 13",
+        "url": "https://buildfastwithai.com/blogs/ai-news-this-week-december-13-2026",
+        "primary": false
+      },
+      {
+        "title": "Atlan: What is the EU AI Act digital omnibus delay",
+        "url": "https://atlan.com/know/ai-agent/ai-agent-governance/eu-ai-act-digital-omnibus-delay-governance-program",
+        "primary": false
+      },
+      {
+        "title": "European Parliament Legislative Train: Digital Omnibus on AI",
+        "url": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai",
+        "primary": true
+      },
+      {
+        "title": "ACI Worldwide: ACI Worldwide launches ACI Agentic Commerce to help merchants capture the AI shopping opportunity",
+        "url": "https://investor.aciworldwide.com/news-releases/news-release-details/aci-worldwide-launches-aci-agentic-commerce-help-merchants",
+        "primary": true
+      },
+      {
+        "title": "Investing.com: ACI Worldwide launches agentic commerce suite for AI purchases",
+        "url": "https://uk.investing.com/news/stock-market-news/aci-worldwide-launches-agentic-commerce-suite-for-ai-purchases-93CH-5026",
+        "primary": false
+      },
+      {
+        "title": "FinanceFeeds: 303 million shares unlock Tuesday, Anthropic's biggest week since its IPO",
+        "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-15T00:17:08+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-15",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-15/episode-2026-12-15.mp3",
+    "audio_bytes": 5269868,
+    "duration_seconds": 329.37795918367345,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 19.5,
+        "title": "Story of the day: OpenAI ends self-serve fine-tuning today"
+      },
+      {
+        "start": 100.2,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 149.8,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 197.8,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 240.5,
+        "title": "Follow-up"
+      },
+      {
+        "start": 262.4,
+        "title": "Number of the day"
+      },
+      {
+        "start": 278.2,
+        "title": "What to watch"
+      },
+      {
+        "start": 308.8,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
