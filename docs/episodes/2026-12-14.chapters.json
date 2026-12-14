@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 20.5,
+   "title": "Story of the day: OpenAI's GPT-6.3 Astra holds its price"
+  },
+  {
+   "startTime": 106.4,
+   "title": "Platform: Amazon"
+  },
+  {
+   "startTime": 156.9,
+   "title": "Quality: OpenAI"
+  },
+  {
+   "startTime": 195.6,
+   "title": "Regulation: Google"
+  },
+  {
+   "startTime": 233.1,
+   "title": "Follow-up"
+  },
+  {
+   "startTime": 252.7,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 265.1,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 300.6,
+   "title": "Question for your team"
+  }
+ ]
+}

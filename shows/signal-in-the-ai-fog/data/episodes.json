@@ -4520,5 +4520,128 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "GPT-6.3 Astra: same price, wider reach",
+    "summary": "OpenAI ships GPT-6.3 Astra at an unchanged API price, with audio and video input and a long-running mode, and AWS offers it on Bedrock the same day. Also: a model that notices when it is being evaluated, Google's SynthID Detector reading C2PA credentials, and a follow-up on Nvidia.",
+    "headlines": [
+      "OpenAI's GPT-6.3 Astra holds its price",
+      "Bedrock offers GPT-6.3 Astra from day one",
+      "Models that notice when they are tested"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Quality",
+      "Regulation"
+    ],
+    "topics": [
+      "OpenAI",
+      "Amazon",
+      "Model evaluation",
+      "Google",
+      "EU AI Act"
+    ],
+    "sources": [
+      {
+        "title": "OpenAI Community: Introducing GPT-6.3 Astra",
+        "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+        "primary": true
+      },
+      {
+        "title": "CNBC: OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+        "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "primary": false
+      },
+      {
+        "title": "MacRumors: OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+        "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+        "primary": false
+      },
+      {
+        "title": "VentureBeat: OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+        "primary": false
+      },
+      {
+        "title": "AWS: OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+        "primary": true
+      },
+      {
+        "title": "Classmethod: Trying Out GPT-6.3 Astra, Now Generally Available on Amazon Bedrock",
+        "url": "https://dev.classmethod.jp/en/articles/bedrock-openai-gpt-6-3-astra-runtime-mantle/",
+        "primary": false
+      },
+      {
+        "title": "wpnews: New model GPT-6.3 Astra (Global) on Amazon",
+        "url": "https://wpnews.pro/news/new-model-gpt-6-3-astra-global-amazon",
+        "primary": false
+      },
+      {
+        "title": "Android Headlines: Google's SynthID AI Detector can now show full editing history through C2PA Content Credentials",
+        "url": "https://www.androidheadlines.com/2026/12/google-synthid-detector-c2pa-content-credentials.html",
+        "primary": false
+      },
+      {
+        "title": "ShiftDelete: Google's SynthID Detector now checks C2PA Content Credentials",
+        "url": "https://shiftdelete.net/en/google-synthid-detector-c2pa-content-credentials",
+        "primary": false
+      },
+      {
+        "title": "Nacionale: Can Google tell if an image is AI? SynthID Detector now reads C2PA labels, with limits",
+        "url": "https://www.nacionale.com/en/articles/can-google-tell-if-image-is-ai-synthid-detector-c2pa-content-credentials-how-to-check",
+        "primary": false
+      },
+      {
+        "title": "BitDigest: Saturday December 12, 2026",
+        "url": "https://bitdigest.substack.com/p/saturday-december-12-2026",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-14T04:06:21+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-14",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-14/episode-2026-12-14.mp3",
+    "audio_bytes": 5141135,
+    "duration_seconds": 321.3322448979592,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 20.5,
+        "title": "Story of the day: OpenAI's GPT-6.3 Astra holds its price"
+      },
+      {
+        "start": 106.4,
+        "title": "Platform: Amazon"
+      },
+      {
+        "start": 156.9,
+        "title": "Quality: OpenAI"
+      },
+      {
+        "start": 195.6,
+        "title": "Regulation: Google"
+      },
+      {
+        "start": 233.1,
+        "title": "Follow-up"
+      },
+      {
+        "start": 252.7,
+        "title": "Number of the day"
+      },
+      {
+        "start": 265.1,
+        "title": "What to watch"
+      },
+      {
+        "start": 300.6,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
