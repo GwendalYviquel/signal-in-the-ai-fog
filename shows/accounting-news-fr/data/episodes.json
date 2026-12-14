@@ -1308,5 +1308,162 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Budget 2027 : le 49.3 et les motions de censure, refonte DAC",
+    "summary": "Le budget 2027 entre dans la phase de l'article quarante-neuf trois, avec des motions de censure attendues ce lundi. L'épisode traite aussi de l'accord des ministres européens sur la refonte des directives DAC, de la tolérance en facturation électronique et des règles comptables applicables au premier janvier 2027.",
+    "headlines": [
+      "Le budget 2027 au stade de l'article quarante-neuf trois",
+      "Un accord européen sur la refonte des directives DAC",
+      "La tolérance incertaine en facturation électronique"
+    ],
+    "themes": [
+      "Fiscalité",
+      "Europe",
+      "Facturation électronique",
+      "Normes comptables"
+    ],
+    "topics": [
+      "Projet de loi de finances 2027",
+      "Loi de financement Sécurité sociale",
+      "DAC8",
+      "Réforme de la facturation électronique",
+      "IFRS 18"
+    ],
+    "sources": [
+      {
+        "title": "Legifiscal : PLF 2027, le Gouvernement engage sa responsabilité sur la partie recettes",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html",
+        "primary": false
+      },
+      {
+        "title": "Assemblée nationale : dépôt d'une motion de censure, PLFSS 2027 nouvelle lecture",
+        "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-d-une-motion-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-2eme-partie-et-l-article-liminaire-coordi",
+        "primary": true
+      },
+      {
+        "title": "Politique Matin : Budget de la Sécurité sociale, deux nouvelles motions de censure lundi 14 décembre",
+        "url": "https://politiquematin.fr/plfss-2027-motions-censure-14-decembre",
+        "primary": false
+      },
+      {
+        "title": "franceinfo : les motions de censure de la gauche rejetées",
+        "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-attendus-a-l-assemblee_8325300.html",
+        "primary": false
+      },
+      {
+        "title": "Actu Alt Plus : Budget 2027 et ordonnances, que se passe-t-il le 17 décembre",
+        "url": "https://www.actu-alt-plus.com/idees-solutions/budget-2027-ordonnances-17-decembre-article-47/47251/",
+        "primary": false
+      },
+      {
+        "title": "Upside24 : Budget 2027, une loi spéciale gèlerait le barème de l'impôt",
+        "url": "https://www.upside24.com/articles/budget-2027-loi-speciale-gelerait-bareme-impot",
+        "primary": false
+      },
+      {
+        "title": "Sénat : Projet de loi de finances pour 2027",
+        "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+        "primary": true
+      },
+      {
+        "title": "Public Sénat : APL, retraites, fonctionnaires, que contient le budget adopté par le Sénat",
+        "url": "https://www.publicsenat.fr/actualites/parlementaire/apl-retraites-fonctionnaires-que-contient-le-budget-adopte-par-le-senat-pour-2027",
+        "primary": false
+      },
+      {
+        "title": "Legifiscal : PLF 2027, après l'échec de la CMP",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
+        "primary": false
+      },
+      {
+        "title": "Commission européenne : Commission welcomes Council agreement on the recast of the DAC",
+        "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+        "primary": true
+      },
+      {
+        "title": "Agence Europe : Administrative cooperation on tax matters on EU Finance Ministers' agenda",
+        "url": "https://agenceurope.eu/en/bulletin/article/14000/19/administrative-cooperation-on-tax-matters-tobacco-taxation-stability-and-growth-pact-and-aid-to-ukraine-on-eu-finance-ministers-agenda",
+        "primary": false
+      },
+      {
+        "title": "Mondaq : The DAC Recast, delivering meaningful tax simplification",
+        "url": "https://www.mondaq.com/ireland/tax-authorities/1839500/the-dac-recast-delivering-meaningful-tax-simplification",
+        "primary": false
+      },
+      {
+        "title": "ITSocial : Facturation électronique, la DGFiP annonce une tolérance au démarrage",
+        "url": "https://itsocial.fr/metiers/metiers-actualites/facturation-electronique-la-dgfip-annonce-une-tolerance-au-demarrage-et-ouvre-un-numero-dassistance/",
+        "primary": false
+      },
+      {
+        "title": "Deviseo : Facturation électronique, que se passe-t-il après le 31 décembre 2026",
+        "url": "https://deviseo.fr/blog/facturation-electronique-apres-le-31-decembre-2026",
+        "primary": false
+      },
+      {
+        "title": "Dimo : 31 décembre 2026, fin de la période de tolérance",
+        "url": "https://www.dimo-dematerialisation.com/facturation-electronique-fin-tolerance-2026/",
+        "primary": false
+      },
+      {
+        "title": "IFRS Foundation : IASB Update, CMAC meeting November 2026",
+        "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/cmac/ap1-iasb-update.pdf",
+        "primary": true
+      },
+      {
+        "title": "PwC : IASB tentatively decided to amend IFRS 18",
+        "url": "https://viewpoint.pwc.com/gx/en/pwc/in-briefs/2026/ib_int202618.html",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-14T04:14:05+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#accounting-news-fr-2026-12-14",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/accounting-news-fr-2026-12-14/accounting-news-fr-2026-12-14.mp3",
+    "audio_bytes": 7192852,
+    "duration_seconds": 449.56734693877553,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 15.6,
+        "title": "Sujet de la semaine : Le budget 2027 au stade de l'article quarante-neuf trois"
+      },
+      {
+        "start": 143.9,
+        "title": "Fiscalité : Projet de loi de finances 2027"
+      },
+      {
+        "start": 204.3,
+        "title": "Europe : DAC8"
+      },
+      {
+        "start": 267.7,
+        "title": "Facturation électronique : Réforme de la facturation électronique"
+      },
+      {
+        "start": 319.7,
+        "title": "Normes comptables : IFRS 18"
+      },
+      {
+        "start": 364.7,
+        "title": "Retour sur un dossier"
+      },
+      {
+        "start": 379.7,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 392.8,
+        "title": "À surveiller"
+      },
+      {
+        "start": 431.1,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]

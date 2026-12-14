@@ -1,0 +1,529 @@
+{
+ "items": [
+  {
+   "title": "Budget 2027 : 49.3 sur les recettes, motions de censure et délai du 17 décembre",
+   "theme": "Fiscalité",
+   "facts": [
+    {
+     "statement": "Les motions de censure déposées contre ce 49.3 sur la partie recettes du projet de loi de finances seraient examinées le lundi 14 décembre 2026.",
+     "quote": "Les motions de censure seraient examinées lundi 14 décembre.",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Le délai de soixante-dix jours de l'article 47 de la Constitution expire le 17 décembre 2026.",
+     "quote": "Le délai de 70 jours de l'article 47 expire le 17 décembre.",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Une lecture définitive à l'Assemblée est visée les 18 ou 19 décembre, après un 49.3 probable sur la seconde partie et une nouvelle lecture au Sénat (calendrier prévisionnel, selon Legifiscal).",
+     "quote": "visée les 18 ou 19 décembre",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html",
+     "status": "verified"
+    },
+    {
+     "statement": "La loi spéciale, qui permet de percevoir les impôts existants au premier janvier, doit être déposée avant le 19 décembre.",
+     "quote": "doit être déposée avant le 19 décembre",
+     "url": "https://www.actu-alt-plus.com/idees-solutions/budget-2027-ordonnances-17-decembre-article-47/47251/",
+     "status": "verified"
+    },
+    {
+     "statement": "Pour le budget de la Sécurité sociale, le Gouvernement a engagé son 49.3 le mardi 8 décembre 2026.",
+     "quote": "Le gouvernement a choisi le 49.3, engagé le mardi 8 décembre.",
+     "url": "https://www.actu-alt-plus.com/idees-solutions/budget-2027-ordonnances-17-decembre-article-47/47251/",
+     "status": "verified"
+    },
+    {
+     "statement": "Les deux motions de censure de la gauche déposées après le 49.3 sur la première partie du budget de la Sécurité sociale ont été rejetées le vendredi 11 décembre 2026 au matin.",
+     "quote": "ont été rejetées, dans la matinée du vendredi 11 décembre",
+     "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-attendus-a-l-assemblee_8325300.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Ces deux motions ont recueilli 125 et 172 voix, alors que 288 étaient nécessaires.",
+     "quote": "ont recueilli respectivement 125 voix et 172 voix. Il en fallait 288",
+     "url": "https://politiquematin.fr/plfss-2027-motions-censure-14-decembre",
+     "status": "verified"
+    },
+    {
+     "statement": "Une nouvelle motion de censure a été déposée le 11 décembre 2026 contre le 49.3 sur la deuxième partie du budget de la Sécurité sociale (page de l'Assemblée nationale).",
+     "quote": "Une motion de censure a été déposée le 11 décembre 2026",
+     "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-d-une-motion-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-2eme-partie-et-l-article-liminaire-coordi",
+     "status": "verified"
+    },
+    {
+     "statement": "Une loi spéciale peut être déposée avant le 19 décembre, même par un gouvernement démissionnaire, et a déjà servi fin 2024 puis fin 2025.",
+     "quote": "qu'un gouvernement même démissionnaire peut déposer avant le 19 décembre",
+     "url": "https://www.upside24.com/articles/budget-2027-loi-speciale-gelerait-bareme-impot",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Legifiscal : PLF 2027, le Gouvernement engage sa responsabilité sur la partie recettes",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html",
+     "primary": false
+    },
+    {
+     "title": "Assemblée nationale : dépôt d'une motion de censure, PLFSS 2027 nouvelle lecture",
+     "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-d-une-motion-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-2eme-partie-et-l-article-liminaire-coordi",
+     "primary": true
+    },
+    {
+     "title": "Politique Matin : Budget de la Sécurité sociale, deux nouvelles motions de censure lundi 14 décembre",
+     "url": "https://politiquematin.fr/plfss-2027-motions-censure-14-decembre",
+     "primary": false
+    },
+    {
+     "title": "franceinfo : les motions de censure de la gauche rejetées",
+     "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-attendus-a-l-assemblee_8325300.html",
+     "primary": false
+    },
+    {
+     "title": "Actu Alt Plus : Budget 2027 et ordonnances, que se passe-t-il le 17 décembre",
+     "url": "https://www.actu-alt-plus.com/idees-solutions/budget-2027-ordonnances-17-decembre-article-47/47251/",
+     "primary": false
+    },
+    {
+     "title": "Upside24 : Budget 2027, une loi spéciale gèlerait le barème de l'impôt",
+     "url": "https://www.upside24.com/articles/budget-2027-loi-speciale-gelerait-bareme-impot",
+     "primary": false
+    }
+   ],
+   "context": "Fiabilité : reported (la presse et un site de suivi parlementaire documentent les étapes ; la page de l'Assemblée est primaire pour le dépôt d'une motion). Sujet de la semaine : on est passé de la navette au 49.3. Le texte de nouvelle lecture repart de la version du Sénat. Rien n'est définitif : motions de censure attendues le lundi 14 décembre, délai constitutionnel le 17 décembre à minuit, adoption définitive visée les 18 ou 19 décembre, loi spéciale à déposer avant le 19 décembre en repli. Pour une direction financière : garder des scénarios pour la clôture 2026 et le budget 2027, pas de provision sur une mesure non promulguée ; le Conseil constitutionnel pourra encore être saisi après adoption. Pour un cabinet : étiqueter chaque mesure par son étape réelle (texte du Sénat, 49.3, promulgation). Les anticipations (adoption avant Noël) sont celles de la presse, pas des certitudes. Le 49.3 sur la Sécurité sociale a été engagé le 8 décembre et les motions rejetées le 11."
+  },
+  {
+   "title": "Retour : le Sénat adopte le budget le 9 décembre et la commission mixte paritaire échoue",
+   "theme": "Retour sur un dossier",
+   "facts": [
+    {
+     "statement": "Le Sénat a adopté le projet de loi de finances pour 2027 le mercredi 9 décembre 2026, par 188 voix contre 123.",
+     "quote": "Mercredi 9 décembre, le Sénat a adopté le projet de loi de finances pour 2027",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+     "status": "verified"
+    },
+    {
+     "statement": "La commission mixte paritaire a été réunie à 21 h 30 le soir même au palais Bourbon et a conclu à un échec.",
+     "quote": "Réunie au palais Bourbon à 21h30",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sénat : Projet de loi de finances pour 2027",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+     "primary": true
+    },
+    {
+     "title": "Public Sénat : Budget 2027, pas d'accord entre députés et sénateurs",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee",
+     "primary": false
+    },
+    {
+     "title": "Legifiscal : PLF 2027, après l'échec de la CMP, le budget repart à l'Assemblée",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
+     "primary": false
+    }
+   ],
+   "context": "Retour sur le point ouvert du 7 décembre : le vote solennel du Sénat attendu le 9 décembre a eu lieu (adoption 188 contre 123) et la commission mixte paritaire attendue à la mi-décembre s'est réunie dès le soir du 9 et a échoué. Ne pas reprendre ces faits dans le sujet de la semaine : celui-ci traite de la suite (49.3, motions, délai du 17). Fiabilité : confirmed (page du Sénat)."
+  },
+  {
+   "title": "Texte du Sénat : mesures fiscales retenues et effets d'une loi spéciale",
+   "theme": "Fiscalité",
+   "facts": [
+    {
+     "statement": "Le Sénat a adopté l'application de la réforme fiscale des indemnités de rupture du contrat de travail et de cessation de fonctions à celles notifiées ou convenues à compter du 1er octobre 2026.",
+     "quote": "celles notifiées ou convenues à compter du 1er octobre 2026",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Le texte du Sénat supprime la réduction d'impôt sur le revenu pour les familles ayant un enfant scolarisé dans le second degré ou l'enseignement supérieur.",
+     "quote": "Suppression de la réduction d’impôt sur le revenu pour les familles ayant un enfant scolarisé",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/apl-retraites-fonctionnaires-que-contient-le-budget-adopte-par-le-senat-pour-2027",
+     "status": "verified"
+    },
+    {
+     "statement": "Les sénateurs ont rejeté la réforme du Fonds de compensation de la TVA voulue par l'exécutif.",
+     "quote": "Ils ont notamment rejeté la réforme du Fonds de compensation de la taxe sur la valeur ajoutée (FCTVA)",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/apl-retraites-fonctionnaires-que-contient-le-budget-adopte-par-le-senat-pour-2027",
+     "status": "verified"
+    },
+    {
+     "statement": "Le plafond d'abattement des retraités (1000 euros dans le texte du Sénat) et le régime des loueurs en meublé non professionnels restent suspendus au texte final puis à la décision du Conseil constitutionnel.",
+     "quote": "Le plafond de 1 000 € de l'abattement des retraités ou le régime des LMNP restent suspendus au texte final",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sénat : Projet de loi de finances pour 2027",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+     "primary": true
+    },
+    {
+     "title": "Public Sénat : APL, retraites, fonctionnaires, que contient le budget adopté par le Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/apl-retraites-fonctionnaires-que-contient-le-budget-adopte-par-le-senat-pour-2027",
+     "primary": false
+    },
+    {
+     "title": "Legifiscal : PLF 2027, après l'échec de la CMP",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html",
+     "primary": false
+    },
+    {
+     "title": "Upside24 : Budget 2027, une loi spéciale gèlerait le barème de l'impôt",
+     "url": "https://www.upside24.com/articles/budget-2027-loi-speciale-gelerait-bareme-impot",
+     "primary": false
+    }
+   ],
+   "context": "Fiabilité : confirmed pour le texte du Sénat (page du Sénat, première lecture, non définitif) ; l'effet d'une loi spéciale est une analyse de presse. Ce sont des mesures de première lecture, qui ne s'appliqueront qu'avec une loi de finances promulguée. Pour un cabinet : repérer les clients concernés (indemnités de rupture, retraités, familles avec étudiants, loueurs en meublé, collectivités pour le FCTVA) sans rien promettre. Selon la presse, une loi spéciale ne relèverait pas le barème de l'impôt sur le revenu. Ne pas reprendre les étapes de procédure du sujet de la semaine."
+  },
+  {
+   "title": "Refonte des directives DAC : accord politique du Conseil Ecofin le 11 décembre",
+   "theme": "Europe",
+   "facts": [
+    {
+     "statement": "Le Conseil Ecofin a atteint le 11 décembre 2026 une orientation générale sur la refonte de la directive de coopération administrative en matière fiscale (DAC), selon la Commission européenne.",
+     "quote": "approach reached by the ECOFIN Council on 11 December 2026",
+     "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+     "status": "verified"
+    },
+    {
+     "statement": "La refonte codifie les huit modifications de la directive d'origine dans un seul instrument juridique.",
+     "quote": "codifies the eight amendments to the original Directive into a single, coherent legal instrument",
+     "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+     "status": "verified"
+    },
+    {
+     "statement": "L'accord devrait générer environ 1,2 milliard d'euros d'économies annuelles pour les entreprises européennes, selon la Commission.",
+     "quote": "annual savings of approximately EUR 1.2 billion for European businesses",
+     "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+     "status": "verified"
+    },
+    {
+     "statement": "La Commission a présenté la proposition de refonte le 24 juin 2026 (document du Conseil du 11 décembre 2026).",
+     "quote": "On 24 June 2026, the Commission presented the proposal for a recast",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17144-2026-INIT/en/pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "Selon EY, la refonte consolide DAC1 à DAC9 en un seul acte juridique.",
+     "quote": "consolidates DAC1 to DAC9 into a single legal act",
+     "url": "https://taxnews.ey.com/news/2026-2639-eu-member-states-reach-political-agreement-on-dac-recast",
+     "status": "unread"
+    },
+    {
+     "statement": "Selon EY, le texte convenu s'appliquerait en général à compter du 1er janvier 2032.",
+     "quote": "Under the agreed text, the DAC recast would generally apply from 1 January 2032.",
+     "url": "https://taxnews.ey.com/news/2026-2639-eu-member-states-reach-political-agreement-on-dac-recast",
+     "status": "unread"
+    },
+    {
+     "statement": "Selon Agence Europe, une exemption de déclaration DAC6 pour les groupes couverts par la directive sur l'imposition minimale s'appliquerait à partir de janvier 2029 plutôt que 2028.",
+     "quote": "The exemption will apply from January 2029, rather than 2028, until the end of 2035.",
+     "url": "https://agenceurope.eu/en/bulletin/article/14000/19/administrative-cooperation-on-tax-matters-tobacco-taxation-stability-and-growth-pact-and-aid-to-ukraine-on-eu-finance-ministers-agenda",
+     "status": "verified"
+    },
+    {
+     "statement": "Après l'accord politique, l'adoption formelle exige l'unanimité des États membres et la consultation du Parlement européen ; aucune date d'adoption ni de transposition n'était confirmée.",
+     "quote": "will require unanimous approval by all Member States in Council, together with consultation of the European Parliament",
+     "url": "https://www.mondaq.com/ireland/tax-authorities/1839500/the-dac-recast-delivering-meaningful-tax-simplification",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Commission européenne : Commission welcomes Council agreement on the recast of the DAC",
+     "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+     "primary": true
+    },
+    {
+     "title": "Conseil de l'UE : rapport de la présidence, document 17144/26",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17144-2026-INIT/en/pdf",
+     "primary": true
+    },
+    {
+     "title": "EY : EU Member States reach political agreement on DAC recast",
+     "url": "https://taxnews.ey.com/news/2026-2639-eu-member-states-reach-political-agreement-on-dac-recast",
+     "primary": false
+    },
+    {
+     "title": "Agence Europe : Administrative cooperation on tax matters on EU Finance Ministers' agenda",
+     "url": "https://agenceurope.eu/en/bulletin/article/14000/19/administrative-cooperation-on-tax-matters-tobacco-taxation-stability-and-growth-pact-and-aid-to-ukraine-on-eu-finance-ministers-agenda",
+     "primary": false
+    },
+    {
+     "title": "Mondaq : The DAC Recast, delivering meaningful tax simplification",
+     "url": "https://www.mondaq.com/ireland/tax-authorities/1839500/the-dac-recast-delivering-meaningful-tax-simplification",
+     "primary": false
+    }
+   ],
+   "context": "Fiabilité : confirmed (page de la Commission et document du Conseil). Étape réelle : orientation générale du Conseil, pas directive adoptée. Suite : avis du Parlement européen puis adoption formelle à l'unanimité ; la date d'application évoquée par EY (2032 en général) est une lecture de cabinet, à présenter comme telle. Les sources divergent sur certains détails de dates d'exemption DAC6 : ne retenir que le début en 2029 pour les groupes soumis à l'imposition minimale, attribué à Agence Europe. Pour un groupe soumis à l'imposition minimale, DAC7/DAC8/DAC9 et pays par pays : rien à changer dans les processus avant adoption ; suivre le texte final. Lien avec le suivi du 7 décembre sur DAC4, DAC6 et DAC9."
+  },
+  {
+   "title": "Facturation électronique : tolérance annoncée, sanctions maintenues dans la loi",
+   "theme": "Facturation électronique",
+   "facts": [
+    {
+     "statement": "La DGFiP a annoncé un principe de tolérance pour les entreprises de bonne foi rencontrant des difficultés au démarrage de la facturation électronique le 1er septembre 2026.",
+     "quote": "La DGFiP appliquera un principe de tolérance aux entreprises de bonne foi",
+     "url": "https://itsocial.fr/metiers/metiers-actualites/facturation-electronique-la-dgfip-annonce-une-tolerance-au-demarrage-et-ouvre-un-numero-dassistance/",
+     "status": "unread"
+    },
+    {
+     "statement": "Selon un site spécialisé, le communiqué du 11 juillet 2026 parle d'une tolérance au démarrage sans précision de calendrier ; il n'est pas confirmé qu'elle s'arrête mécaniquement le 31 décembre 2026.",
+     "quote": "sans autre précision de calendrier",
+     "url": "https://deviseo.fr/blog/facturation-electronique-apres-le-31-decembre-2026",
+     "status": "verified"
+    },
+    {
+     "statement": "Le même site indique qu'il n'est pas confirmé que la tolérance s'arrête mécaniquement le 31 décembre 2026.",
+     "quote": "qu’elle s’arrête mécaniquement le 31 décembre 2026",
+     "url": "https://deviseo.fr/blog/facturation-electronique-apres-le-31-decembre-2026",
+     "status": "verified"
+    },
+    {
+     "statement": "Pour un autre site, les sanctions prévues par la loi restent applicables ; le défaut d'émission est sanctionné de 50 euros par facture, dans la limite de 15000 euros par année civile.",
+     "quote": "50 € par facture, dans la limite de 15 000 € par année civile",
+     "url": "https://www.dimo-dematerialisation.com/facturation-electronique-fin-tolerance-2026/",
+     "status": "verified"
+    },
+    {
+     "statement": "Les sanctions prévues par la loi restent applicables pendant la phase d'accompagnement.",
+     "quote": "les sanctions prévues par la loi restent applicables",
+     "url": "https://www.dimo-dematerialisation.com/facturation-electronique-fin-tolerance-2026/",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITSocial : Facturation électronique, la DGFiP annonce une tolérance au démarrage",
+     "url": "https://itsocial.fr/metiers/metiers-actualites/facturation-electronique-la-dgfip-annonce-une-tolerance-au-demarrage-et-ouvre-un-numero-dassistance/",
+     "primary": false
+    },
+    {
+     "title": "Deviseo : Facturation électronique, que se passe-t-il après le 31 décembre 2026",
+     "url": "https://deviseo.fr/blog/facturation-electronique-apres-le-31-decembre-2026",
+     "primary": false
+    },
+    {
+     "title": "Dimo : 31 décembre 2026, fin de la période de tolérance",
+     "url": "https://www.dimo-dematerialisation.com/facturation-electronique-fin-tolerance-2026/",
+     "primary": false
+    }
+   ],
+   "context": "Fiabilité : reported (presse spécialisée, pas de texte officiel consulté). Les sources divergent : certaines parlent d'une fin au 31 décembre 2026, une autre souligne qu'aucun texte ne fixe cette date. Message utile : ne pas compter sur la tolérance, elle ne vaut que pour les entreprises de bonne foi ayant engagé leur mise en conformité, et les sanctions légales existent. Pour un cabinet : vérifier la réception, le choix de plateforme et le suivi des rejets avant la fin de l'année, et documenter les démarches. L'émission devient obligatoire pour les PME et micro-entreprises le 1er septembre 2027. Un amendement déposé n'est pas adopté."
+  },
+  {
+   "title": "IFRS 18 : application au 1er janvier 2027 et exposé-sondage attendu sur les taxes hors IAS 12",
+   "theme": "Normes comptables",
+   "facts": [
+    {
+     "statement": "Selon l'IASB (document de la réunion CMAC de novembre 2026), IFRS 18 sera obligatoire à compter du 1er janvier 2027.",
+     "quote": "IFRS 18 will be required from 1 January 2027",
+     "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/cmac/ap1-iasb-update.pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "L'IASB prévoit pour le quatrième trimestre 2026 un exposé-sondage de modifications d'IFRS 18 sur la présentation des taxes autres que l'impôt sur le résultat.",
+     "quote": "Exposure Draft proposing amendments to IFRS 18",
+     "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/cmac/ap1-iasb-update.pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "Dans l'IFRS 18 actuelle, les taxes hors champ d'IAS 12 devraient être présentées dans la catégorie exploitation du compte de résultat.",
+     "quote": "would need to be presented in the operating category of the statement of profit or loss",
+     "url": "https://viewpoint.pwc.com/gx/en/pwc/in-briefs/2026/ib_int202618.html",
+     "status": "verified"
+    },
+    {
+     "statement": "Selon PwC, un exposé-sondage est attendu au dernier trimestre 2026.",
+     "quote": "An exposure draft setting out these amendments is expected during the last quarter of 2026",
+     "url": "https://viewpoint.pwc.com/gx/en/pwc/in-briefs/2026/ib_int202618.html",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IFRS Foundation : IASB Update, CMAC meeting November 2026",
+     "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/cmac/ap1-iasb-update.pdf",
+     "primary": true
+    },
+    {
+     "title": "PwC : IASB tentatively decided to amend IFRS 18",
+     "url": "https://viewpoint.pwc.com/gx/en/pwc/in-briefs/2026/ib_int202618.html",
+     "primary": false
+    }
+   ],
+   "context": "Fiabilité : confirmed (document IASB). Je n'ai pas pu vérifier si l'exposé-sondage a déjà paru avant le 14 décembre : à présenter comme attendu au quatrième trimestre, donc d'ici au 31 décembre. Je n'ai pas de source sur l'état de l'adoption d'IFRS 18 par l'Union européenne : ne rien affirmer, dire qu'il faut le vérifier. Pour un groupe qui consolide en IFRS : préparer la présentation du compte de résultat (catégories, agrégats) dès les premières informations intermédiaires de 2027, et identifier les contributions et taxes assises sur un résultat mais hors IAS 12 (lien avec le règlement ANC 2026-04 sur les contributions assises sur l'impôt, vu précédemment)."
+  },
+  {
+   "title": "Règlements de l'ANC homologués : application aux exercices ouverts à compter du 1er janvier 2027",
+   "theme": "Normes comptables",
+   "facts": [
+    {
+     "statement": "Un arrêté du 12 août 2026, publié au Journal officiel du 3 septembre 2026, homologue quatre règlements de l'ANC.",
+     "quote": "homologation de quatre règlements de l'Autorité des normes comptables",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054791025",
+     "status": "unread"
+    },
+    {
+     "statement": "Le règlement ANC 2026-03 est daté du 6 mars 2026 et modifie divers règlements de l'ANC.",
+     "quote": "Règlement N° 2026-03 du 6 mars 2026",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/2026_03-JO.pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "Le règlement 2026-03 s'applique aux comptes afférents aux exercices ouverts à compter du 1er janvier 2027 (application anticipée possible dès sa publication au Journal officiel).",
+     "quote": "s’applique aux comptes afférents aux exercices ouverts à compter du 1er janvier",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/2026_03-JO.pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "Le règlement 2026-03 abroge la section sur les contrats à long terme du chapitre II du titre VI.",
+     "quote": "La section 2 « Contrats à long terme » du chapitre II du titre VI est abrogée.",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/2026_03-JO.pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "Il s'applique aux contrats de vente conclus ou renouvelés postérieurement à son entrée en vigueur.",
+     "quote": "Il s’applique aux contrats de vente conclus ou renouvelés postérieurement à son entrée en vigueur.",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/2026_03-JO.pdf",
+     "status": "unread"
+    },
+    {
+     "statement": "Le règlement 2026-01 est homologué par arrêté du 12 août 2026 et publié au Journal officiel du 3 septembre 2026.",
+     "quote": "Journal officiel du 3 septembre 2026",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/REGLT_2026_01_JO-site.pdf",
+     "status": "unread"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Légifrance : arrêté du 12 août 2026 portant homologation de règlements de l'ANC (JORF du 3 septembre 2026)",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054791025",
+     "primary": true
+    },
+    {
+     "title": "ANC : règlement 2026-03 du 6 mars 2026",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/2026_03-JO.pdf",
+     "primary": true
+    },
+    {
+     "title": "ANC : règlement 2026-01 du 9 janvier 2026",
+     "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/REGLT_2026_01_JO-site.pdf",
+     "primary": true
+    }
+   ],
+   "context": "Fiabilité : confirmed (textes publiés au Journal officiel). Ce n'est pas une nouveauté de la semaine : le texte a été publié début septembre, mais l'échéance se rapproche. Les règlements 2026-01 et 2026-03 portent sur les exercices ouverts à compter du 1er janvier 2027, avec application anticipée possible. Pour un cabinet ou une direction financière : avant la clôture, identifier les contrats de vente et de prestations concernés par la nouvelle section sur les produits (et la disparition de la section sur les contrats à long terme), préparer les changements de méthode et leur information en annexe. Je n'ai pas consulté le détail de chaque règlement : ne pas détailler le contenu technique au-delà de ces faits."
+  },
+  {
+   "title": "Chiffre de la semaine : 125 et 172 voix pour 288 requises sur les motions de censure",
+   "theme": "Chiffre de la semaine",
+   "facts": [
+    {
+     "statement": "Les deux motions de censure sur le budget de la Sécurité sociale ont recueilli 125 et 172 voix le 11 décembre 2026, pour 288 voix requises.",
+     "quote": "ont recueilli respectivement 125 voix et 172 voix. Il en fallait 288",
+     "url": "https://politiquematin.fr/plfss-2027-motions-censure-14-decembre",
+     "status": "verified"
+    },
+    {
+     "statement": "Autre chiffre possible : la Commission estime à environ 1,2 milliard d'euros les économies annuelles des entreprises européennes avec la refonte DAC.",
+     "quote": "annual savings of approximately EUR 1.2 billion for European businesses",
+     "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+     "status": "verified"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Politique Matin : Budget de la Sécurité sociale, deux nouvelles motions de censure lundi 14 décembre",
+     "url": "https://politiquematin.fr/plfss-2027-motions-censure-14-decembre",
+     "primary": false
+    },
+    {
+     "title": "Commission européenne : Commission welcomes Council agreement on the recast of the DAC",
+     "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+     "primary": true
+    }
+   ],
+   "context": "Deux candidats pour le chiffre de la semaine. Le plus parlant : le meilleur score des motions du 11 décembre (172) reste loin des 288 voix requises, donc le Gouvernement a survécu. Il dit que le 49.3 passe, mais pas que le budget est adopté : trois 49.3 pour la Sécurité sociale, deux pour l'État. Alternative : 1,2 milliard d'euros d'économies annuelles estimées par la Commission pour la refonte DAC (estimation, pas un constat)."
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-12-14",
+   "text": "Examen des motions de censure sur le projet de loi de finances"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Séance publique de la commission des sanctions de la Haute autorité de l'audit"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Expiration du délai constitutionnel de soixante-dix jours sur le budget"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Lecture définitive du budget visée à l'Assemblée nationale"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Date limite visée pour le dépôt d'une loi spéciale"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Fin annoncée de la tolérance en facturation électronique selon la presse"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Application obligatoire d'IFRS 18 et des règlements ANC 2026-01 et 2026-03"
+  },
+  {
+   "date": "2027-01-31",
+   "text": "Déclaration DAC7 des plateformes"
+  },
+  {
+   "date": "2027-03-19",
+   "text": "Date limite de transposition de la directive Omnibus"
+  },
+  {
+   "date": "2027-09-01",
+   "text": "Émission obligatoire de factures électroniques pour les PME"
+  }
+ ],
+ "checked": {
+  "verified": 28,
+  "unread": 12,
+  "dropped": 4
+ },
+ "dropped": [
+  {
+   "item": "Budget 2027 : 49.3 sur les recettes, motions de censure et délai du 17 décembre",
+   "statement": "Le vendredi 11 décembre 2026, le Premier ministre a engagé la responsabilité du Gouvernement (article 49 alinéa 3) sur la première partie du projet de loi de finances pour 2027, en nouvelle lecture, sur la base du texte du Sénat corrigé d'amendements du Gouvernement.",
+   "quote": "la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html"
+  },
+  {
+   "item": "Budget 2027 : 49.3 sur les recettes, motions de censure et délai du 17 décembre",
+   "statement": "Le délai constitutionnel expire à minuit le jeudi 17 décembre 2026 (selon un site d'analyse parlementaire).",
+   "quote": "Le délai de l'article 47 expire le 17 décembre à minuit.",
+   "url": "https://www.actu-alt-plus.com/idees-solutions/budget-2027-ordonnances-17-decembre-article-47/47251/"
+  },
+  {
+   "item": "Retour : le Sénat adopte le budget le 9 décembre et la commission mixte paritaire échoue",
+   "statement": "Le projet de loi de finances n'a pas survécu à la commission mixte paritaire réunie le soir du 9 décembre.",
+   "quote": "n'a pas survécu à la commission mixte paritaire réunie le soir même",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html"
+  },
+  {
+   "item": "Texte du Sénat : mesures fiscales retenues et effets d'une loi spéciale",
+   "statement": "Sous une loi spéciale, le barème de l'impôt sur le revenu ne serait pas relevé de 2,1 pour cent et l'abattement des retraités resterait inchangé (analyse d'un site spécialisé).",
+   "quote": "le barème de l'impôt sur les revenus 2026 ne serait pas relevé de 2,1%",
+   "url": "https://www.upside24.com/articles/budget-2027-loi-speciale-gelerait-bareme-impot"
+  }
+ ]
+}
