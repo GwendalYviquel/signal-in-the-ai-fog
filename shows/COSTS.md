@@ -10,12 +10,12 @@ The projection runs the cost of a published episode over the month's episode day
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Signal in the AI Fog](signal-in-the-ai-fog/COSTS.md) | 10 | 10 | $5.02 | 48,888 | $11.54 | 112,442 |
 | [Signal in the Tax Fog](accounting-news-fr/COSTS.md) | 2 | 2 | $2.39 | 17,602 | $4.77 | 35,204 |
-| [Signal in the HR Fog](hr-news-fr/COSTS.md) | 1 | 1 | $0.94 | 8,508 | $3.74 | 34,032 |
-| **All shows** | **13** | **13** | **$8.34** | **74,998** | **$20.05** | **181,678** |
+| [Signal in the HR Fog](hr-news-fr/COSTS.md) | 2 | 2 | $2.22 | 17,670 | $4.43 | 35,340 |
+| **All shows** | **14** | **14** | **$9.62** | **84,160** | **$20.74** | **182,986** |
 
-**ElevenLabs credits are one quota shared by every show**: 74,998 characters used this month, about 181,678 by the end of the month at this pace. Compare with the plan's monthly credits in the ElevenLabs account.
+**ElevenLabs credits are one quota shared by every show**: 84,160 characters used this month, about 182,986 by the end of the month at this pace. Compare with the plan's monthly credits in the ElevenLabs account.
 
-**Credits left: 133,314 characters of 162,428**, renewed on 2026-12-30 (read before the run of 2026-12-14 03:22 UTC). Every publication reads them before paying for anything, and stops when they cannot voice the episode.
+**Credits left: 129,442 characters of 162,428**, renewed on 2026-12-30 (read before the run of 2026-12-14 03:30 UTC). Every publication reads them before paying for anything, and stops when they cannot voice the episode.
 
 ## Per episode and per download, since the first run
 
@@ -25,4 +25,4 @@ Every run counts, failed ones and checks included: they are part of what an epis
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Signal in the AI Fog | 41 | $0.59 | 4,942 | 96 | $0.250 |
 | Signal in the Tax Fog | 9 | $1.23 | 8,459 | 17 | $0.653 |
-| Signal in the HR Fog | 8 | $1.60 | 8,534 | 18 | $0.712 |
+| Signal in the HR Fog | 9 | $1.57 | 8,603 | 18 | $0.784 |
