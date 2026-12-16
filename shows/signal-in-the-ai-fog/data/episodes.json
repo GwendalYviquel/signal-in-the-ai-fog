@@ -4773,5 +4773,105 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Gemini Agent arrives, WhatsApp stays open",
+    "summary": "Google starts rolling out a redesigned Gemini Agent that identifies itself to websites. Also: DeepSeek speeds up its open-weight Flash model for agents, the UK orders Meta to keep WhatsApp open to rival AI agents, and Google Cloud shows twelve retailer shopping agents.",
+    "headlines": [
+      "Google's Gemini Agent starts rolling out",
+      "DeepSeek's Flash update speeds up agents",
+      "UK orders Meta to keep WhatsApp open to agents"
+    ],
+    "themes": [
+      "Retail and agents",
+      "Models and vendors",
+      "Regulation"
+    ],
+    "topics": [
+      "Gemini",
+      "Google",
+      "Agentic commerce",
+      "DeepSeek",
+      "Open-weight models",
+      "Meta",
+      "Agent interoperability"
+    ],
+    "sources": [
+      {
+        "title": "Dataconomy: Google launches Gemini Agent with app access and shopping tools",
+        "url": "https://dataconomy.com/2026/12/15/google-launches-gemini-agent-with-app-access-and-shopping/",
+        "primary": false
+      },
+      {
+        "title": "Remio: Google begins its personal Gemini agent launch",
+        "url": "https://www.remio.ai/articles/google-begins-its-personal-gemini-agent-launch",
+        "primary": false
+      },
+      {
+        "title": "The Decoder: DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+        "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+        "primary": false
+      },
+      {
+        "title": "StockAnalysis: DeepSeek says upgraded V4.1 Flash model is partly trained on Huawei chips",
+        "url": "https://stockanalysis.com/news/deepseek-flash-model-nvidia-huawei-chips/",
+        "primary": false
+      },
+      {
+        "title": "TechCrunch: UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "primary": false
+      },
+      {
+        "title": "TechRepublic: CMA orders Meta to allow rival AI agents on WhatsApp",
+        "url": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/",
+        "primary": false
+      },
+      {
+        "title": "Google Cloud: 12 Days of Agentic Shopping, how global retailers use Gemini for customer experience",
+        "url": "https://www.googlecloudpresscorner.com/2026-12-15-12-Days-of-Agentic-Shopping-How-Global-Retailers-Use-Google-Clouds-Gemini-for-Customer-Experience-to-Reinvent-the-Holiday-Customer-Journey",
+        "primary": true
+      }
+    ],
+    "published_at": "2026-12-16T01:15:48+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-16",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-16/episode-2026-12-16.mp3",
+    "audio_bytes": 5905165,
+    "duration_seconds": 369.08408163265307,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 18.7,
+        "title": "Story of the day: Google's Gemini Agent starts rolling out"
+      },
+      {
+        "start": 126.6,
+        "title": "Models and vendors: DeepSeek"
+      },
+      {
+        "start": 185.8,
+        "title": "Regulation: Meta"
+      },
+      {
+        "start": 244.9,
+        "title": "Retail and agents: Google"
+      },
+      {
+        "start": 298.6,
+        "title": "Number of the day"
+      },
+      {
+        "start": 314.4,
+        "title": "What to watch"
+      },
+      {
+        "start": 348.1,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
