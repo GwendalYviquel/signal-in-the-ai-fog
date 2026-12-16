@@ -193,5 +193,10 @@
   "title": "OpenAI closes the fine-tuning door",
   "first_seen_live": "2026-12-15T21:33:29+00:00",
   "minutes_after_publication": 1336
+ },
+ "2026-12-16": {
+  "title": "Gemini Agent arrives, WhatsApp stays open",
+  "first_seen_live": "2026-12-16T13:25:24+00:00",
+  "minutes_after_publication": 790
  }
 }
