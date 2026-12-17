@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 18.5,
+   "title": "Story of the day: Google's Titanium cyber model for vetted partners"
+  },
+  {
+   "startTime": 116.6,
+   "title": "Sovereignty and Europe: EuroHPC"
+  },
+  {
+   "startTime": 164.0,
+   "title": "Platform: Anthropic"
+  },
+  {
+   "startTime": 205.9,
+   "title": "Quality: Model evaluation"
+  },
+  {
+   "startTime": 246.8,
+   "title": "Regulation: EU AI Act"
+  },
+  {
+   "startTime": 283.4,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 300.5,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 329.3,
+   "title": "Question for your team"
+  }
+ ]
+}

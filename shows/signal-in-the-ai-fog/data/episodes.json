@@ -4873,5 +4873,128 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Titanium: a frontier model behind vetting",
+    "summary": "Google launches Gemini Titanium, a cyber defence model priced per token but open only to vetted partners. Also: EuroHPC's twenty million euro call for a sovereign AI software stack, Anthropic's wider API tracing, public leaderboards that disagree, and the status of possible AI Act proceedings.",
+    "headlines": [
+      "Google's Titanium cyber model for vetted partners",
+      "EuroHPC's sovereign AI software call",
+      "Anthropic widens API tracing"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Quality",
+      "Regulation"
+    ],
+    "topics": [
+      "Google",
+      "Gemini",
+      "EuroHPC",
+      "Sovereign AI infrastructure",
+      "Anthropic",
+      "AI gateways",
+      "Model evaluation",
+      "OpenAI",
+      "EU AI Act"
+    ],
+    "sources": [
+      {
+        "title": "Sundar Pichai on X: Gemini Titanium is our new frontier cybersecurity model",
+        "url": "https://x.com/sundarpichai/status/2133230996388827377",
+        "primary": true
+      },
+      {
+        "title": "CyberScoop: Google debuts Titanium, a restricted-access AI model for cyber defense",
+        "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+        "primary": false
+      },
+      {
+        "title": "StockAnalysis: Google launches Gemini Titanium cyber defense model for vetted partners",
+        "url": "https://stockanalysis.com/news/google-gemini-titanium-cybersecurity-model/",
+        "primary": false
+      },
+      {
+        "title": "EuroHPC JU: EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe's AI Factories",
+        "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en",
+        "primary": true
+      },
+      {
+        "title": "HPCwire: EuroHPC Launches Call to Develop Sovereign, Open-Source AI Software Platform for AI Factories",
+        "url": "https://www.hpcwire.com/off-the-wire/eurohpc-launches-call-to-develop-sovereign-open-source-ai-software-platform-for-ai-factories/",
+        "primary": false
+      },
+      {
+        "title": "Innovation News Network: EuroHPC invests €20m in open-source software for AI Factories",
+        "url": "https://www.innovationnewsnetwork.com/eurohpc-invests-e20m-in-open-source-software-for-ai-factories/76691/",
+        "primary": false
+      },
+      {
+        "title": "Releasebot: Anthropic Release Notes, December 2026",
+        "url": "https://releasebot.io/updates/anthropic",
+        "primary": false
+      },
+      {
+        "title": "Wikiprompt: LLM Benchmark Snapshot, December 15 2026: GPT-6.3 Astra Takes the Top",
+        "url": "https://www.wikiprompt.org/blog/llm-benchmark-snapshot-2026-12-15",
+        "primary": false
+      },
+      {
+        "title": "ActuIA: EU prepares AI Act proceedings against OpenAI and Anthropic, Bloomberg reports",
+        "url": "https://www.actuia.com/en/news/eu-prepares-ai-act-proceedings-against-openai-and-anthropic-bloomberg-reports/",
+        "primary": false
+      },
+      {
+        "title": "AI Governance Alerts: weekly briefing, 2026-12-14",
+        "url": "https://daviderinwilson.substack.com/p/ai-governance-alerts-2026-12-14",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-17T04:06:27+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-17",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-17/episode-2026-12-17.mp3",
+    "audio_bytes": 5583709,
+    "duration_seconds": 348.995918367347,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 18.5,
+        "title": "Story of the day: Google's Titanium cyber model for vetted partners"
+      },
+      {
+        "start": 116.6,
+        "title": "Sovereignty and Europe: EuroHPC"
+      },
+      {
+        "start": 164.0,
+        "title": "Platform: Anthropic"
+      },
+      {
+        "start": 205.9,
+        "title": "Quality: Model evaluation"
+      },
+      {
+        "start": 246.8,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 283.4,
+        "title": "Number of the day"
+      },
+      {
+        "start": 300.5,
+        "title": "What to watch"
+      },
+      {
+        "start": 329.3,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

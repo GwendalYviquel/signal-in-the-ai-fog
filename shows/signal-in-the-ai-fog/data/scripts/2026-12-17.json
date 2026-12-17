@@ -1,0 +1,150 @@
+{
+ "title": "Titanium: a frontier model behind vetting",
+ "summary": "Google launches Gemini Titanium, a cyber defence model priced per token but open only to vetted partners. Also: EuroHPC's twenty million euro call for a sovereign AI software stack, Anthropic's wider API tracing, public leaderboards that disagree, and the status of possible AI Act proceedings.",
+ "headlines": [
+  "Google's Titanium cyber model for vetted partners",
+  "EuroHPC's sovereign AI software call",
+  "Anthropic widens API tracing"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "Google unveiled Gemini Titanium on Wednesday, December sixteenth. It is a frontier model tuned for cyber defence: vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations and AI red teaming. It is not a general release. Access is limited to approved partners through Fairwind Beacon, a new tier of Google's Fairwind Program with extra vetting. Rollout has started with Google teams, security researchers and partners such as CrowdStrike, Snowflake and Zscaler. Google lists the price at six dollars per million input tokens and thirty dollars per million output tokens. Other customers will reach it through tools built on the model. A Google DeepMind security lead says there are no plans for a mainstream Gemini release. Titanium is due in Google's CodeMender agent in the coming weeks. The benchmark results are Google's own.",
+  "read": "The read here: the gate is vetting, not price. A model can have a public price per token and still be unavailable to you. For a platform team, that means a catalogue entry is not an entitlement, so track which models you can reach directly and which only through a vendor's products. Security teams will probably meet Titanium inside tools, not through your gateway. Before anyone sends proprietary code to a model like this, check data handling and hosting terms. And since the benchmarks are the vendor's, test on your own repositories.",
+  "label": "confirmed",
+  "topics": [
+   "Google",
+   "Gemini"
+  ],
+  "sources": [
+   {
+    "title": "Sundar Pichai on X: Gemini Titanium is our new frontier cybersecurity model",
+    "url": "https://x.com/sundarpichai/status/2133230996388827377",
+    "primary": true
+   },
+   {
+    "title": "CyberScoop: Google debuts Titanium, a restricted-access AI model for cyber defense",
+    "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+    "primary": false
+   },
+   {
+    "title": "StockAnalysis: Google launches Gemini Titanium cyber defense model for vetted partners",
+    "url": "https://stockanalysis.com/news/google-gemini-titanium-cybersecurity-model/",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "EuroHPC opened a call on December second, announced December eighth, for a sovereign, open-source and interoperable AI software platform for its AI Factories. It covers orchestration, model deployment, data management, security, validation and agentic AI. The indicative budget is twenty million euros from Horizon Europe. Proposals are due April sixth, twenty twenty-seven.",
+   "read": "Why it matters: this is a public attempt at a European machine learning stack across AI Factories. Twenty million euros is modest, so it will likely serve researchers and startups first. Worth watching whether the design leans on Kubernetes-style tooling you already run, and who wins after April.",
+   "label": "confirmed",
+   "topics": [
+    "EuroHPC",
+    "Sovereign AI infrastructure"
+   ],
+   "sources": [
+    {
+     "title": "EuroHPC JU: EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe's AI Factories",
+     "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en",
+     "primary": true
+    },
+    {
+     "title": "HPCwire: EuroHPC Launches Call to Develop Sovereign, Open-Source AI Software Platform for AI Factories",
+     "url": "https://www.hpcwire.com/off-the-wire/eurohpc-launches-call-to-develop-sovereign-open-source-ai-software-platform-for-ai-factories/",
+     "primary": false
+    },
+    {
+     "title": "Innovation News Network: EuroHPC invests €20m in open-source software for AI Factories",
+     "url": "https://www.innovationnewsnetwork.com/eurohpc-invests-e20m-in-open-source-software-for-ai-factories/76691/",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Platform",
+   "facts": "According to a release-notes tracker mirroring Anthropic's notes, on December fifteenth the Claude Developer Platform widened API tracing to requests through Google Cloud, OpenAI-compatible requests and MCP activity. On December sixteenth it added tracing for advisor model calls and Managed Agents compactions, with model and token usage on request spans.",
+   "read": "What this really signals: vendors now ship their own observability. That is useful, but it is a second source of truth. Compare vendor span token counts with your gateway's logs, and check whether these internal calls appear in your own cost view.",
+   "label": "reported",
+   "topics": [
+    "Anthropic",
+    "AI gateways"
+   ],
+   "sources": [
+    {
+     "title": "Releasebot: Anthropic Release Notes, December 2026",
+     "url": "https://releasebot.io/updates/anthropic",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Quality",
+   "facts": "A benchmark tracker's December fifteenth snapshot shows public boards disagreeing on GPT-6.3 Astra. BenchLM's overall ranking puts it first at 95.5, ahead of Claude Fable 5.2 at 93.3. It leads LMArena's WebDev board, is second on the agent board behind Fable 5.2, and is absent from the text arena, where Gemini holds the top three.",
+   "read": "Reading between the lines: one model can lead on one board and not appear on another. Use public rankings to build a shortlist, not to decide. The decision belongs to an evaluation set built from your own tasks, run on every candidate.",
+   "label": "reported",
+   "topics": [
+    "Model evaluation",
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "title": "Wikiprompt: LLM Benchmark Snapshot, December 15 2026: GPT-6.3 Astra Takes the Top",
+     "url": "https://www.wikiprompt.org/blog/llm-benchmark-snapshot-2026-12-15",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "Bloomberg reported on December fourth, via ActuIA, that the Commission is preparing formal AI Act proceedings against OpenAI and Anthropic, possibly in December or slipping to January. The Commission says it has only sent requests for information. The Act allows demands for model access or withdrawal.",
+   "read": "The bigger picture: this is supplier-side regulatory risk, with no outcome predicted. For a platform team, the practical test is failover. For each use case, can you move to a second vendor quickly, and have you actually rehearsed it?",
+   "label": "reported",
+   "topics": [
+    "EU AI Act",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "title": "ActuIA: EU prepares AI Act proceedings against OpenAI and Anthropic, Bloomberg reports",
+     "url": "https://www.actuia.com/en/news/eu-prepares-ai-act-proceedings-against-openai-and-anthropic-bloomberg-reports/",
+     "primary": false
+    },
+    {
+     "title": "AI Governance Alerts: weekly briefing, 2026-12-14",
+     "url": "https://daviderinwilson.substack.com/p/ai-governance-alerts-2026-12-14",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "One hundred forty. That is how many previously unknown Chromium vulnerabilities Google says Titanium uncovered with early partners. It is Google's own figure, so read it as a signal of capability, not as independently verified.",
+  "source": {
+   "title": "CyberScoop: Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+   "primary": false
+  }
+ },
+ "what_to_watch": "December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline. January first: Gemini 3.8 Flash and 3.6 Flash introductory prices end, per trackers. January fifth: the next Anthropic share unlock. January fourteenth: GPT-4.1 fine-tuned snapshots and GPT-4o are listed for shutdown. Ongoing: possible Commission proceedings, Titanium reaching CodeMender, and Mistral's Crash Dynamics weights in January.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC AI gigafactory Lot 2 tender deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash introductory prices end"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Next Anthropic share unlock"
+  },
+  {
+   "date": "2027-01-14",
+   "text": "GPT-4.1 fine-tuned snapshots and GPT-4o listed for shutdown"
+  }
+ ],
+ "question": "Which models in your catalogue do you reach only through a vendor's vetting or access tier, and what is your tested fallback if that access changes?"
+}

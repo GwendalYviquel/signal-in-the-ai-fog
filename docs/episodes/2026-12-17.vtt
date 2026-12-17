@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.728
+Good morning, it's Thursday, December 17.
+
+00:00:02.795 --> 00:00:09.782
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.848 --> 00:00:18.432
+Today: Google's Titanium cyber model for vetted partners, EuroHPC's sovereign AI software call, and Anthropic widens API tracing.
+
+00:00:18.498 --> 00:00:20.362
+First, the story of the day.
+
+00:00:20.428 --> 00:00:24.753
+Google unveiled Gemini Titanium on Wednesday, December sixteenth.
+
+00:00:24.820 --> 00:00:37.197
+It is a frontier model tuned for cyber defence: vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations and AI red teaming.
+
+00:00:37.263 --> 00:00:39.126
+It is not a general release.
+
+00:00:39.193 --> 00:00:47.377
+Access is limited to approved partners through Fairwind Beacon, a new tier of Google's Fairwind Program with extra vetting.
+
+00:00:47.444 --> 00:00:55.163
+Rollout has started with Google teams, security researchers and partners such as CrowdStrike, Snowflake and Zscaler.
+
+00:00:55.229 --> 00:01:02.416
+Google lists the price at six dollars per million input tokens and thirty dollars per million output tokens.
+
+00:01:02.482 --> 00:01:06.674
+Other customers will reach it through tools built on the model.
+
+00:01:06.741 --> 00:01:12.597
+A Google DeepMind security lead says there are no plans for a mainstream Gemini release.
+
+00:01:12.663 --> 00:01:16.988
+Titanium is due in Google's CodeMender agent in the coming weeks.
+
+00:01:17.055 --> 00:01:19.650
+The benchmark results are Google's own.
+
+00:01:20.250 --> 00:01:23.303
+The read here: the gate is vetting, not price.
+
+00:01:23.370 --> 00:01:28.281
+A model can have a public price per token and still be unavailable to you.
+
+00:01:28.348 --> 00:01:39.034
+For a platform team, that means a catalogue entry is not an entitlement, so track which models you can reach directly and which only through a vendor's products.
+
+00:01:39.101 --> 00:01:44.543
+Security teams will probably meet Titanium inside tools, not through your gateway.
+
+00:01:44.610 --> 00:01:51.048
+Before anyone sends proprietary code to a model like this, check data handling and hosting terms.
+
+00:01:51.115 --> 00:01:55.960
+And since the benchmarks are the vendor's, test on your own repositories.
+
+00:01:56.560 --> 00:01:58.499
+Next, Sovereignty and Europe.
+
+00:01:58.566 --> 00:02:09.129
+EuroHPC opened a call on December second, announced December eighth, for a sovereign, open-source and interoperable AI software platform for its AI Factories.
+
+00:02:09.196 --> 00:02:15.614
+It covers orchestration, model deployment, data management, security, validation and agentic AI.
+
+00:02:15.681 --> 00:02:20.093
+The indicative budget is twenty million euros from Horizon Europe.
+
+00:02:20.160 --> 00:02:23.570
+Proposals are due April sixth, twenty twenty-seven.
+
+00:02:24.170 --> 00:02:30.515
+Why it matters: this is a public attempt at a European machine learning stack across AI Factories.
+
+00:02:30.580 --> 00:02:36.213
+Twenty million euros is modest, so it will likely serve researchers and startups first.
+
+00:02:36.278 --> 00:02:43.400
+Worth watching whether the design leans on Kubernetes-style tooling you already run, and who wins after April.
+
+00:02:44.000 --> 00:02:44.973
+Next, Platform.
+
+00:02:45.038 --> 00:02:59.049
+According to a release-notes tracker mirroring Anthropic's notes, on December fifteenth the Claude Developer Platform widened API tracing to requests through Google Cloud, OpenAI-compatible requests and MCP activity.
+
+00:02:59.114 --> 00:03:08.130
+On December sixteenth it added tracing for advisor model calls and Managed Agents compactions, with model and token usage on request spans.
+
+00:03:08.730 --> 00:03:13.238
+What this really signals: vendors now ship their own observability.
+
+00:03:13.306 --> 00:03:16.737
+That is useful, but it is a second source of truth.
+
+00:03:16.804 --> 00:03:25.350
+Compare vendor span token counts with your gateway's logs, and check whether these internal calls appear in your own cost view.
+
+00:03:25.950 --> 00:03:26.922
+Next, Quality.
+
+00:03:26.991 --> 00:03:33.861
+A benchmark tracker's December fifteenth snapshot shows public boards disagreeing on GPT-6.3 Astra.
+
+00:03:33.930 --> 00:03:39.690
+BenchLM's overall ranking puts it first at 95.5, ahead of Claude Fable 5.2 at 93.3.
+
+00:03:39.760 --> 00:03:50.030
+It leads LMArena's WebDev board, is second on the agent board behind Fable 5.2, and is absent from the text arena, where Gemini holds the top three.
+
+00:03:50.640 --> 00:03:56.261
+Reading between the lines: one model can lead on one board and not appear on another.
+
+00:03:56.327 --> 00:04:00.030
+Use public rankings to build a shortlist, not to decide.
+
+00:04:00.096 --> 00:04:06.180
+The decision belongs to an evaluation set built from your own tasks, run on every candidate.
+
+00:04:06.780 --> 00:04:07.847
+Next, Regulation.
+
+00:04:07.910 --> 00:04:19.462
+Bloomberg reported on December fourth, via ActuIA, that the Commission is preparing formal AI Act proceedings against OpenAI and Anthropic, possibly in December or slipping to January.
+
+00:04:19.525 --> 00:04:23.417
+The Commission says it has only sent requests for information.
+
+00:04:23.480 --> 00:04:26.870
+The Act allows demands for model access or withdrawal.
+
+00:04:27.470 --> 00:04:33.020
+The bigger picture: this is supplier-side regulatory risk, with no outcome predicted.
+
+00:04:33.086 --> 00:04:36.481
+For a platform team, the practical test is failover.
+
+00:04:36.547 --> 00:04:42.750
+For each use case, can you move to a second vendor quickly, and have you actually rehearsed it?
+
+00:04:43.350 --> 00:04:44.853
+The number of the day.
+
+00:04:44.921 --> 00:04:46.151
+One hundred forty.
+
+00:04:46.219 --> 00:04:53.870
+That is how many previously unknown Chromium vulnerabilities Google says Titanium uncovered with early partners.
+
+00:04:53.939 --> 00:05:00.429
+It is Google's own figure, so read it as a signal of capability, not as independently verified.
+
+00:05:00.497 --> 00:05:01.453
+What to watch.
+
+00:05:01.522 --> 00:05:06.099
+December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline.
+
+00:05:06.167 --> 00:05:11.905
+January first: Gemini 3.8 Flash and 3.6 Flash introductory prices end, per trackers.
+
+00:05:11.974 --> 00:05:15.184
+January fifth: the next Anthropic share unlock.
+
+00:05:15.253 --> 00:05:20.991
+January fourteenth: GPT-4.1 fine-tuned snapshots and GPT-4o are listed for shutdown.
+
+00:05:21.059 --> 00:05:29.257
+Ongoing: possible Commission proceedings, Titanium reaching CodeMender, and Mistral's Crash Dynamics weights in January.
+
+00:05:29.325 --> 00:05:31.307
+And a question for your team.
+
+00:05:31.375 --> 00:05:41.485
+Which models in your catalogue do you reach only through a vendor's vetting or access tier, and what is your tested fallback if that access changes?
+
+00:05:41.554 --> 00:05:42.920
+That's it for today.
+
+00:05:42.988 --> 00:05:45.653
+Sources are in the episode description.
+
+00:05:45.721 --> 00:05:47.770
+This was Signal in the AI Fog.
+
+00:05:47.839 --> 00:05:49.000
+See you tomorrow.
