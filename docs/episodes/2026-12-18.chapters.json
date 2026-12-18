@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 19.7,
+   "title": "Story of the day: Mistral 5 brings open weights and French compute"
+  },
+  {
+   "startTime": 134.4,
+   "title": "Models and vendors: OpenAI"
+  },
+  {
+   "startTime": 177.6,
+   "title": "Platform: AI gateways"
+  },
+  {
+   "startTime": 227.2,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 275.1,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 291.4,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 326.1,
+   "title": "Question for your team"
+  }
+ ]
+}
