@@ -18,6 +18,155 @@
  },
  "episodes": [
   {
+   "date": "2026-12-21",
+   "status": "published",
+   "title": "Budget de la Sécu adopté, plafond unique des indemnités de rupture",
+   "summary": "Le budget de la sécurité sociale 2027 est définitivement adopté, mais pas encore promulgué : le Conseil constitutionnel doit encore être saisi ou se prononcer. Au programme aussi : le plafond unique des indemnités de rupture, la réduction générale, la CSG sur les indemnités journalières et le rachat de jours de repos.",
+   "headlines": [
+    "Le budget de la Sécu définitivement adopté",
+    "Le plafond unique des indemnités de rupture",
+    "La CSG relevée sur les indemnités journalières"
+   ],
+   "themes": [
+    "Droit du travail",
+    "Paie et cotisations",
+    "Santé et conditions de travail",
+    "Emploi et retraite"
+   ],
+   "topics": [
+    "PLFSS 2027",
+    "Indemnités journalières",
+    "Forfait jours",
+    "Plafond de la sécurité sociale",
+    "Allègements généraux",
+    "CSG-CRDS",
+    "Accidents du travail",
+    "Rupture conventionnelle",
+    "Assurance chômage"
+   ],
+   "page": "episodes/2026-12-21.html",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Ouverture"
+    },
+    {
+     "start": 17.6,
+     "title": "Sujet de la semaine : Le budget de la Sécu définitivement adopté"
+    },
+    {
+     "start": 123.0,
+     "title": "Droit du travail : Forfait jours"
+    },
+    {
+     "start": 173.3,
+     "title": "Paie et cotisations : Plafond de la sécurité sociale"
+    },
+    {
+     "start": 250.5,
+     "title": "Santé et conditions de travail : Indemnités journalières"
+    },
+    {
+     "start": 314.1,
+     "title": "Emploi et retraite : Rupture conventionnelle"
+    },
+    {
+     "start": 350.5,
+     "title": "Retour sur un dossier"
+    },
+    {
+     "start": 369.6,
+     "title": "Chiffre de la semaine"
+    },
+    {
+     "start": 385.6,
+     "title": "À surveiller"
+    },
+    {
+     "start": 424.7,
+     "title": "Question pour votre équipe"
+    }
+   ],
+   "corrections": [],
+   "duration_seconds": 446,
+   "downloads": null,
+   "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/hr-news-fr-2026-12-21/hr-news-fr-2026-12-21.mp3",
+   "spotify_url": "",
+   "sources": [
+    {
+     "title": "Sénat : Projet de loi de financement de la sécurité sociale pour 2027",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-financement-de-la-securite-sociale-pour-2027.html",
+     "primary": true
+    },
+    {
+     "title": "Legifiscal : Budget 2027 définitivement adopté, les dernières motions rejetées",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+     "primary": false
+    },
+    {
+     "title": "NosParlementaires : Budget 2027 au Conseil constitutionnel",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+     "primary": false
+    },
+    {
+     "title": "NosParlementaires : Vote du budget 2027, définitivement adopté",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines",
+     "primary": false
+    },
+    {
+     "title": "Officiel Thermalisme : Le PLFSS 2027 définitivement adopté",
+     "url": "https://www.officiel-thermalisme.com/2026/12/19/budget-secu-2027-adopte-remboursement-cures-thermales/",
+     "primary": false
+    },
+    {
+     "title": "Cabinet Gestion Sociale Conseil : PLFSS 2027 employeurs, où en est le texte",
+     "url": "https://www.cabinet-gestionsocialeconseil.fr/plfss-2027-employeurs-paie/",
+     "primary": false
+    },
+    {
+     "title": "FD Avocats : Budget 2027, ce qui changerait pour les employeurs et les salariés",
+     "url": "https://www.fd-avocats.com/news/budget-2027-mesures-droit-social",
+     "primary": false
+    },
+    {
+     "title": "Macompta : LFSS 2027, ce qui change sur vos bulletins de paie",
+     "url": "https://www.macompta.fr/blog/paie/lfss-2027-nouveautes-paie-2027/",
+     "primary": false
+    },
+    {
+     "title": "EY Avocats : PLFSS 2027, quelles mesures sociales pour les entreprises",
+     "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-2027-quelles-mesures-sociales-pour-les-entreprises",
+     "primary": false
+    },
+    {
+     "title": "Max Compta : Budget 2027 adopté, ce qui change pour les entreprises",
+     "url": "https://www.maxcompta.com/blogs/actualites/budget-2027-adopte-mesures-entreprises-independants",
+     "primary": false
+    },
+    {
+     "title": "La Cité des entreprises : PLFSS 2027",
+     "url": "https://www.lacitedesentreprises.com/cite-des-entreprises/plfss-2027/",
+     "primary": false
+    },
+    {
+     "title": "Capstan : Adoption définitive des PLF et PLFSS 2027, les mesures clés",
+     "url": "https://www.capstan.fr/articles/3198-adoption-definitive-des-plf-et-plfss-2027-les-mesures-cles-a-retenir/",
+     "primary": false
+    },
+    {
+     "title": "Sancy Avocats : Les mesures RH du PLF et du PLFSS 2027",
+     "url": "https://www.sancy-avocats.com/academie/plfss-2027-mesures-rh",
+     "primary": false
+    },
+    {
+     "title": "Assemblée nationale : Adoption du PLFSS 2027 après le rejet de deux motions de censure",
+     "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-plfss-2027-apres-le-rejet-de-deux-motions-de-censure-deposees-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-en-l",
+     "primary": true
+    }
+   ],
+   "transcript": "Bonjour, ici Signal in the HR Fog, l'actualité RH et paie de la semaine, écrit et lu par une intelligence artificielle. Au programme de ce lundi 21 décembre : Le budget de la Sécu définitivement adopté, Le plafond unique des indemnités de rupture et La CSG relevée sur les indemnités journalières.\n\nD'abord, le sujet de la semaine.\n\nLe projet de loi de financement de la sécurité sociale pour deux mille vingt-sept a été définitivement adopté le vendredi dix-huit décembre deux mille vingt-six, selon la présentation du Sénat. Le Sénat avait adopté la première partie le vingt-neuf novembre, par cent quatre-vingt-quatorze voix contre cent dix-neuf, puis l'ensemble le neuf décembre, par cent quatre-vingt-huit voix contre cent vingt-trois. Les saisines évoquées portent surtout sur des mesures de la loi de finances, comme un impôt rétroactif. Selon la presse, aucune saisine n'était encore enregistrée au matin du vingt décembre. La loi de finances doit paraître au Journal officiel avant le trente et un décembre pour s'appliquer au premier janvier.\n\nCe qu'il faut en retenir : le vote est acquis, mais le texte n'a pas encore de valeur applicable. Il reste le passage éventuel devant le Conseil constitutionnel, puis la promulgation et la publication. Un service paie va donc devoir paramétrer janvier avec un texte non promulgué, et des décrets encore à venir, notamment sur la réduction générale. Le Conseil peut censurer un article sans faire tomber toute la loi : c'est un risque de calendrier, pas une certitude. Et les saisines annoncées visent surtout la loi de finances, pas nécessairement les mesures sociales. Le plus utile : arrêter un paramétrage de référence pour janvier, prévoir des variantes pour les mesures les plus exposées, et fixer avec l'éditeur de paie une date de bascule après la décision du Conseil. Prévenez aussi les directions financières : le chiffrage fin de l'effet sur les charges ne sera stable qu'à la toute fin décembre.\n\nEnsuite, Droit du travail.\n\nSelon un cabinet de gestion sociale, le texte retenu pour le budget de la sécurité sociale maintient le régime social du rachat de jours de repos et supprime la limite du trente et un décembre deux mille vingt-six, à compter du premier janvier deux mille vingt-sept. Selon un cabinet d'avocats, le cadre légal actuel ne vise que les jours acquis jusqu'au trente et un décembre deux mille vingt-six. Le texte final n'a pas été relu.\n\nConcrètement : pour le temps de travail, le rachat de jours de repos deviendrait pérenne, sans date butoir. Un employeur peut relire ses accords et usages de rachat, qui visent parfois expressément les jours acquis jusqu'à fin deux mille vingt-six. Attendez la promulgation avant de modifier un accord ou de communiquer aux salariés, et vérifiez ce que prévoit la convention collective applicable.\n\nEnsuite, Paie et cotisations.\n\nSelon une source spécialisée, le texte prévoit une limite unique d'exonération de cotisations et de CSG-CRDS pour les indemnités de licenciement, de rupture conventionnelle, de mise à la retraite et les transactions. Elle serait égale à un plafond annuel de la sécurité sociale, soit quarante-huit mille neuf cents euros en deux mille vingt-sept, contre jusqu'à deux plafonds aujourd'hui. Elle vise les ruptures prenant effet à compter du premier janvier deux mille vingt-sept. Par ailleurs, la réforme de la réduction générale entre en vigueur à cette date, avec un seuil de sortie fixé par un décret non publié. L'épargne salariale et le partage de la valeur seraient pris en compte. Le report au premier avril voté par le Sénat n'a pas été retenu.\n\nPour la paie, ça veut dire : deux chantiers pour janvier. D'abord, c'est la date d'effet de la rupture qui compte, pas celle de la signature. Simulez l'écart sur les départs du début de l'année, relisez protocoles et transactions en cours. Ensuite, la réduction générale : sans décret, le paramétrage ne peut être que provisoire. L'assiette élargie peut faire baisser l'allègement des entreprises dotées d'épargne salariale. Vérifiez que l'éditeur intègre ces changements, texte promulgué à l'appui.\n\nEnsuite, Santé et conditions de travail.\n\nSelon la presse spécialisée, la loi de financement prévoirait d'aligner le taux de CSG des indemnités journalières de maladie, d'accidents du travail et de maladies professionnelles sur celui des revenus d'activité. Ces indemnités passeraient du taux réduit de six virgule deux pour cent à neuf virgule deux pour cent, pour les revenus versés à compter du premier janvier deux mille vingt-sept. La loi de finances imposerait aussi intégralement les indemnités d'accident du travail et de maladie professionnelle, et à moitié celles d'affection de longue durée. Ces dispositions restent à vérifier dans le texte final.\n\nEn pratique : si la hausse de CSG est confirmée dans le texte final, le paramétrage de la paie de janvier devra intégrer le nouveau taux pour un employeur qui maintient le salaire en subrogation. Pensez aussi à informer les salariés en arrêt : leur net baisserait. La fiscalisation relève de l'impôt sur le revenu, pas de la paie de l'employeur. Texte final et décision du Conseil constitutionnel restent à surveiller.\n\nEnsuite, Emploi et retraite.\n\nPar ailleurs, une rupture conventionnelle signée mi-décembre prend fin au plus tôt en janvier, compte tenu du délai de rétractation de quinze jours calendaires, puis de l'homologation de quinze jours ouvrables. Elle relèverait alors du plafond unique d'exonération des indemnités.\n\nCe qu'il faut en retenir : le calendrier d'une rupture conventionnelle devient un enjeu de paie. Pour les dossiers en cours, vérifiez la date de fin de contrat convenue : elle détermine le régime applicable à l'indemnité. Aucune nouvelle règle d'assurance chômage cette semaine.\n\nRetour sur un dossier.\n\nLa lecture définitive du budget de la sécurité sociale a eu lieu le dix-huit décembre, après l'engagement de la responsabilité du gouvernement le seize. L'Assemblée a rejeté les deux motions de censure, la plus soutenue recueillant cent quarante-neuf voix pour deux cent quatre-vingt-huit requises. Le projet est considéré comme adopté.\n\nLe chiffre de la semaine.\n\nQuarante-huit mille neuf cents euros : c'est le plafond annuel de la sécurité sociale pour deux mille vingt-sept. Selon la presse spécialisée, il deviendrait la limite unique d'exonération des indemnités de rupture, là où la limite peut aujourd'hui atteindre deux plafonds.\n\nÀ surveiller.\n\nPremière échéance : d'ici au trente et un décembre, la décision du Conseil constitutionnel si une saisine est enregistrée, puis la promulgation. La loi de finances doit paraître au Journal officiel avant le trente et un décembre pour s'appliquer au premier janvier. Le premier janvier deux mille vingt-sept, les mesures de cotisations, de CSG et le plafond unique des indemnités de rupture doivent entrer en application. Reste à suivre le décret sur la réduction générale, sans lequel le seuil de sortie n'est pas connu. Le seize février deux mille vingt-sept, l'Insee doit publier le prochain taux de chômage. Le deux décembre deux mille vingt-sept, les obligations IA à haut risque en matière d'emploi doivent s'appliquer.\n\nEt une question pour votre équipe.\n\nPour la paie de janvier, votre service a-t-il arrêté un paramétrage de référence, identifié les ruptures dont la date d'effet tombe début janvier, et fixé avec l'éditeur la date de bascule après la décision du Conseil constitutionnel ?\n\nC'est tout pour cette semaine. Les sources sont dans la description de l'épisode. C'était Signal in the HR Fog. À la semaine prochaine."
+  },
+  {
    "date": "2026-12-14",
    "status": "published",
    "title": "Budget de la Sécu : le 49.3 en série et les motions de censure",

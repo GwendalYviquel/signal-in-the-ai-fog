@@ -1465,5 +1465,151 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Budget de la Sécu adopté, plafond unique des indemnités de rupture",
+    "summary": "Le budget de la sécurité sociale 2027 est définitivement adopté, mais pas encore promulgué : le Conseil constitutionnel doit encore être saisi ou se prononcer. Au programme aussi : le plafond unique des indemnités de rupture, la réduction générale, la CSG sur les indemnités journalières et le rachat de jours de repos.",
+    "headlines": [
+      "Le budget de la Sécu définitivement adopté",
+      "Le plafond unique des indemnités de rupture",
+      "La CSG relevée sur les indemnités journalières"
+    ],
+    "themes": [
+      "Droit du travail",
+      "Paie et cotisations",
+      "Santé et conditions de travail",
+      "Emploi et retraite"
+    ],
+    "topics": [
+      "PLFSS 2027",
+      "Indemnités journalières",
+      "Forfait jours",
+      "Plafond de la sécurité sociale",
+      "Allègements généraux",
+      "CSG-CRDS",
+      "Accidents du travail",
+      "Rupture conventionnelle",
+      "Assurance chômage"
+    ],
+    "sources": [
+      {
+        "title": "Sénat : Projet de loi de financement de la sécurité sociale pour 2027",
+        "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-financement-de-la-securite-sociale-pour-2027.html",
+        "primary": true
+      },
+      {
+        "title": "Legifiscal : Budget 2027 définitivement adopté, les dernières motions rejetées",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+        "primary": false
+      },
+      {
+        "title": "NosParlementaires : Budget 2027 au Conseil constitutionnel",
+        "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+        "primary": false
+      },
+      {
+        "title": "NosParlementaires : Vote du budget 2027, définitivement adopté",
+        "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines",
+        "primary": false
+      },
+      {
+        "title": "Officiel Thermalisme : Le PLFSS 2027 définitivement adopté",
+        "url": "https://www.officiel-thermalisme.com/2026/12/19/budget-secu-2027-adopte-remboursement-cures-thermales/",
+        "primary": false
+      },
+      {
+        "title": "Cabinet Gestion Sociale Conseil : PLFSS 2027 employeurs, où en est le texte",
+        "url": "https://www.cabinet-gestionsocialeconseil.fr/plfss-2027-employeurs-paie/",
+        "primary": false
+      },
+      {
+        "title": "FD Avocats : Budget 2027, ce qui changerait pour les employeurs et les salariés",
+        "url": "https://www.fd-avocats.com/news/budget-2027-mesures-droit-social",
+        "primary": false
+      },
+      {
+        "title": "Macompta : LFSS 2027, ce qui change sur vos bulletins de paie",
+        "url": "https://www.macompta.fr/blog/paie/lfss-2027-nouveautes-paie-2027/",
+        "primary": false
+      },
+      {
+        "title": "EY Avocats : PLFSS 2027, quelles mesures sociales pour les entreprises",
+        "url": "https://www.avocats.ey.com/fr_fr/capital-humain/plfss-2027-quelles-mesures-sociales-pour-les-entreprises",
+        "primary": false
+      },
+      {
+        "title": "Max Compta : Budget 2027 adopté, ce qui change pour les entreprises",
+        "url": "https://www.maxcompta.com/blogs/actualites/budget-2027-adopte-mesures-entreprises-independants",
+        "primary": false
+      },
+      {
+        "title": "La Cité des entreprises : PLFSS 2027",
+        "url": "https://www.lacitedesentreprises.com/cite-des-entreprises/plfss-2027/",
+        "primary": false
+      },
+      {
+        "title": "Capstan : Adoption définitive des PLF et PLFSS 2027, les mesures clés",
+        "url": "https://www.capstan.fr/articles/3198-adoption-definitive-des-plf-et-plfss-2027-les-mesures-cles-a-retenir/",
+        "primary": false
+      },
+      {
+        "title": "Sancy Avocats : Les mesures RH du PLF et du PLFSS 2027",
+        "url": "https://www.sancy-avocats.com/academie/plfss-2027-mesures-rh",
+        "primary": false
+      },
+      {
+        "title": "Assemblée nationale : Adoption du PLFSS 2027 après le rejet de deux motions de censure",
+        "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-plfss-2027-apres-le-rejet-de-deux-motions-de-censure-deposees-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-en-l",
+        "primary": true
+      }
+    ],
+    "published_at": "2026-12-21T04:22:38+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#hr-news-fr-2026-12-21",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/hr-news-fr-2026-12-21/hr-news-fr-2026-12-21.mp3",
+    "audio_bytes": 7140606,
+    "duration_seconds": 446.30204081632655,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 17.6,
+        "title": "Sujet de la semaine : Le budget de la Sécu définitivement adopté"
+      },
+      {
+        "start": 123.0,
+        "title": "Droit du travail : Forfait jours"
+      },
+      {
+        "start": 173.3,
+        "title": "Paie et cotisations : Plafond de la sécurité sociale"
+      },
+      {
+        "start": 250.5,
+        "title": "Santé et conditions de travail : Indemnités journalières"
+      },
+      {
+        "start": 314.1,
+        "title": "Emploi et retraite : Rupture conventionnelle"
+      },
+      {
+        "start": 350.5,
+        "title": "Retour sur un dossier"
+      },
+      {
+        "start": 369.6,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 385.6,
+        "title": "À surveiller"
+      },
+      {
+        "start": 424.7,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]
