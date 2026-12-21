@@ -5102,5 +5102,133 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic fences off its next Opus",
+    "summary": "Anthropic says its next Opus model will refuse LLM pretraining research and fall back to an older model. Also: Google adds policy controls and a gated model to its agent platform, OpenAI measures how little researchers track agent decisions, and retailers pull AI chatbot toys.",
+    "headlines": [
+      "Anthropic's next Opus blocks pretraining research",
+      "Google adds policy controls to its agent platform",
+      "Retailers pull AI chatbot toys"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Quality",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Anthropic",
+      "AI gateways",
+      "Google",
+      "Gemini",
+      "OpenAI",
+      "Model evaluation",
+      "Agentic commerce",
+      "Amazon",
+      "Walmart"
+    ],
+    "sources": [
+      {
+        "title": "Yahoo Tech: Anthropic announced expanded safeguards on its next Opus model",
+        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-announced-expanded-safeguards-next-123905666.html",
+        "primary": false
+      },
+      {
+        "title": "Interesting Engineering: Anthropic bars its next Claude Opus from helping with AI pretraining research",
+        "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+        "primary": false
+      },
+      {
+        "title": "DataForge: Anthropic restricts AI research help as its value tops US$2 trillion",
+        "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-20/",
+        "primary": false
+      },
+      {
+        "title": "GoRemy: What Is Anthropic Blocking in Its Next Claude Opus Model?",
+        "url": "https://goremy.ai/blog/articles/anthropic-blocks-pretraining-research-next-opus",
+        "primary": false
+      },
+      {
+        "title": "Releasebot: Gemini Enterprise Agent Platform Updates by Google, December 2026",
+        "url": "https://releasebot.io/updates/google/gemini-enterprise-agent-platform",
+        "primary": false
+      },
+      {
+        "title": "A Digital Boom: Gemini New Features, The Gemini Agent, New Live and Helium",
+        "url": "https://adigitalboom.com/insights/gemini-new-features-december-2026/",
+        "primary": false
+      },
+      {
+        "title": "Sam on AI: AI Brief, December 19, 2026",
+        "url": "https://samonai.substack.com/p/ai-brief-december-19-2026",
+        "primary": false
+      },
+      {
+        "title": "Rio Rundown: AI News, Dec 19, 2026, Open Models and Inference Speed",
+        "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and",
+        "primary": false
+      },
+      {
+        "title": "CBS News: Retailers are pulling AI chatbot toys after testing yields sex talk, directions on finding knives",
+        "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+        "primary": false
+      },
+      {
+        "title": "gHacks: AI Chatbot Toys Pulled by Amazon, Walmart and Macy's After Safety Tests Find Explicit Answers",
+        "url": "https://www.ghacks.net/2026/12/20/ai-chatbot-toys-amazon-walmart-macys-pirg/",
+        "primary": false
+      },
+      {
+        "title": "Yahoo Finance UK: AI chatbot toys pulled by Amazon after sex talk and Epstein chat",
+        "url": "https://uk.finance.yahoo.com/news/ai-chatbot-toys-pulled-retailers-090405206.html",
+        "primary": false
+      },
+      {
+        "title": "The Agile Brand Guide: Yesterday's Marketing Technology and AI News, December 20, 2026",
+        "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-20-2026/",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-21T04:06:28+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-21",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-21/episode-2026-12-21.mp3",
+    "audio_bytes": 5329636,
+    "duration_seconds": 333.1134693877551,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 19.1,
+        "title": "Story of the day: Anthropic's next Opus blocks pretraining research"
+      },
+      {
+        "start": 116.5,
+        "title": "Platform: Google"
+      },
+      {
+        "start": 163.5,
+        "title": "Quality: OpenAI"
+      },
+      {
+        "start": 210.7,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 260.3,
+        "title": "Number of the day"
+      },
+      {
+        "start": 277.3,
+        "title": "What to watch"
+      },
+      {
+        "start": 312.6,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
