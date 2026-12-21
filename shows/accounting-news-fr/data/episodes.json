@@ -1465,5 +1465,139 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Budget 2027 adopté, Conseil constitutionnel en vue",
+    "summary": "Le budget 2027 est définitivement adopté par l'Assemblée, mais il reste à franchir l'étape du Conseil constitutionnel, notamment sur la taxe rétroactive sur les indemnités de rupture. L'épisode traite aussi de la tolérance en facturation électronique, d'un règlement de l'ANC pour les assureurs et de l'agenda de la Haute autorité de l'audit.",
+    "headlines": [
+      "Le budget 2027 définitivement adopté",
+      "La tolérance en facturation électronique",
+      "Un règlement de l'ANC pour les assureurs"
+    ],
+    "themes": [
+      "Fiscalité",
+      "Facturation électronique",
+      "Normes comptables",
+      "Audit"
+    ],
+    "topics": [
+      "Projet de loi de finances 2027",
+      "Loi de financement Sécurité sociale",
+      "Réforme de la facturation électronique",
+      "Règlement ANC 2026-04",
+      "Haute autorité de l'audit",
+      "Contrôle légal des comptes"
+    ],
+    "sources": [
+      {
+        "title": "Assemblée nationale : Projet de loi de finances pour 2027, dossier législatif",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+        "primary": true
+      },
+      {
+        "title": "Assemblée nationale : Dépôt de deux motions de censure, PLF 2027 en lecture définitive",
+        "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-finances-pour-2027-en-lecture-definitive",
+        "primary": true
+      },
+      {
+        "title": "Legifiscal : Budget 2027 définitivement adopté, les dernières motions rejetées",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+        "primary": false
+      },
+      {
+        "title": "Legifiscal : Budget 2027, les censures rejetées, PLF et PLFSS adoptés en nouvelle lecture",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4790-budget-2027-censures-rejetees-plf-plfss-adoptes-nouvelle-lecture.html",
+        "primary": false
+      },
+      {
+        "title": "Nouvelles du Monde : Lecornu saisit le Conseil constitutionnel sur une taxe rétroactive",
+        "url": "https://www.nouvelles-du-monde.com/sebastien-lecornu-saisit-le-conseil-constitutionnel-sur-une-taxe-retroactive/",
+        "primary": false
+      },
+      {
+        "title": "Public Sénat : Budget 2027, les mesures que les sénateurs s'apprêtent à contester",
+        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel",
+        "primary": false
+      },
+      {
+        "title": "Le JDD : Budget 2027, les députés macronistes saisiront le Conseil constitutionnel",
+        "url": "https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479",
+        "primary": false
+      },
+      {
+        "title": "Comptagesma : Sanctions facturation électronique, fin de la tolérance",
+        "url": "https://comptagesma.com/sanctions-facturation-electronique-fin-tolerance/",
+        "primary": false
+      },
+      {
+        "title": "Village connecté : Facturation électronique, ce qu'il faut retenir d'octobre 2026",
+        "url": "https://village-connecte.fr/facturation-electronique-ce-quil-faut-retenir-du-mois-doctobre-2026/",
+        "primary": false
+      },
+      {
+        "title": "Portail Auto-entrepreneur : Sanctions facturation électronique",
+        "url": "https://www.portail-autoentrepreneur.fr/academie/gestion-auto-entreprise/facturation/sanctions-facturation-electronique",
+        "primary": false
+      },
+      {
+        "title": "Kaora Partners : Clôture comptable et facturation électronique",
+        "url": "https://kaora-partners.com/cloture-comptable-facturation-electronique/",
+        "primary": false
+      },
+      {
+        "title": "ANC : Règlements de l'ANC",
+        "url": "https://www.anc.gouv.fr/normes-comptables-francaises/reglements-de-lanc",
+        "primary": true
+      },
+      {
+        "title": "H2A : Agenda de la commission des sanctions",
+        "url": "https://h2a-france.org/commission-des-sanctions/agenda-de-la-commission-des-sanctions/",
+        "primary": true
+      }
+    ],
+    "published_at": "2026-12-21T04:12:14+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#accounting-news-fr-2026-12-21",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/accounting-news-fr-2026-12-21/accounting-news-fr-2026-12-21.mp3",
+    "audio_bytes": 5702872,
+    "duration_seconds": 356.44081632653064,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 14.1,
+        "title": "Sujet de la semaine : Le budget 2027 définitivement adopté"
+      },
+      {
+        "start": 141.1,
+        "title": "Facturation électronique : Réforme de la facturation électronique"
+      },
+      {
+        "start": 199.7,
+        "title": "Normes comptables : Règlement ANC 2026-04"
+      },
+      {
+        "start": 246.5,
+        "title": "Audit : Haute autorité de l'audit"
+      },
+      {
+        "start": 281.6,
+        "title": "Retour sur un dossier"
+      },
+      {
+        "start": 296.6,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 308.2,
+        "title": "À surveiller"
+      },
+      {
+        "start": 338.5,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]
