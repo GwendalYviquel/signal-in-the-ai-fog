@@ -213,5 +213,10 @@
   "title": "Anthropic fences off its next Opus",
   "first_seen_live": "2026-12-21T08:46:25+00:00",
   "minutes_after_publication": 340
+ },
+ "2026-12-22": {
+  "title": "Opus 5.6 ships with its fences on",
+  "first_seen_live": "2026-12-22T08:46:16+00:00",
+  "minutes_after_publication": 340
  }
 }
