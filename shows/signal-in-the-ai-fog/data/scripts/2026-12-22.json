@@ -1,0 +1,162 @@
+{
+ "title": "Opus 5.6 ships with its fences on",
+ "summary": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with the pretraining, biology and cryptography fallbacks now live. Also: OpenAI's gated GPT-6.2 Cyber, Databricks gateway usage tracking, vendor contract limits on testing, and Google's agentic checkout push for retailers.",
+ "headlines": [
+  "Claude Opus 5.6 ships with research blocks",
+  "OpenAI's cyber model joins the gated tier",
+  "Google extends agentic checkout to YouTube ads"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, December twenty-first. They are available on the Claude Platform as claude-opus-5-6 and claude-sonnet-5-6, and, says Anthropic, on Amazon Web Services, Google Cloud and Microsoft Foundry. Prices match the 5.5 models. Sonnet 5.6 becomes the default for free users, and thinking is always on in it. Opus 5.6 is available with zero data retention for eligible enterprise customers. According to The Next Web, Opus 5.6 launches with the pretraining research block announced Friday, plus biology and cryptography blocks. Some requests fall back to older models. Sonnet 5.6 gets the biology blocks, but not the pretraining one.",
+  "read": "The read here: Friday's policy became a shipping product in three days. Fallback now covers three domains, so routing behaviour is part of the model contract, not a footnote. With prices unchanged, the upgrade decision is about behaviour. Check whether your gateway records which model actually answered, and keep cost and quality dashboards separate for fallback traffic. Always-on thinking in Sonnet will likely change latency and token use, so measure both before moving a default. And confirm zero data retention eligibility before routing sensitive workloads.",
+  "label": "confirmed",
+  "topics": [
+   "Anthropic",
+   "Microsoft Foundry"
+  ],
+  "sources": [
+   {
+    "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "primary": true
+   },
+   {
+    "title": "Claude: Claude Opus 5.6 and Claude Sonnet 5.6 changelog",
+    "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+    "primary": true
+   },
+   {
+    "title": "The Next Web: Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "primary": false
+   },
+   {
+    "title": "Seeking Alpha: Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds",
+    "url": "https://seekingalpha.com/news/4685420-anthropic-unveils-claude-opus-56-sonnet-56-models-announces-claude-3d-builds",
+    "primary": false
+   },
+   {
+    "title": "CNBC: Anthropic and OpenAI announce new models as safety debate intensifies",
+    "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Models and vendors",
+   "facts": "OpenAI introduced GPT-6.2 Cyber on Monday, December twenty-first. It is a model for finding exploits, writing patches and red-teaming them. Access goes to approved security teams through OpenAI's Daybreak programme. CSO Online says it is also reaching select customers through Amazon Bedrock.",
+   "read": "What this really signals: Google's Titanium, Google's verified-only Helium, and now this. Frontier security models are launching behind vetting, often through a cloud marketplace. For a platform team, that likely means security capability arrives via vendor programmes, not your standard catalogue. Find out who owns those access requests in your organisation.",
+   "label": "confirmed",
+   "topics": [
+    "OpenAI",
+    "Amazon"
+   ],
+   "sources": [
+    {
+     "title": "OpenAI on X: Introducing GPT-6.2 Cyber",
+     "url": "https://x.com/OpenAI/status/2135114759423078503",
+     "primary": true
+    },
+    {
+     "title": "CSO Online: OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+     "url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+     "primary": false
+    },
+    {
+     "title": "CNBC: Anthropic and OpenAI announce new models as safety debate intensifies",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Platform",
+   "facts": "Databricks release notes say that on December fifteenth the Unity Gateway usage system table began recording AI Functions usage, including who ran each function, plus latency and failures. On December seventeenth it added DeepSeek V4.1 Flash 1214 Fast. Guardrails as catalog-level access policies are in beta.",
+   "read": "Why it matters: gateway usage data is landing in governed tables you can query like any other. That makes per-user chargeback and audit simpler. Check that your own gateway attributes cost to a person or product, and that failures and latency are logged, not only successful calls.",
+   "label": "confirmed",
+   "topics": [
+    "Databricks",
+    "AI gateways"
+   ],
+   "sources": [
+    {
+     "title": "Databricks: Unity Gateway release notes",
+     "url": "https://docs.databricks.com/aws/en/release-notes/unity-gateway/",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "theme": "Quality",
+   "facts": "Insight Centric, an AI news digest, reports that Stanford researchers found that the share of product agreements restricting testing rose roughly seventy percent between 2019 and 2026. The original report was not available to check, so details are limited.",
+   "read": "The bigger picture: if contracts limit independent testing, your evaluation programme depends on the fine print. Have legal check whether your agreements allow benchmarking and internal sharing of results. Treat this as an early signal until the study itself is read.",
+   "label": "reported",
+   "topics": [
+    "Model evaluation"
+   ],
+   "sources": [
+    {
+     "title": "Insight Centric: Control points harden around AI, AI news for business, 21 December 2026",
+     "url": "https://www.insightcentric.com/ai-news/2026-12-21",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "Google Cloud said on December fifteenth that Macy's built its Ask Macy's shopping agent with Gemini in four weeks, and that Gap offers checkout through Google's Universal Commerce Protocol while staying merchant of record. Practical Ecommerce reports the protocol now covers checkout from YouTube ads in the US, with Stripe, Salesforce and BigCommerce integrations.",
+   "read": "Reading between the lines: checkout is moving into agent and ad surfaces, with the retailer still the seller. For a retailer, the work is in product data, stock accuracy and order APIs that an external agent can call reliably. Worth checking how your catalogue behaves there.",
+   "label": "reported",
+   "topics": [
+    "Agentic commerce",
+    "Google"
+   ],
+   "sources": [
+    {
+     "title": "Google Cloud via PR Newswire: 12 Days of Agentic Shopping",
+     "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html",
+     "primary": true
+    },
+    {
+     "title": "Practical Ecommerce: New Ecommerce Tools, December 16, 2026",
+     "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Seventy-five point four percent. That is the share of vulnerabilities Opus 5.6 found in testing with source code access, according to figures on Anthropic's launch page, against forty-six percent for Opus 5.5. It is a vendor figure.",
+  "source": {
+   "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "primary": true
+  }
+ },
+ "what_to_watch": "A quiet holiday week is likely. December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline. January first: Gemini 3.8 Flash and 3.6 Flash introductory prices end, per trackers. January fifth: the next Anthropic share unlock. January twelfth: Gemini 4 cached reads need a five-minute minimum. January fourteenth: GPT-4o and GPT-4.1 fine-tuned snapshots are listed for shutdown. Ongoing: how Opus 5.6 fallbacks behave in practice, Mistral 5 leaving preview, and possible Commission proceedings.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC Lot 2 AI gigafactory tender deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash introductory prices end"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Next Anthropic share unlock"
+  },
+  {
+   "date": "2027-01-12",
+   "text": "Gemini 4 cached reads five-minute minimum starts"
+  },
+  {
+   "date": "2027-01-14",
+   "text": "GPT-4o and GPT-4.1 fine-tuned snapshots listed for shutdown"
+  }
+ ],
+ "question": "Before you upgrade to a new model at the same price, which of your own evaluations would you run, and who decides when the old version is retired?"
+}

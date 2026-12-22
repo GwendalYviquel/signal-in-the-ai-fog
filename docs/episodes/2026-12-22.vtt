@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.755
+Good morning, it's Tuesday, December 22.
+
+00:00:02.823 --> 00:00:10.054
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:10.123 --> 00:00:20.108
+Today: Claude Opus 5.6 ships with research blocks, OpenAI's cyber model joins the gated tier, and Google extends agentic checkout to YouTube ads.
+
+00:00:20.177 --> 00:00:22.105
+First, the story of the day.
+
+00:00:22.174 --> 00:00:28.371
+Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, December twenty-first.
+
+00:00:28.440 --> 00:00:39.734
+They are available on the Claude Platform as claude-opus-5-6 and claude-sonnet-5-6, and, says Anthropic, on Amazon Web Services, Google Cloud and Microsoft Foundry.
+
+00:00:39.803 --> 00:00:41.731
+Prices match the 5.5 models.
+
+00:00:41.800 --> 00:00:47.240
+Sonnet 5.6 becomes the default for free users, and thinking is always on in it.
+
+00:00:47.309 --> 00:00:52.886
+Opus 5.6 is available with zero data retention for eligible enterprise customers.
+
+00:00:52.955 --> 00:01:02.321
+According to The Next Web, Opus 5.6 launches with the pretraining research block announced Friday, plus biology and cryptography blocks.
+
+00:01:02.389 --> 00:01:05.144
+Some requests fall back to older models.
+
+00:01:05.213 --> 00:01:09.620
+Sonnet 5.6 gets the biology blocks, but not the pretraining one.
+
+00:01:10.220 --> 00:01:14.679
+The read here: Friday's policy became a shipping product in three days.
+
+00:01:14.742 --> 00:01:21.147
+Fallback now covers three domains, so routing behaviour is part of the model contract, not a footnote.
+
+00:01:21.210 --> 00:01:25.167
+With prices unchanged, the upgrade decision is about behaviour.
+
+00:01:25.230 --> 00:01:33.582
+Check whether your gateway records which model actually answered, and keep cost and quality dashboards separate for fallback traffic.
+
+00:01:33.645 --> 00:01:40.616
+Always-on thinking in Sonnet will likely change latency and token use, so measure both before moving a default.
+
+00:01:40.679 --> 00:01:45.640
+And confirm zero data retention eligibility before routing sensitive workloads.
+
+00:01:46.240 --> 00:01:47.934
+Next, Models and vendors.
+
+00:01:48.002 --> 00:01:52.407
+OpenAI introduced GPT-6.2 Cyber on Monday, December twenty-first.
+
+00:01:52.475 --> 00:01:57.422
+It is a model for finding exploits, writing patches and red-teaming them.
+
+00:01:57.489 --> 00:02:02.572
+Access goes to approved security teams through OpenAI's Daybreak programme.
+
+00:02:02.640 --> 00:02:07.790
+CSO Online says it is also reaching select customers through Amazon Bedrock.
+
+00:02:08.390 --> 00:02:14.415
+What this really signals: Google's Titanium, Google's verified-only Helium, and now this.
+
+00:02:14.482 --> 00:02:20.507
+Frontier security models are launching behind vetting, often through a cloud marketplace.
+
+00:02:20.575 --> 00:02:28.563
+For a platform team, that likely means security capability arrives via vendor programmes, not your standard catalogue.
+
+00:02:28.631 --> 00:02:32.760
+Find out who owns those access requests in your organisation.
+
+00:02:33.360 --> 00:02:34.384
+Next, Platform.
+
+00:02:34.452 --> 00:02:47.282
+Databricks release notes say that on December fifteenth the Unity Gateway usage system table began recording AI Functions usage, including who ran each function, plus latency and failures.
+
+00:02:47.350 --> 00:02:51.650
+On December seventeenth it added DeepSeek V4.1 Flash 1214 Fast.
+
+00:02:51.718 --> 00:02:55.540
+Guardrails as catalog-level access policies are in beta.
+
+00:02:56.140 --> 00:03:02.091
+Why it matters: gateway usage data is landing in governed tables you can query like any other.
+
+00:03:02.154 --> 00:03:05.257
+That makes per-user chargeback and audit simpler.
+
+00:03:05.320 --> 00:03:13.930
+Check that your own gateway attributes cost to a person or product, and that failures and latency are logged, not only successful calls.
+
+00:03:14.530 --> 00:03:15.472
+Next, Quality.
+
+00:03:15.540 --> 00:03:27.924
+Insight Centric, an AI news digest, reports that Stanford researchers found that the share of product agreements restricting testing rose roughly seventy percent between 2019 and 2026.
+
+00:03:27.991 --> 00:03:32.770
+The original report was not available to check, so details are limited.
+
+00:03:33.370 --> 00:03:40.262
+The bigger picture: if contracts limit independent testing, your evaluation programme depends on the fine print.
+
+00:03:40.324 --> 00:03:45.985
+Have legal check whether your agreements allow benchmarking and internal sharing of results.
+
+00:03:46.046 --> 00:03:49.800
+Treat this as an early signal until the study itself is read.
+
+00:03:50.400 --> 00:03:51.786
+Next, Retail and agents.
+
+00:03:51.844 --> 00:04:04.663
+Google Cloud said on December fifteenth that Macy's built its Ask Macy's shopping agent with Gemini in four weeks, and that Gap offers checkout through Google's Universal Commerce Protocol while staying merchant of record.
+
+00:04:04.720 --> 00:04:12.920
+Practical Ecommerce reports the protocol now covers checkout from YouTube ads in the US, with Stripe, Salesforce and BigCommerce integrations.
+
+00:04:13.520 --> 00:04:20.694
+Reading between the lines: checkout is moving into agent and ad surfaces, with the retailer still the seller.
+
+00:04:20.760 --> 00:04:28.395
+For a retailer, the work is in product data, stock accuracy and order APIs that an external agent can call reliably.
+
+00:04:28.461 --> 00:04:31.620
+Worth checking how your catalogue behaves there.
+
+00:04:32.220 --> 00:04:33.790
+The number of the day.
+
+00:04:33.861 --> 00:04:36.145
+Seventy-five point four percent.
+
+00:04:36.216 --> 00:04:48.776
+That is the share of vulnerabilities Opus 5.6 found in testing with source code access, according to figures on Anthropic's launch page, against forty-six percent for Opus 5.5.
+
+00:04:48.847 --> 00:04:50.417
+It is a vendor figure.
+
+00:04:50.488 --> 00:04:51.487
+What to watch.
+
+00:04:51.559 --> 00:04:53.771
+A quiet holiday week is likely.
+
+00:04:53.842 --> 00:04:58.624
+December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline.
+
+00:04:58.695 --> 00:05:04.689
+January first: Gemini 3.8 Flash and 3.6 Flash introductory prices end, per trackers.
+
+00:05:04.761 --> 00:05:08.115
+January fifth: the next Anthropic share unlock.
+
+00:05:08.186 --> 00:05:12.896
+January twelfth: Gemini 4 cached reads need a five-minute minimum.
+
+00:05:12.967 --> 00:05:18.961
+January fourteenth: GPT-4o and GPT-4.1 fine-tuned snapshots are listed for shutdown.
+
+00:05:19.033 --> 00:05:27.239
+Ongoing: how Opus 5.6 fallbacks behave in practice, Mistral 5 leaving preview, and possible Commission proceedings.
+
+00:05:27.311 --> 00:05:29.380
+And a question for your team.
+
+00:05:29.452 --> 00:05:39.870
+Before you upgrade to a new model at the same price, which of your own evaluations would you run, and who decides when the old version is retired?
+
+00:05:39.942 --> 00:05:41.369
+That's it for today.
+
+00:05:41.440 --> 00:05:44.223
+Sources are in the episode description.
+
+00:05:44.295 --> 00:05:46.436
+This was Signal in the AI Fog.
+
+00:05:46.507 --> 00:05:47.720
+See you tomorrow.

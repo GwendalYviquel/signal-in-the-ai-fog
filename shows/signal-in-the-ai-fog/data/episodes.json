@@ -5230,5 +5230,132 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Opus 5.6 ships with its fences on",
+    "summary": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with the pretraining, biology and cryptography fallbacks now live. Also: OpenAI's gated GPT-6.2 Cyber, Databricks gateway usage tracking, vendor contract limits on testing, and Google's agentic checkout push for retailers.",
+    "headlines": [
+      "Claude Opus 5.6 ships with research blocks",
+      "OpenAI's cyber model joins the gated tier",
+      "Google extends agentic checkout to YouTube ads"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Quality",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Anthropic",
+      "Microsoft Foundry",
+      "OpenAI",
+      "Amazon",
+      "Databricks",
+      "AI gateways",
+      "Model evaluation",
+      "Agentic commerce",
+      "Google"
+    ],
+    "sources": [
+      {
+        "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "primary": true
+      },
+      {
+        "title": "Claude: Claude Opus 5.6 and Claude Sonnet 5.6 changelog",
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "primary": true
+      },
+      {
+        "title": "The Next Web: Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+        "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+        "primary": false
+      },
+      {
+        "title": "Seeking Alpha: Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds",
+        "url": "https://seekingalpha.com/news/4685420-anthropic-unveils-claude-opus-56-sonnet-56-models-announces-claude-3d-builds",
+        "primary": false
+      },
+      {
+        "title": "CNBC: Anthropic and OpenAI announce new models as safety debate intensifies",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+        "primary": false
+      },
+      {
+        "title": "OpenAI on X: Introducing GPT-6.2 Cyber",
+        "url": "https://x.com/OpenAI/status/2135114759423078503",
+        "primary": true
+      },
+      {
+        "title": "CSO Online: OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+        "url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+        "primary": false
+      },
+      {
+        "title": "Databricks: Unity Gateway release notes",
+        "url": "https://docs.databricks.com/aws/en/release-notes/unity-gateway/",
+        "primary": true
+      },
+      {
+        "title": "Insight Centric: Control points harden around AI, AI news for business, 21 December 2026",
+        "url": "https://www.insightcentric.com/ai-news/2026-12-21",
+        "primary": false
+      },
+      {
+        "title": "Google Cloud via PR Newswire: 12 Days of Agentic Shopping",
+        "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html",
+        "primary": true
+      },
+      {
+        "title": "Practical Ecommerce: New Ecommerce Tools, December 16, 2026",
+        "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-22T04:06:28+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-22",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-22/episode-2026-12-22.mp3",
+    "audio_bytes": 5563229,
+    "duration_seconds": 347.71591836734694,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 20.2,
+        "title": "Story of the day: Claude Opus 5.6 ships with research blocks"
+      },
+      {
+        "start": 106.2,
+        "title": "Models and vendors: OpenAI"
+      },
+      {
+        "start": 153.4,
+        "title": "Platform: Databricks"
+      },
+      {
+        "start": 194.5,
+        "title": "Quality: Model evaluation"
+      },
+      {
+        "start": 230.4,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 272.2,
+        "title": "Number of the day"
+      },
+      {
+        "start": 290.5,
+        "title": "What to watch"
+      },
+      {
+        "start": 327.3,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

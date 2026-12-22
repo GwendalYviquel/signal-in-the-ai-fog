@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 20.2,
+   "title": "Story of the day: Claude Opus 5.6 ships with research blocks"
+  },
+  {
+   "startTime": 106.2,
+   "title": "Models and vendors: OpenAI"
+  },
+  {
+   "startTime": 153.4,
+   "title": "Platform: Databricks"
+  },
+  {
+   "startTime": 194.5,
+   "title": "Quality: Model evaluation"
+  },
+  {
+   "startTime": 230.4,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 272.2,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 290.5,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 327.3,
+   "title": "Question for your team"
+  }
+ ]
+}
