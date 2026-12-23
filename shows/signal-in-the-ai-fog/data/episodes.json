@@ -5357,5 +5357,135 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Anthropic's two-week brake, and GPT-6.3 Astra's price",
+    "summary": "Anthropic publishes results of a fourteen-day pilot that kept its newest internal model away from capability research. Also: GPT-6.3 Astra's API price, Mistral's new open science team, Claude 5.6 arriving on Google's agent platform, and Adobe's agent-recognition tool for merchants.",
+    "headlines": [
+      "Anthropic's two-week brake on its newest model",
+      "GPT-6.3 Astra API pricing surfaces",
+      "Mistral launches an open science team"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Anthropic",
+      "OpenAI",
+      "Mistral",
+      "Open-weight models",
+      "Google",
+      "AI gateways",
+      "Agentic commerce"
+    ],
+    "sources": [
+      {
+        "title": "Mad Robot: Anthropic barred its newest AI from building better AI for two weeks, and says just 0.3% of its use went on it anyway",
+        "url": "https://madrobot.blog/2026/12/22/anthropic-ai-speed-limit-first-results/",
+        "primary": false
+      },
+      {
+        "title": "AlphaSignal: Anthropic Blocked Model 8 From Capability Research for 14 Days",
+        "url": "https://alphasignal.ai/news/anthropic-blocked-model-8-from-capability-research-for-14-days",
+        "primary": false
+      },
+      {
+        "title": "ShiftDelete.Net: Anthropic Held 'Model 8' Out of Capabilities Research for 14 Days",
+        "url": "https://shiftdelete.net/en/anthropic-model-8-14-day-waiting-period-ai-speed-limit",
+        "primary": false
+      },
+      {
+        "title": "Superpower Daily: Anthropic completes a 14-day pause on using its newest AI to build stronger models",
+        "url": "https://superpowerdaily.com/posts/anthropic-completes-a-14-day-pause-on-using-its-newest-ai-to-build-stronger-models",
+        "primary": false
+      },
+      {
+        "title": "Bearly: OpenAI API pricing, cost per million tokens for every GPT model",
+        "url": "https://bearly.ai/guides/openai-api-pricing",
+        "primary": false
+      },
+      {
+        "title": "Morph: OpenAI API Pricing (2026), GPT-6.3 Astra, GPT-6.2 Astra and the full per-token table",
+        "url": "https://www.morphllm.com/openai-api-pricing",
+        "primary": false
+      },
+      {
+        "title": "AI Token Cost: AI API Price Changes December 2026",
+        "url": "https://aitokencost.dev/ai-api-price-changes/",
+        "primary": false
+      },
+      {
+        "title": "Unite.AI: Mistral AI Launches Discovery Team to Build Open AI for Science",
+        "url": "https://unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science",
+        "primary": false
+      },
+      {
+        "title": "Digg: Mistral unveils Discovery, its bid to get science past the AI bouncer",
+        "url": "https://digg.com/ai/msakzlc4",
+        "primary": false
+      },
+      {
+        "title": "Releasebot: Gemini Enterprise Agent Platform Updates by Google, December 2026",
+        "url": "https://releasebot.io/updates/google/gemini-enterprise-agent-platform",
+        "primary": false
+      },
+      {
+        "title": "AI Agent Store: Marketing Agentic AI News, Week Ending 2026-12-22",
+        "url": "https://aiagentstore.ai/ai-agent-news/topic/marketing/2026-12-22/detailed",
+        "primary": false
+      },
+      {
+        "title": "UiPath: The first agentic Christmas, is your inventory ready to be read by an agent?",
+        "url": "https://www.uipath.com/blog/industry-solutions/retailers-first-agentic-christmas",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-23T04:06:35+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-23",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-23/episode-2026-12-23.mp3",
+    "audio_bytes": 5802303,
+    "duration_seconds": 362.6579591836735,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 18.0,
+        "title": "Story of the day: Anthropic's two-week brake on its newest model"
+      },
+      {
+        "start": 122.1,
+        "title": "Models and vendors: OpenAI"
+      },
+      {
+        "start": 171.0,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 213.8,
+        "title": "Platform: Google"
+      },
+      {
+        "start": 251.0,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 289.2,
+        "title": "Number of the day"
+      },
+      {
+        "start": 306.9,
+        "title": "What to watch"
+      },
+      {
+        "start": 342.1,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

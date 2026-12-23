@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.661
+Good morning, it's Wednesday, December 23.
+
+00:00:02.724 --> 00:00:09.375
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.439 --> 00:00:17.864
+Today: Anthropic's two-week brake on its newest model, GPT-6.3 Astra API pricing surfaces, and Mistral launches an open science team.
+
+00:00:17.927 --> 00:00:19.701
+First, the story of the day.
+
+00:00:19.764 --> 00:00:29.456
+On Monday, December twenty-first, Anthropic published results of a fourteen-day pilot with its newest internal model, which press coverage calls Model 8.
+
+00:00:29.520 --> 00:00:31.800
+Training finished on December third.
+
+00:00:31.863 --> 00:00:42.252
+The model looked somewhat better at machine-learning research and much better at writing kernels, so Anthropic barred it from capability research for fourteen days.
+
+00:00:42.316 --> 00:00:47.320
+Safety work, product development, evaluation and security fixes stayed allowed.
+
+00:00:47.383 --> 00:00:58.786
+By Anthropic's estimate, about zero point three percent of the model's compute went to the paused work, against about twelve percent for its predecessor in its first fourteen days.
+
+00:00:58.849 --> 00:01:03.410
+The uncertainty range runs from zero point one to one point one percent.
+
+00:01:03.474 --> 00:01:06.261
+Enforcement relied mainly on staff promises.
+
+00:01:06.324 --> 00:01:10.948
+The main cost was that many researchers went two weeks without the model.
+
+00:01:11.012 --> 00:01:13.356
+Anthropic lifted the rule afterwards.
+
+00:01:13.419 --> 00:01:15.066
+The model is not released.
+
+00:01:15.129 --> 00:01:17.980
+This comes from press coverage of the report.
+
+00:01:18.580 --> 00:01:25.640
+What this really signals: vendor limits are no longer only about what a model refuses to do for customers.
+
+00:01:25.706 --> 00:01:29.369
+They now also shape how fast the next model gets built.
+
+00:01:29.436 --> 00:01:39.559
+Together with the fences that shipped with Opus 5.6 on Monday, it suggests frontier releases may come with deliberate waiting periods and policy limits.
+
+00:01:39.625 --> 00:01:41.490
+That is likely, not certain.
+
+00:01:41.557 --> 00:01:54.277
+For a platform team, the practical lesson is to treat vendor roadmap dates as soft, keep the previous model routable, and ask vendors how they will notify you when a capability is restricted.
+
+00:01:54.344 --> 00:02:01.470
+And remember the caveats: one model, fourteen days, graded by the company itself, enforced mostly on trust.
+
+00:02:02.070 --> 00:02:03.801
+Next, Models and vendors.
+
+00:02:03.870 --> 00:02:07.402
+OpenAI launched GPT-6.3 Astra on December eleventh.
+
+00:02:07.471 --> 00:02:18.065
+Pricing trackers now list its API price at eight dollars per million input tokens and forty dollars per million output tokens, the same as GPT-6.2 Astra.
+
+00:02:18.134 --> 00:02:20.903
+Cached input is forty cents per million.
+
+00:02:20.973 --> 00:02:24.158
+GPT-6.2 Sol costs two dollars and ten dollars.
+
+00:02:24.227 --> 00:02:29.420
+One tracker says its figures come from OpenAI's pricing page and changelog.
+
+00:02:30.020 --> 00:02:36.813
+The read here: a new flagship at an unchanged price means no discount for the extra capability.
+
+00:02:36.885 --> 00:02:44.250
+Astra costs four times Sol on both input and output, so the routing question is which tasks justify it.
+
+00:02:44.322 --> 00:02:50.400
+Update your gateway price table, then compare cost per completed task, not per token.
+
+00:02:51.000 --> 00:02:52.845
+Next, Sovereignty and Europe.
+
+00:02:52.909 --> 00:03:02.644
+Mistral announced Mistral Discovery on December twenty-second: a research team of about a dozen scientists, working for some months, set to grow in 2027.
+
+00:03:02.708 --> 00:03:08.371
+It targets open models for physical simulation and science that run on academic hardware.
+
+00:03:08.434 --> 00:03:12.698
+Mistral is also building an open maths dataset with CNRS and INRIA.
+
+00:03:12.761 --> 00:03:15.370
+Release date and licence are unspecified.
+
+00:03:15.970 --> 00:03:21.727
+Reading between the lines: Mistral is positioning on openness while others gate access.
+
+00:03:21.793 --> 00:03:23.910
+That is a signal, not a product.
+
+00:03:23.976 --> 00:03:28.939
+Nothing here is downloadable yet, and it is not a general enterprise model.
+
+00:03:29.005 --> 00:03:33.240
+Worth watching for what actually ships, and under which licence.
+
+00:03:33.840 --> 00:03:34.876
+Next, Platform.
+
+00:03:34.945 --> 00:03:50.140
+According to Releasebot, which mirrors Google's release notes, the Gemini Enterprise Agent Platform update dated December twenty-first adds Claude Opus 5.6 and Sonnet 5.6 to Model Garden, with fast mode support for Opus.
+
+00:03:50.740 --> 00:03:57.116
+Why it matters: new Anthropic models now land on cloud platforms within days of launch.
+
+00:03:57.189 --> 00:03:59.241
+But a listing is not parity.
+
+00:03:59.314 --> 00:04:10.380
+For each route you use, check regional availability, quotas, pricing, fast mode terms, and whether the fallback behaviour matches the vendor's own API.
+
+00:04:10.980 --> 00:04:12.458
+Next, Retail and agents.
+
+00:04:12.520 --> 00:04:22.191
+A weekly digest reports that Adobe says its Commerce Business Agent can recognise personal shopping agents and tailor offers, with merchant and user consent.
+
+00:04:22.253 --> 00:04:30.014
+Merchants choose which products, offers and actions agents see, and may let agents display products without completing a sale.
+
+00:04:30.076 --> 00:04:32.540
+No pricing, dates or regions were given.
+
+00:04:33.140 --> 00:04:39.015
+The bigger picture: bot protection and cookie pop-ups can stop an authorised agent at checkout.
+
+00:04:39.077 --> 00:04:45.755
+For a retailer, decide how you tell trusted agents from scrapers, then test your own checkout with an agent.
+
+00:04:45.817 --> 00:04:48.600
+Stock and price accuracy matter just as much.
+
+00:04:49.200 --> 00:04:50.729
+The number of the day.
+
+00:04:50.798 --> 00:04:52.536
+Zero point three percent.
+
+00:04:52.605 --> 00:05:02.752
+That is the share of Model 8's compute that went to paused capability research during Anthropic's pilot, against about twelve percent for Model 7.
+
+00:05:02.822 --> 00:05:06.783
+It is Anthropic's own estimate, as reported by the press.
+
+00:05:06.853 --> 00:05:07.826
+What to watch.
+
+00:05:07.895 --> 00:05:10.258
+A quiet holiday stretch is likely.
+
+00:05:10.328 --> 00:05:14.984
+December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline.
+
+00:05:15.053 --> 00:05:20.891
+January first: Gemini 3.8 Flash and 3.6 Flash introductory prices end, per trackers.
+
+00:05:20.961 --> 00:05:24.227
+January fifth: the next Anthropic share unlock.
+
+00:05:24.297 --> 00:05:28.884
+January twelfth: Gemini 4 cached reads need a five-minute minimum.
+
+00:05:28.953 --> 00:05:34.791
+January fourteenth: GPT-4o and GPT-4.1 fine-tuned snapshots are listed for shutdown.
+
+00:05:34.861 --> 00:05:42.019
+Ongoing: how Opus 5.6 fallbacks behave, Mistral 5 leaving preview, and possible Commission proceedings.
+
+00:05:42.088 --> 00:05:44.104
+And a question for your team.
+
+00:05:44.173 --> 00:05:55.015
+When a vendor restricts what a model will do, or delays a release, which contract clause or alert tells your platform team, and who decides what to reroute?
+
+00:05:55.085 --> 00:05:56.475
+That's it for today.
+
+00:05:56.544 --> 00:05:59.255
+Sources are in the episode description.
+
+00:05:59.324 --> 00:06:01.409
+This was Signal in the AI Fog.
+
+00:06:01.479 --> 00:06:02.660
+See you tomorrow.

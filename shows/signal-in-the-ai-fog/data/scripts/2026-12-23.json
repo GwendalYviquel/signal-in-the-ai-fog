@@ -1,0 +1,161 @@
+{
+ "title": "Anthropic's two-week brake, and GPT-6.3 Astra's price",
+ "summary": "Anthropic publishes results of a fourteen-day pilot that kept its newest internal model away from capability research. Also: GPT-6.3 Astra's API price, Mistral's new open science team, Claude 5.6 arriving on Google's agent platform, and Adobe's agent-recognition tool for merchants.",
+ "headlines": [
+  "Anthropic's two-week brake on its newest model",
+  "GPT-6.3 Astra API pricing surfaces",
+  "Mistral launches an open science team"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "On Monday, December twenty-first, Anthropic published results of a fourteen-day pilot with its newest internal model, which press coverage calls Model 8. Training finished on December third. The model looked somewhat better at machine-learning research and much better at writing kernels, so Anthropic barred it from capability research for fourteen days. Safety work, product development, evaluation and security fixes stayed allowed. By Anthropic's estimate, about zero point three percent of the model's compute went to the paused work, against about twelve percent for its predecessor in its first fourteen days. The uncertainty range runs from zero point one to one point one percent. Enforcement relied mainly on staff promises. The main cost was that many researchers went two weeks without the model. Anthropic lifted the rule afterwards. The model is not released. This comes from press coverage of the report.",
+  "read": "What this really signals: vendor limits are no longer only about what a model refuses to do for customers. They now also shape how fast the next model gets built. Together with the fences that shipped with Opus 5.6 on Monday, it suggests frontier releases may come with deliberate waiting periods and policy limits. That is likely, not certain. For a platform team, the practical lesson is to treat vendor roadmap dates as soft, keep the previous model routable, and ask vendors how they will notify you when a capability is restricted. And remember the caveats: one model, fourteen days, graded by the company itself, enforced mostly on trust.",
+  "label": "reported",
+  "topics": [
+   "Anthropic"
+  ],
+  "sources": [
+   {
+    "title": "Mad Robot: Anthropic barred its newest AI from building better AI for two weeks, and says just 0.3% of its use went on it anyway",
+    "url": "https://madrobot.blog/2026/12/22/anthropic-ai-speed-limit-first-results/",
+    "primary": false
+   },
+   {
+    "title": "AlphaSignal: Anthropic Blocked Model 8 From Capability Research for 14 Days",
+    "url": "https://alphasignal.ai/news/anthropic-blocked-model-8-from-capability-research-for-14-days",
+    "primary": false
+   },
+   {
+    "title": "ShiftDelete.Net: Anthropic Held 'Model 8' Out of Capabilities Research for 14 Days",
+    "url": "https://shiftdelete.net/en/anthropic-model-8-14-day-waiting-period-ai-speed-limit",
+    "primary": false
+   },
+   {
+    "title": "Superpower Daily: Anthropic completes a 14-day pause on using its newest AI to build stronger models",
+    "url": "https://superpowerdaily.com/posts/anthropic-completes-a-14-day-pause-on-using-its-newest-ai-to-build-stronger-models",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Models and vendors",
+   "facts": "OpenAI launched GPT-6.3 Astra on December eleventh. Pricing trackers now list its API price at eight dollars per million input tokens and forty dollars per million output tokens, the same as GPT-6.2 Astra. Cached input is forty cents per million. GPT-6.2 Sol costs two dollars and ten dollars. One tracker says its figures come from OpenAI's pricing page and changelog.",
+   "read": "The read here: a new flagship at an unchanged price means no discount for the extra capability. Astra costs four times Sol on both input and output, so the routing question is which tasks justify it. Update your gateway price table, then compare cost per completed task, not per token.",
+   "label": "reported",
+   "topics": [
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "title": "Bearly: OpenAI API pricing, cost per million tokens for every GPT model",
+     "url": "https://bearly.ai/guides/openai-api-pricing",
+     "primary": false
+    },
+    {
+     "title": "Morph: OpenAI API Pricing (2026), GPT-6.3 Astra, GPT-6.2 Astra and the full per-token table",
+     "url": "https://www.morphllm.com/openai-api-pricing",
+     "primary": false
+    },
+    {
+     "title": "AI Token Cost: AI API Price Changes December 2026",
+     "url": "https://aitokencost.dev/ai-api-price-changes/",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "Mistral announced Mistral Discovery on December twenty-second: a research team of about a dozen scientists, working for some months, set to grow in 2027. It targets open models for physical simulation and science that run on academic hardware. Mistral is also building an open maths dataset with CNRS and INRIA. Release date and licence are unspecified.",
+   "read": "Reading between the lines: Mistral is positioning on openness while others gate access. That is a signal, not a product. Nothing here is downloadable yet, and it is not a general enterprise model. Worth watching for what actually ships, and under which licence.",
+   "label": "reported",
+   "topics": [
+    "Mistral",
+    "Open-weight models"
+   ],
+   "sources": [
+    {
+     "title": "Unite.AI: Mistral AI Launches Discovery Team to Build Open AI for Science",
+     "url": "https://unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science",
+     "primary": false
+    },
+    {
+     "title": "Digg: Mistral unveils Discovery, its bid to get science past the AI bouncer",
+     "url": "https://digg.com/ai/msakzlc4",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Platform",
+   "facts": "According to Releasebot, which mirrors Google's release notes, the Gemini Enterprise Agent Platform update dated December twenty-first adds Claude Opus 5.6 and Sonnet 5.6 to Model Garden, with fast mode support for Opus.",
+   "read": "Why it matters: new Anthropic models now land on cloud platforms within days of launch. But a listing is not parity. For each route you use, check regional availability, quotas, pricing, fast mode terms, and whether the fallback behaviour matches the vendor's own API.",
+   "label": "reported",
+   "topics": [
+    "Google",
+    "Anthropic",
+    "AI gateways"
+   ],
+   "sources": [
+    {
+     "title": "Releasebot: Gemini Enterprise Agent Platform Updates by Google, December 2026",
+     "url": "https://releasebot.io/updates/google/gemini-enterprise-agent-platform",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "A weekly digest reports that Adobe says its Commerce Business Agent can recognise personal shopping agents and tailor offers, with merchant and user consent. Merchants choose which products, offers and actions agents see, and may let agents display products without completing a sale. No pricing, dates or regions were given.",
+   "read": "The bigger picture: bot protection and cookie pop-ups can stop an authorised agent at checkout. For a retailer, decide how you tell trusted agents from scrapers, then test your own checkout with an agent. Stock and price accuracy matter just as much.",
+   "label": "reported",
+   "topics": [
+    "Agentic commerce"
+   ],
+   "sources": [
+    {
+     "title": "AI Agent Store: Marketing Agentic AI News, Week Ending 2026-12-22",
+     "url": "https://aiagentstore.ai/ai-agent-news/topic/marketing/2026-12-22/detailed",
+     "primary": false
+    },
+    {
+     "title": "UiPath: The first agentic Christmas, is your inventory ready to be read by an agent?",
+     "url": "https://www.uipath.com/blog/industry-solutions/retailers-first-agentic-christmas",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Zero point three percent. That is the share of Model 8's compute that went to paused capability research during Anthropic's pilot, against about twelve percent for Model 7. It is Anthropic's own estimate, as reported by the press.",
+  "source": {
+   "title": "Mad Robot: Anthropic barred its newest AI from building better AI for two weeks, and says just 0.3% of its use went on it anyway",
+   "url": "https://madrobot.blog/2026/12/22/anthropic-ai-speed-limit-first-results/",
+   "primary": false
+  }
+ },
+ "what_to_watch": "A quiet holiday stretch is likely. December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline. January first: Gemini 3.8 Flash and 3.6 Flash introductory prices end, per trackers. January fifth: the next Anthropic share unlock. January twelfth: Gemini 4 cached reads need a five-minute minimum. January fourteenth: GPT-4o and GPT-4.1 fine-tuned snapshots are listed for shutdown. Ongoing: how Opus 5.6 fallbacks behave, Mistral 5 leaving preview, and possible Commission proceedings.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC Lot 2 AI gigafactory tender deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini 3.8 Flash and 3.6 Flash introductory prices end"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Next Anthropic share unlock"
+  },
+  {
+   "date": "2027-01-12",
+   "text": "Gemini 4 cached reads need five-minute minimum"
+  },
+  {
+   "date": "2027-01-14",
+   "text": "GPT-4o and GPT-4.1 fine-tuned snapshots listed for shutdown"
+  }
+ ],
+ "question": "When a vendor restricts what a model will do, or delays a release, which contract clause or alert tells your platform team, and who decides what to reroute?"
+}

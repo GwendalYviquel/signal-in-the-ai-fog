@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 18.0,
+   "title": "Story of the day: Anthropic's two-week brake on its newest model"
+  },
+  {
+   "startTime": 122.1,
+   "title": "Models and vendors: OpenAI"
+  },
+  {
+   "startTime": 171.0,
+   "title": "Sovereignty and Europe: Mistral"
+  },
+  {
+   "startTime": 213.8,
+   "title": "Platform: Google"
+  },
+  {
+   "startTime": 251.0,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 289.2,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 306.9,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 342.1,
+   "title": "Question for your team"
+  }
+ ]
+}
