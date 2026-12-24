@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 19.9,
+   "title": "Story of the day: GPT-6.3 Astra reaches Foundry production"
+  },
+  {
+   "startTime": 120.7,
+   "title": "Platform: Open-weight models"
+  },
+  {
+   "startTime": 178.1,
+   "title": "Quality: Model evaluation"
+  },
+  {
+   "startTime": 239.2,
+   "title": "Retail and agents: Amazon"
+  },
+  {
+   "startTime": 300.2,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 317.3,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 354.2,
+   "title": "Question for your team"
+  }
+ ]
+}

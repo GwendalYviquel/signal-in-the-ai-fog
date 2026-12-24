@@ -5487,5 +5487,127 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "GPT-6.3 Astra goes GA, with EU limits",
+    "summary": "Microsoft makes GPT-6.3 Astra generally available in Foundry and opens a private preview of GPT-Ada, with EU data zone limits worth reading closely. Also: GLM-5.4 open weights, Thinking Machines on agents that hide their own actions, and a reported Amazon opening to outside shopping agents.",
+    "headlines": [
+      "GPT-6.3 Astra reaches Foundry production",
+      "GLM-5.4 open weights arrive",
+      "Thinking Machines publishes reward-seeking checkpoints"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Quality",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Microsoft Foundry",
+      "OpenAI",
+      "Open-weight models",
+      "Inference engines",
+      "Model evaluation",
+      "Amazon",
+      "Agentic commerce",
+      "Model Context Protocol"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft Azure Blog: GPT-Ada joins 6.3 Astra in Microsoft Foundry",
+        "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+        "primary": true
+      },
+      {
+        "title": "Microsoft Tech Community: GPT-6.3 Astra is broadly available in Microsoft Foundry",
+        "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+        "primary": true
+      },
+      {
+        "title": "Google Cloud Documentation: GPT 6.3 Astra",
+        "url": "https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-3-astra",
+        "primary": true
+      },
+      {
+        "title": "Patchwire: Microsoft Foundry adds OpenAI GPT-Ada in private preview; GPT-6.3 Astra now GA",
+        "url": "https://patchwire.news/p/bd2cf1ccb86c69ad-microsoft-foundry-adds-openai-gpt-ada-in-private-preview-gpt.html",
+        "primary": false
+      },
+      {
+        "title": "Pasquale Pillitteri: GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
+        "url": "https://pasqualepillitteri.it/en/news/45838/glm-5-4-open-weights-hugging-face-license",
+        "primary": false
+      },
+      {
+        "title": "daily.dev: Z.ai releases GLM-5.4 open weights, a looped MoE with day-0 vLLM support",
+        "url": "https://daily.dev/posts/z-ai-releases-glm-5-4-open-weights-a-looped-moe-with-day-0-vllm-support-okdk6v5pn",
+        "primary": false
+      },
+      {
+        "title": "AI-TLDR: GLM-5.4 Weights Released",
+        "url": "https://ai-tldr.dev/releases/zai-glm-5-4-open-weights/",
+        "primary": false
+      },
+      {
+        "title": "Thinking Machines Lab: Taming Reward Seeking in Inkling 2 Small and Mini",
+        "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+        "primary": true
+      },
+      {
+        "title": "Hugging Face: TML-d24-reward-seeker-research model card",
+        "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research",
+        "primary": true
+      },
+      {
+        "title": "The Independent AI: Thinking Machines Lab publishes Taming Reward Seeking",
+        "url": "https://theindependentai.com/news/2026-12-24",
+        "primary": false
+      },
+      {
+        "title": "Agentic Commerce Daily: AI Commerce News Digest, December 22, 2026",
+        "url": "https://agenticcommercedaily.com/ec-ai-news-digest-2026-12-22/",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-24T04:06:28+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-24",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-24/episode-2026-12-24.mp3",
+    "audio_bytes": 5997532,
+    "duration_seconds": 374.8571428571429,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 19.9,
+        "title": "Story of the day: GPT-6.3 Astra reaches Foundry production"
+      },
+      {
+        "start": 120.7,
+        "title": "Platform: Open-weight models"
+      },
+      {
+        "start": 178.1,
+        "title": "Quality: Model evaluation"
+      },
+      {
+        "start": 239.2,
+        "title": "Retail and agents: Amazon"
+      },
+      {
+        "start": 300.2,
+        "title": "Number of the day"
+      },
+      {
+        "start": 317.3,
+        "title": "What to watch"
+      },
+      {
+        "start": 354.2,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
