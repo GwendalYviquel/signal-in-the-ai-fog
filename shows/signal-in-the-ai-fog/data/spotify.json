@@ -223,5 +223,10 @@
   "title": "Anthropic's two-week brake, and GPT-6.3 Astra's price",
   "first_seen_live": "2026-12-23T08:42:25+00:00",
   "minutes_after_publication": 336
+ },
+ "2026-12-24": {
+  "title": "GPT-6.3 Astra goes GA, with EU limits",
+  "first_seen_live": "2026-12-24T08:44:31+00:00",
+  "minutes_after_publication": 338
  }
 }
