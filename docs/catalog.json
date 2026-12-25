@@ -16,6 +16,145 @@
  },
  "episodes": [
   {
+   "date": "2026-12-25",
+   "status": "published",
+   "title": "Access with conditions",
+   "summary": "This week's deeper trend: new models arrive, but region, capacity, vetting and licence terms decide whether you can actually use them. Also: Gemini Flash prices double on January first, Mistral 5's revenue clause, a harness that moved a benchmark, and card offers entering ChatGPT.",
+   "headlines": [
+    "Model access now comes with conditions",
+    "Gemini Flash introductory prices end January first",
+    "Mistral 5 open weights and a revenue clause"
+   ],
+   "themes": [
+    "Models and vendors",
+    "Sovereignty and Europe",
+    "Platform",
+    "Quality",
+    "Retail and agents"
+   ],
+   "topics": [
+    "Anthropic",
+    "Microsoft Foundry",
+    "Mistral",
+    "Open-weight models",
+    "Sovereign AI infrastructure",
+    "Gemini",
+    "AI cost control",
+    "Google",
+    "Artificial Analysis",
+    "Model evaluation",
+    "Agentic commerce",
+    "OpenAI"
+   ],
+   "page": "episodes/2026-12-25.html",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Opening"
+    },
+    {
+     "start": 20.8,
+     "title": "Story of the day: Model access now comes with conditions"
+    },
+    {
+     "start": 131.9,
+     "title": "Sovereignty and Europe: Mistral"
+    },
+    {
+     "start": 177.2,
+     "title": "Platform: Gemini"
+    },
+    {
+     "start": 225.0,
+     "title": "Quality: Mistral"
+    },
+    {
+     "start": 269.5,
+     "title": "Retail and agents: Agentic commerce"
+    },
+    {
+     "start": 314.1,
+     "title": "Number of the day"
+    },
+    {
+     "start": 332.7,
+     "title": "What to watch"
+    },
+    {
+     "start": 365.5,
+     "title": "Question for your team"
+    }
+   ],
+   "corrections": [],
+   "duration_seconds": 389,
+   "downloads": null,
+   "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-25/episode-2026-12-25.mp3",
+   "spotify_url": "",
+   "sources": [
+    {
+     "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "primary": true
+    },
+    {
+     "title": "The Next Web: Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+     "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+     "primary": false
+    },
+    {
+     "title": "CSO Online: OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+     "url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+     "primary": false
+    },
+    {
+     "title": "Microsoft Azure Blog: GPT-Ada joins 6.3 Astra in Microsoft Foundry",
+     "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+     "primary": true
+    },
+    {
+     "title": "Mistral docs: Mistral 5 Nano and Mistral 5 Flash in Public Preview",
+     "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+     "primary": true
+    },
+    {
+     "title": "gHacks: Mistral 5 Nano and Flash, specs, prices, license",
+     "url": "https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/",
+     "primary": false
+    },
+    {
+     "title": "Technspire: Mistral 5 is open-weight until the group earns 1 billion dollars",
+     "url": "https://technspire.com/en/blog/mistral-5-is-open-weight-until-the-group-earns-1-billion",
+     "primary": false
+    },
+    {
+     "title": "Google Cloud: Gemini platform pricing",
+     "url": "https://cloud.google.com/model-garden/pricing",
+     "primary": true
+    },
+    {
+     "title": "HighCirc: Gemini 3.8 Flash, what its price doubling means for coding agents",
+     "url": "https://www.highcircl.com/en/blog/gemini-3-8-flash-pricing-release",
+     "primary": false
+    },
+    {
+     "title": "i10x: New Mistral Vibe harness lifts Mistral 5 Nano 11 points on coding",
+     "url": "https://i10x.ai/news/mistral-vibe-harness-update-boosts-mistral-5-nano-11-points",
+     "primary": false
+    },
+    {
+     "title": "Yahoo Finance: American Express brings Amex Offers into ChatGPT for cardholders",
+     "url": "https://finance.yahoo.com/technology/ai/articles/american-express-axp-brings-amex-140800755.html",
+     "primary": false
+    },
+    {
+     "title": "Daily Agent Commerce Signal: One API reaches 15,000 stores, banks write agent rules",
+     "url": "https://kenhuangus.substack.com/p/daily-agent-commerce-signal-one-api",
+     "primary": false
+    }
+   ],
+   "transcript": "Good morning, it's Friday, December 25. This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI. Today: Model access now comes with conditions, Gemini Flash introductory prices end January first, and Mistral 5 open weights and a revenue clause.\n\nFirst, the story of the day.\n\nThis week, new models arrived with conditions attached. On December twenty-first, Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged prices. According to The Next Web, Opus launched with a pretraining research block plus biology and cryptography blocks, and some requests fall back to older models. OpenAI's GPT-6.2 Cyber, released the same day, is covered by CSO Online alongside growing AI safety concerns. Microsoft says GPT-6.3 Astra is generally available in Foundry, with standard deployments in US, EU and Asia-Pacific data zones. Its post lists reserved capacity only on the global type and a US data zone type. GPT-Ada is a private preview, by application. And Mistral's 5 Nano and Flash open weights are still in public preview, under a licence Mistral calls a modified MIT, with conditions for large companies, according to ghacks.\n\nThe bigger picture: availability now has four dimensions. Region, reserved capacity, vetting and licence. Any of them can quietly change what you can actually run. A model that is listed is not necessarily a model you can use at peak, inside the EU, for your workload, at your company's size. For a platform team, the practical answer is a living availability matrix per model: regions, capacity options, fallback behaviour, gated programmes, licence thresholds. Wire it into the gateway, so routing rules follow it. And give one owner both the vendor access requests and the licence review. It is likely that more fences arrive in 2027, not fewer. Worth planning for.\n\nNext, Sovereignty and Europe.\n\nMistral's documentation says Mistral 5 Nano and Flash are in public preview on its API, with open weights on Hugging Face under the Mistral Ecosystem Open Weight License. gHacks says testing and benchmarking are allowed. One analysis says groups with revenue above one billion dollars need a commercial licence from Mistral before production self-hosting.\n\nReading between the lines: open weights does not mean unconditional. For a large European group, the revenue clause may decide whether self-hosting is open to you or needs a contract. Have legal read the licence text itself, not summaries. And preview status means terms and behaviour can still change.\n\nNext, Platform.\n\nGoogle's Gemini pricing page says Gemini 3.8 Flash and 3.7 Flash are on introductory pricing of seventy-five US cents per million input tokens and three dollars seventy-five per million output tokens, through December thirty-first. From January first, 2027, standard pricing applies: one dollar fifty per million input tokens, and seven dollars fifty per million output tokens.\n\nWhy it matters: that is a doubling in six days, on models that may be defaults in your gateway. Update the price table with an effective date, so dashboards show a planned step, not an anomaly. Then rerun cost per completed task against cheaper tiers and batch options, and adjust the first quarter budget.\n\nNext, Quality.\n\nAccording to i10x, citing Mistral's post on X of December twenty-fourth, an updated Vibe coding harness lifted Mistral 5 Nano from 31 to 42 on the Artificial Analysis Coding Agent Index, and Flash from 43 to 47, with no change to the model weights. I could not check the index itself.\n\nWhat this really signals: in agent benchmarks, the harness is part of the system under test. Eleven points came from scaffolding, not weights. When you compare models for agent use cases, version the harness, record it with every result, and rerun old comparisons when it changes. Treat this vendor-reported gain as indicative.\n\nNext, Retail and agents.\n\nAccording to Yahoo Finance, American Express is bringing Amex Offers into ChatGPT, so cardholders can view, enrol in and use offers through conversation. A newsletter also reports that Prava opened an API on December twenty-third for agents to search, quote and pay at more than fifteen thousand merchants. That is the company's claim.\n\nReading between the lines: offers and payment data are moving into the agent conversation, upstream of your site. For a retailer, promotions need to be machine-readable and consistent across channels, or an agent may quote an offer your checkout does not honour. Worth watching who ranks offers inside agents.\n\nThe number of the day.\n\nTwenty-one US cents per million input tokens, and sixty US cents per million output tokens. That is the reported preview API price of Mistral 5 Flash, against seventy cents and two dollars ten for Mistral Large 4, per one analysis.\n\nWhat to watch.\n\nA quiet holiday stretch is likely. December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline. January first: Gemini Flash introductory prices end, per Google's pricing page. January twelfth: Gemini 4 cached reads need a five-minute minimum. January fourteenth: GPT-4o and GPT-4.1 fine-tuned snapshots are listed for shutdown. Ongoing: Mistral 5 leaving preview, GPT-Ada beyond its private preview, and the GLM-5.4 licence terms.\n\nAnd a question for your team.\n\nDo you keep one living table of where each model is actually usable for you, by region, capacity, access programme and licence, and who updates it when a vendor changes terms?\n\nThat's it for today. Sources are in the episode description. This was Signal in the AI Fog. See you on Monday."
+  },
+  {
    "date": "2026-12-24",
    "status": "published",
    "title": "GPT-6.3 Astra goes GA, with EU limits",

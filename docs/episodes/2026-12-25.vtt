@@ -1,0 +1,196 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.752
+Good morning, it's Friday, December 25.
+
+00:00:02.823 --> 00:00:10.233
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:10.303 --> 00:00:20.677
+Today: Model access now comes with conditions, Gemini Flash introductory prices end January first, and Mistral 5 open weights and a revenue clause.
+
+00:00:20.748 --> 00:00:22.723
+First, the story of the day.
+
+00:00:22.794 --> 00:00:26.675
+This week, new models arrived with conditions attached.
+
+00:00:26.746 --> 00:00:33.450
+On December twenty-first, Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged prices.
+
+00:00:33.521 --> 00:00:44.600
+According to The Next Web, Opus launched with a pretraining research block plus biology and cryptography blocks, and some requests fall back to older models.
+
+00:00:44.671 --> 00:00:52.363
+OpenAI's GPT-6.2 Cyber, released the same day, is covered by CSO Online alongside growing AI safety concerns.
+
+00:00:52.433 --> 00:01:01.466
+Microsoft says GPT-6.3 Astra is generally available in Foundry, with standard deployments in US, EU and Asia-Pacific data zones.
+
+00:01:01.537 --> 00:01:07.253
+Its post lists reserved capacity only on the global type and a US data zone type.
+
+00:01:07.324 --> 00:01:10.499
+GPT-Ada is a private preview, by application.
+
+00:01:10.570 --> 00:01:22.990
+And Mistral's 5 Nano and Flash open weights are still in public preview, under a licence Mistral calls a modified MIT, with conditions for large companies, according to ghacks.
+
+00:01:23.590 --> 00:01:27.659
+The bigger picture: availability now has four dimensions.
+
+00:01:27.730 --> 00:01:31.085
+Region, reserved capacity, vetting and licence.
+
+00:01:31.156 --> 00:01:35.224
+Any of them can quietly change what you can actually run.
+
+00:01:35.296 --> 00:01:44.432
+A model that is listed is not necessarily a model you can use at peak, inside the EU, for your workload, at your company's size.
+
+00:01:44.504 --> 00:01:56.566
+For a platform team, the practical answer is a living availability matrix per model: regions, capacity options, fallback behaviour, gated programmes, licence thresholds.
+
+00:01:56.638 --> 00:02:00.421
+Wire it into the gateway, so routing rules follow it.
+
+00:02:00.492 --> 00:02:05.774
+And give one owner both the vendor access requests and the licence review.
+
+00:02:05.845 --> 00:02:09.842
+It is likely that more fences arrive in 2027, not fewer.
+
+00:02:09.914 --> 00:02:11.270
+Worth planning for.
+
+00:02:11.870 --> 00:02:13.692
+Next, Sovereignty and Europe.
+
+00:02:13.755 --> 00:02:24.436
+Mistral's documentation says Mistral 5 Nano and Flash are in public preview on its API, with open weights on Hugging Face under the Mistral Ecosystem Open Weight License.
+
+00:02:24.499 --> 00:02:27.578
+gHacks says testing and benchmarking are allowed.
+
+00:02:27.641 --> 00:02:36.060
+One analysis says groups with revenue above one billion dollars need a commercial licence from Mistral before production self-hosting.
+
+00:02:36.660 --> 00:02:41.141
+Reading between the lines: open weights does not mean unconditional.
+
+00:02:41.207 --> 00:02:48.719
+For a large European group, the revenue clause may decide whether self-hosting is open to you or needs a contract.
+
+00:02:48.785 --> 00:02:52.409
+Have legal read the licence text itself, not summaries.
+
+00:02:52.475 --> 00:02:56.560
+And preview status means terms and behaviour can still change.
+
+00:02:57.160 --> 00:02:58.159
+Next, Platform.
+
+00:02:58.226 --> 00:03:13.614
+Google's Gemini pricing page says Gemini 3.8 Flash and 3.7 Flash are on introductory pricing of seventy-five US cents per million input tokens and three dollars seventy-five per million output tokens, through December thirty-first.
+
+00:03:13.681 --> 00:03:23.340
+From January first, 2027, standard pricing applies: one dollar fifty per million input tokens, and seven dollars fifty per million output tokens.
+
+00:03:23.940 --> 00:03:30.283
+Why it matters: that is a doubling in six days, on models that may be defaults in your gateway.
+
+00:03:30.349 --> 00:03:36.826
+Update the price table with an effective date, so dashboards show a planned step, not an anomaly.
+
+00:03:36.892 --> 00:03:44.370
+Then rerun cost per completed task against cheaper tiers and batch options, and adjust the first quarter budget.
+
+00:03:44.970 --> 00:03:45.921
+Next, Quality.
+
+00:03:45.989 --> 00:04:02.843
+According to i10x, citing Mistral's post on X of December twenty-fourth, an updated Vibe coding harness lifted Mistral 5 Nano from 31 to 42 on the Artificial Analysis Coding Agent Index, and Flash from 43 to 47, with no change to the model weights.
+
+00:04:02.911 --> 00:04:05.290
+I could not check the index itself.
+
+00:04:05.890 --> 00:04:12.358
+What this really signals: in agent benchmarks, the harness is part of the system under test.
+
+00:04:12.428 --> 00:04:15.873
+Eleven points came from scaffolding, not weights.
+
+00:04:15.944 --> 00:04:25.576
+When you compare models for agent use cases, version the harness, record it with every result, and rerun old comparisons when it changes.
+
+00:04:25.646 --> 00:04:28.880
+Treat this vendor-reported gain as indicative.
+
+00:04:29.480 --> 00:04:31.053
+Next, Retail and agents.
+
+00:04:31.118 --> 00:04:41.144
+According to Yahoo Finance, American Express is bringing Amex Offers into ChatGPT, so cardholders can view, enrol in and use offers through conversation.
+
+00:04:41.209 --> 00:04:51.170
+A newsletter also reports that Prava opened an API on December twenty-third for agents to search, quote and pay at more than fifteen thousand merchants.
+
+00:04:51.235 --> 00:04:53.070
+That is the company's claim.
+
+00:04:53.670 --> 00:05:00.922
+Reading between the lines: offers and payment data are moving into the agent conversation, upstream of your site.
+
+00:05:00.986 --> 00:05:10.484
+For a retailer, promotions need to be machine-readable and consistent across channels, or an agent may quote an offer your checkout does not honour.
+
+00:05:10.548 --> 00:05:13.500
+Worth watching who ranks offers inside agents.
+
+00:05:14.100 --> 00:05:15.699
+The number of the day.
+
+00:05:15.772 --> 00:05:22.385
+Twenty-one US cents per million input tokens, and sixty US cents per million output tokens.
+
+00:05:22.458 --> 00:05:32.560
+That is the reported preview API price of Mistral 5 Flash, against seventy cents and two dollars ten for Mistral Large 4, per one analysis.
+
+00:05:32.632 --> 00:05:33.650
+What to watch.
+
+00:05:33.722 --> 00:05:36.193
+A quiet holiday stretch is likely.
+
+00:05:36.266 --> 00:05:41.135
+December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline.
+
+00:05:41.208 --> 00:05:46.949
+January first: Gemini Flash introductory prices end, per Google's pricing page.
+
+00:05:47.022 --> 00:05:51.819
+January twelfth: Gemini 4 cached reads need a five-minute minimum.
+
+00:05:51.891 --> 00:05:57.996
+January fourteenth: GPT-4o and GPT-4.1 fine-tuned snapshots are listed for shutdown.
+
+00:05:58.069 --> 00:06:05.482
+Ongoing: Mistral 5 leaving preview, GPT-Ada beyond its private preview, and the GLM-5.4 licence terms.
+
+00:06:05.554 --> 00:06:07.662
+And a question for your team.
+
+00:06:07.735 --> 00:06:20.453
+Do you keep one living table of where each model is actually usable for you, by region, capacity, access programme and licence, and who updates it when a vendor changes terms?
+
+00:06:20.526 --> 00:06:21.979
+That's it for today.
+
+00:06:22.052 --> 00:06:24.886
+Sources are in the episode description.
+
+00:06:24.959 --> 00:06:27.139
+This was Signal in the AI Fog.
+
+00:06:27.212 --> 00:06:28.520
+See you on Monday.

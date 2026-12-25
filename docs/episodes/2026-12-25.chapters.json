@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 20.8,
+   "title": "Story of the day: Model access now comes with conditions"
+  },
+  {
+   "startTime": 131.9,
+   "title": "Sovereignty and Europe: Mistral"
+  },
+  {
+   "startTime": 177.2,
+   "title": "Platform: Gemini"
+  },
+  {
+   "startTime": 225.0,
+   "title": "Quality: Mistral"
+  },
+  {
+   "startTime": 269.5,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 314.1,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 332.7,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 365.5,
+   "title": "Question for your team"
+  }
+ ]
+}

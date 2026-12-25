@@ -5609,5 +5609,141 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Access with conditions",
+    "summary": "This week's deeper trend: new models arrive, but region, capacity, vetting and licence terms decide whether you can actually use them. Also: Gemini Flash prices double on January first, Mistral 5's revenue clause, a harness that moved a benchmark, and card offers entering ChatGPT.",
+    "headlines": [
+      "Model access now comes with conditions",
+      "Gemini Flash introductory prices end January first",
+      "Mistral 5 open weights and a revenue clause"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Quality",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Anthropic",
+      "Microsoft Foundry",
+      "Mistral",
+      "Open-weight models",
+      "Sovereign AI infrastructure",
+      "Gemini",
+      "AI cost control",
+      "Google",
+      "Artificial Analysis",
+      "Model evaluation",
+      "Agentic commerce",
+      "OpenAI"
+    ],
+    "sources": [
+      {
+        "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "primary": true
+      },
+      {
+        "title": "The Next Web: Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+        "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+        "primary": false
+      },
+      {
+        "title": "CSO Online: OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+        "url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+        "primary": false
+      },
+      {
+        "title": "Microsoft Azure Blog: GPT-Ada joins 6.3 Astra in Microsoft Foundry",
+        "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+        "primary": true
+      },
+      {
+        "title": "Mistral docs: Mistral 5 Nano and Mistral 5 Flash in Public Preview",
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+        "primary": true
+      },
+      {
+        "title": "gHacks: Mistral 5 Nano and Flash, specs, prices, license",
+        "url": "https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/",
+        "primary": false
+      },
+      {
+        "title": "Technspire: Mistral 5 is open-weight until the group earns 1 billion dollars",
+        "url": "https://technspire.com/en/blog/mistral-5-is-open-weight-until-the-group-earns-1-billion",
+        "primary": false
+      },
+      {
+        "title": "Google Cloud: Gemini platform pricing",
+        "url": "https://cloud.google.com/model-garden/pricing",
+        "primary": true
+      },
+      {
+        "title": "HighCirc: Gemini 3.8 Flash, what its price doubling means for coding agents",
+        "url": "https://www.highcircl.com/en/blog/gemini-3-8-flash-pricing-release",
+        "primary": false
+      },
+      {
+        "title": "i10x: New Mistral Vibe harness lifts Mistral 5 Nano 11 points on coding",
+        "url": "https://i10x.ai/news/mistral-vibe-harness-update-boosts-mistral-5-nano-11-points",
+        "primary": false
+      },
+      {
+        "title": "Yahoo Finance: American Express brings Amex Offers into ChatGPT for cardholders",
+        "url": "https://finance.yahoo.com/technology/ai/articles/american-express-axp-brings-amex-140800755.html",
+        "primary": false
+      },
+      {
+        "title": "Daily Agent Commerce Signal: One API reaches 15,000 stores, banks write agent rules",
+        "url": "https://kenhuangus.substack.com/p/daily-agent-commerce-signal-one-api",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-25T04:06:44+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-25",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-25/episode-2026-12-25.mp3",
+    "audio_bytes": 6216083,
+    "duration_seconds": 388.5191836734694,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 20.8,
+        "title": "Story of the day: Model access now comes with conditions"
+      },
+      {
+        "start": 131.9,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 177.2,
+        "title": "Platform: Gemini"
+      },
+      {
+        "start": 225.0,
+        "title": "Quality: Mistral"
+      },
+      {
+        "start": 269.5,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 314.1,
+        "title": "Number of the day"
+      },
+      {
+        "start": 332.7,
+        "title": "What to watch"
+      },
+      {
+        "start": 365.5,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
