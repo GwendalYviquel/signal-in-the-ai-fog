@@ -1599,5 +1599,197 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Budget 2027 devant le Conseil constitutionnel, fin de tolérance",
+    "summary": "La loi de finances 2027 est adoptée mais pas promulguée : le Conseil constitutionnel est saisi, notamment sur la rétroactivité de la mesure visant les indemnités de rupture. L'épisode traite aussi des petits colis, de DAC8, de la fin annoncée de la tolérance en facturation électronique, d'IFRS 18 et du calendrier des ESRS révisées.",
+    "headlines": [
+      "Le budget 2027 devant le Conseil constitutionnel",
+      "Une fin de tolérance en facturation électronique",
+      "IFRS 18 obligatoire dès le premier janvier"
+    ],
+    "themes": [
+      "Fiscalité",
+      "E-commerce",
+      "Europe",
+      "Facturation électronique",
+      "Normes comptables",
+      "Durabilité"
+    ],
+    "topics": [
+      "Projet de loi de finances 2027",
+      "Loi de finances",
+      "Contribution exceptionnelle sur les bénéfices",
+      "Franchise des petits colis",
+      "DAC8",
+      "Réforme de la facturation électronique",
+      "IFRS 18",
+      "ESRS",
+      "CSRD"
+    ],
+    "sources": [
+      {
+        "title": "Conseil constitutionnel : saisine du Premier ministre, affaire 2026-919 DC",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026_919_dc_saisine-pm.pdf",
+        "primary": true
+      },
+      {
+        "title": "Conseil constitutionnel : saisine de députés, affaire 2026-919 DC",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-2.pdf",
+        "primary": true
+      },
+      {
+        "title": "Conseil constitutionnel : saisine de députés (enregistrée le 23 décembre), affaire 2026-919 DC",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-4.pdf",
+        "primary": true
+      },
+      {
+        "title": "Conseil constitutionnel : saisine de députés, affaire 2026-919 DC",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-1.pdf",
+        "primary": true
+      },
+      {
+        "title": "NosParlementaires : Budget 2027, qui a saisi le Conseil constitutionnel",
+        "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+        "primary": false
+      },
+      {
+        "title": "Kohen Avocats : Ce qui change au 1er janvier 2027",
+        "url": "https://kohenavocats.com/ce-qui-change-vendredi-1er-janvier-2027-retraite-cumul-emploi-arret-travail-impots-droit/",
+        "primary": false
+      },
+      {
+        "title": "Caminade Avocate : Indemnités de rupture versées en 2026, la rétroactivité fiscale devant le Conseil constitutionnel",
+        "url": "https://www.caminade-avocate.fr/articles/indemnites-de-rupture-2026-retroactivite-fiscale-budget-2027",
+        "primary": false
+      },
+      {
+        "title": "Village de la justice : L'inconstitutionnalité de l'imposition rétroactive des indemnités de rupture versées en 2026",
+        "url": "https://www.village-justice.com/articles/inconstitutionnalite-imposition-retroactive-des-indemnites-rupture-versees-2026,60733.html",
+        "primary": false
+      },
+      {
+        "title": "Ministère de l'Économie : Entrée en vigueur au 1er juillet des droits de douane sur les petits colis à l'échelle de l'UE",
+        "url": "https://presse.economie.gouv.fr/?p=180373",
+        "primary": true
+      },
+      {
+        "title": "economie.gouv.fr : Taxes sur les petits colis, comment ça marche ?",
+        "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/tout-savoir-sur-la-taxe-sur-les-petits-colis",
+        "primary": true
+      },
+      {
+        "title": "Excilio : Taxe sur les petits colis, ce qui change pour les e-commerçants",
+        "url": "https://www.excilio.fr/post/taxe-petits-colis-chine-ecommerce",
+        "primary": false
+      },
+      {
+        "title": "Commission européenne : DAC8, tax transparency for crypto-assets",
+        "url": "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en",
+        "primary": true
+      },
+      {
+        "title": "Cryptoactu : DAC8 peut bloquer votre compte crypto sans données fiscales",
+        "url": "https://cryptoactu.com/dac8-peut-bloquer-compte-crypto/",
+        "primary": false
+      },
+      {
+        "title": "TPE Actu : Facturation électronique, bientôt la fin de la tolérance pour les TPE et les micro-entrepreneurs",
+        "url": "https://tpeactu.fr/2026/12/26/facturation-electronique-2027-sanctions-tpe-micro-entrepreneurs/",
+        "primary": false
+      },
+      {
+        "title": "Politique Matin : Facturation électronique, Bercy confirme le maintien des tolérances propres aux exploitations agricoles",
+        "url": "https://www.politiquematin.fr/facturation-electronique-agriculteurs-tolerances-cooperatives-senat-11003",
+        "primary": false
+      },
+      {
+        "title": "Infos-PA : Sanctions facturation électronique, que se passe-t-il au 1er janvier 2027",
+        "url": "https://www.infos-pa.com/articles/sanctions-facturation-electronique-2027-fin-tolerance",
+        "primary": false
+      },
+      {
+        "title": "XBRL International : EU officially adopts IFRS 18",
+        "url": "https://www.xbrl.org/news/eu-officially-adopts-ifrs-18/",
+        "primary": false
+      },
+      {
+        "title": "Nossa Data : EFRAG update, key dates from December 2026 to mid-2027",
+        "url": "https://www.nossadata.com/blog/efrag-update-2027-key-dates",
+        "primary": false
+      },
+      {
+        "title": "Hayot Expertise : CSRD Omnibus, new thresholds, timeline and who is still in scope",
+        "url": "https://hayot-expertise.fr/en/blog/csrd-omnibus-thresholds-timeline-scope",
+        "primary": false
+      },
+      {
+        "title": "Freshfields : CSRD and Omnibus I, transposition momentum in Member States",
+        "url": "https://www.freshfields.com/en/our-thinking/blogs/sustainability/csrd-and-omnibus-i-transposition-momentum-in-member-states-continuing-uncertain-102odcb",
+        "primary": false
+      },
+      {
+        "title": "EFRAG : EFRAG Update November 2026",
+        "url": "https://www.efrag.org/sites/default/files/2026-12/efrag_update_november_2026.pdf",
+        "primary": true
+      },
+      {
+        "title": "Économie Matin : Assurances santé, les contributions versées à la Sécurité sociale vont apparaître dans les charges de sinistres",
+        "url": "https://www.economiematin.fr/assurances-sante-contributions-securite-sociale-reglement-anc-2026-05",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-28T04:11:42+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#accounting-news-fr-2026-12-28",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/accounting-news-fr-2026-12-28/accounting-news-fr-2026-12-28.mp3",
+    "audio_bytes": 7887038,
+    "duration_seconds": 492.9567346938776,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 15.2,
+        "title": "Sujet de la semaine : Le budget 2027 devant le Conseil constitutionnel"
+      },
+      {
+        "start": 154.9,
+        "title": "E-commerce : Franchise des petits colis"
+      },
+      {
+        "start": 197.4,
+        "title": "Europe : DAC8"
+      },
+      {
+        "start": 253.3,
+        "title": "Facturation électronique : Réforme de la facturation électronique"
+      },
+      {
+        "start": 304.8,
+        "title": "Normes comptables : IFRS 18"
+      },
+      {
+        "start": 348.1,
+        "title": "Durabilité : ESRS"
+      },
+      {
+        "start": 398.1,
+        "title": "Retour sur un dossier"
+      },
+      {
+        "start": 415.9,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 428.8,
+        "title": "À surveiller"
+      },
+      {
+        "start": 473.5,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]
