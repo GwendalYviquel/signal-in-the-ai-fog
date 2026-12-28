@@ -233,5 +233,10 @@
   "title": "Access with conditions",
   "first_seen_live": "2026-12-25T08:55:40+00:00",
   "minutes_after_publication": 349
+ },
+ "2026-12-28": {
+  "title": "Gateways learn to pick the model",
+  "first_seen_live": "2026-12-28T09:42:20+00:00",
+  "minutes_after_publication": 396
  }
 }
