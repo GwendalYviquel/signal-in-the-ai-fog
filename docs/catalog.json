@@ -16,6 +16,116 @@
  },
  "episodes": [
   {
+   "date": "2026-12-28",
+   "status": "published",
+   "title": "Gateways learn to pick the model",
+   "summary": "Vercel opens cache-aware auto routing on its AI Gateway in public beta. Also: Google starts blocking attempts to break cryptography on Gemini, EuroHPC's gigafactory deadline this week, and OpenAI's unverified maths claim. The number of the day comes from Netflix's inference platform.",
+   "headlines": [
+    "Vercel's cache-aware auto routing for gateways",
+    "Google blocks cryptography attacks on Gemini",
+    "EuroHPC's gigafactory tender deadline this week"
+   ],
+   "themes": [
+    "Platform",
+    "Models and vendors",
+    "Sovereignty and Europe",
+    "Quality"
+   ],
+   "topics": [
+    "AI gateways",
+    "AI cost control",
+    "Anthropic",
+    "Gemini",
+    "EuroHPC",
+    "Sovereign AI infrastructure",
+    "OpenAI",
+    "Model evaluation"
+   ],
+   "page": "episodes/2026-12-28.html",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Opening"
+    },
+    {
+     "start": 19.7,
+     "title": "Story of the day: Vercel's cache-aware auto routing for gateways"
+    },
+    {
+     "start": 116.1,
+     "title": "Models and vendors: Anthropic"
+    },
+    {
+     "start": 159.1,
+     "title": "Sovereignty and Europe: EuroHPC"
+    },
+    {
+     "start": 208.1,
+     "title": "Quality: OpenAI"
+    },
+    {
+     "start": 248.7,
+     "title": "Number of the day"
+    },
+    {
+     "start": 262.7,
+     "title": "What to watch"
+    },
+    {
+     "start": 292.2,
+     "title": "Question for your team"
+    }
+   ],
+   "corrections": [],
+   "duration_seconds": 312,
+   "downloads": null,
+   "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-28/episode-2026-12-28.mp3",
+   "spotify_url": "",
+   "sources": [
+    {
+     "title": "Vercel: Auto Routing is now available on AI Gateway",
+     "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+     "primary": true
+    },
+    {
+     "title": "Business Upturn: Vercel's AI Gateway now picks a model for every request",
+     "url": "https://businessupturn.com/technology/vercels-ai-gateway-now-picks-a-model-for-every-request/",
+     "primary": false
+    },
+    {
+     "title": "Superpower Daily: Vercel lets apps delegate AI model choice while preserving cached conversation context",
+     "url": "https://superpowerdaily.com/posts/vercel-lets-apps-delegate-ai-model-choice-while-preserving-cached-conversation-context",
+     "primary": false
+    },
+    {
+     "title": "CellCog: Anthropic Bans Using Claude to Break Cryptography",
+     "url": "https://cellcog.ai/blog/anthropic-cryptanalysis-usage-policy/",
+     "primary": false
+    },
+    {
+     "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+     "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-",
+     "primary": false
+    },
+    {
+     "title": "EuroHPC JU: The EuroHPC Joint Undertaking launches the AI Gigafactories Call",
+     "url": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+     "primary": true
+    },
+    {
+     "title": "The Decoder: OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+     "primary": false
+    },
+    {
+     "title": "InfoQ: Netflix at QCon AI NY 2026, One Infrastructure, Every Model",
+     "url": "https://infoq.com/news/2026/12/netflix-ml-inference-platform",
+     "primary": false
+    }
+   ],
+   "transcript": "Good morning, it's Monday, December 28. This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI. Today: Vercel's cache-aware auto routing for gateways, Google blocks cryptography attacks on Gemini, and EuroHPC's gigafactory tender deadline this week.\n\nFirst, the story of the day.\n\nVercel put Auto Routing on its AI Gateway into public beta on Saturday, December twenty-sixth, according to its changelog. You pass the model ID vercel auto. A classifier called vercel decision rates each request in one of four tiers: Light, Standard, Advanced or Frontier. The gateway then picks a model in that tier, based on capability and estimated cost. While a prompt cache is warm, it keeps the conversation on the same model and provider. Once the cache expires, it considers cheaper models again. Vercel says there is no routing surcharge. You pay the per-token rate of the model that serves the request, plus the classifier call when it runs. Routing decisions are logged. Press coverage says Vercel has not published a typical classifier cost. It is a public beta.\n\nThe read here: this is a pattern many gateway teams build by hand, now sold as a feature. The interesting part is cache affinity. Switching models mid-conversation can cost more than it saves, so a router that respects warm caches is the right design. Whether you buy or build, ask the same questions. How is the classifier evaluated? What does a decision cost on short requests? Where does it run? Can you pin a model for regulated workloads? Then replay your own traffic and compare cost per completed task with your static routes. A public beta is a reference design, not yet a dependency. The idea is likely worth borrowing.\n\nNext, Models and vendors.\n\nA CellCog explainer says Google began blocking attempts to break widely used cryptography on Gemini on December twenty-seventh, after Anthropic's December eighth policy change banning the use of Claude to break cryptography. This is a secondary report.\n\nWhat this really signals: safeguards are becoming runtime behaviour you must test, not a policy page you read. The risk is the silent failure, a blocked request that looks like a success. Log which model actually served each call, and add regression tests on sensitive domains. Treat any claim about false blocks as unproven until the vendors publish data.\n\nNext, Sovereignty and Europe.\n\nAccording to Agence Europe, EuroHPC has postponed the submission deadline for Lot 2 of its AI gigafactories tender to December thirtieth. Lot 2 covers large-scale gigafactories. The deadline for Lot 1, medium-sized sites, had already been postponed. After expert evaluation, EuroHPC's governing board will rank the consortia. I found no later change.\n\nWhy it matters: repeated postponements suggest consortia are still assembling chips, power and cloud partners. For a platform team, gigafactory capacity is a 2027-and-later story, not something to plan a budget on. Worth watching which consortia actually submit, and whether European model builders are named inside them.\n\nNext, Quality.\n\nAccording to The Decoder, OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems. OpenAI published the results on GitHub, days after proposing a proof of the weaker form on December nineteenth. Both proofs still need independent review and verification.\n\nThe bigger picture: a vendor result is a hypothesis until someone else checks it. The same discipline applies to the benchmark scores in every launch post. For an evaluation team, keep a rule that nothing vendor-reported enters a routing decision before your own tests replicate it.\n\nThe number of the day.\n\nAbout one million requests per second. That is the load Netflix says its unified inference platform serves across more than 300 models, per its QCon AI New York talk as reported by InfoQ.\n\nWhat to watch.\n\nA quiet holiday week is likely. December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline. January first: Gemini Flash introductory prices end, per Google's pricing page, so update gateway price tables with an effective date. Ongoing: whether Anthropic or Google publish false-block data for their cryptography safeguards, independent review of OpenAI's maths claims, Vercel's classifier cost, and Mistral 5 leaving preview.\n\nAnd a question for your team.\n\nIf your gateway rerouted a request to a cheaper or older model tonight, would you see it in your logs tomorrow, and who would decide whether that was acceptable?\n\nThat's it for today. Sources are in the episode description. This was Signal in the AI Fog. See you tomorrow."
+  },
+  {
    "date": "2026-12-25",
    "status": "published",
    "title": "Access with conditions",

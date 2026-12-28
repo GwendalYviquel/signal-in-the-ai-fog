@@ -5745,5 +5745,112 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Gateways learn to pick the model",
+    "summary": "Vercel opens cache-aware auto routing on its AI Gateway in public beta. Also: Google starts blocking attempts to break cryptography on Gemini, EuroHPC's gigafactory deadline this week, and OpenAI's unverified maths claim. The number of the day comes from Netflix's inference platform.",
+    "headlines": [
+      "Vercel's cache-aware auto routing for gateways",
+      "Google blocks cryptography attacks on Gemini",
+      "EuroHPC's gigafactory tender deadline this week"
+    ],
+    "themes": [
+      "Platform",
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Quality"
+    ],
+    "topics": [
+      "AI gateways",
+      "AI cost control",
+      "Anthropic",
+      "Gemini",
+      "EuroHPC",
+      "Sovereign AI infrastructure",
+      "OpenAI",
+      "Model evaluation"
+    ],
+    "sources": [
+      {
+        "title": "Vercel: Auto Routing is now available on AI Gateway",
+        "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+        "primary": true
+      },
+      {
+        "title": "Business Upturn: Vercel's AI Gateway now picks a model for every request",
+        "url": "https://businessupturn.com/technology/vercels-ai-gateway-now-picks-a-model-for-every-request/",
+        "primary": false
+      },
+      {
+        "title": "Superpower Daily: Vercel lets apps delegate AI model choice while preserving cached conversation context",
+        "url": "https://superpowerdaily.com/posts/vercel-lets-apps-delegate-ai-model-choice-while-preserving-cached-conversation-context",
+        "primary": false
+      },
+      {
+        "title": "CellCog: Anthropic Bans Using Claude to Break Cryptography",
+        "url": "https://cellcog.ai/blog/anthropic-cryptanalysis-usage-policy/",
+        "primary": false
+      },
+      {
+        "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+        "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-",
+        "primary": false
+      },
+      {
+        "title": "EuroHPC JU: The EuroHPC Joint Undertaking launches the AI Gigafactories Call",
+        "url": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+        "primary": true
+      },
+      {
+        "title": "The Decoder: OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+        "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+        "primary": false
+      },
+      {
+        "title": "InfoQ: Netflix at QCon AI NY 2026, One Infrastructure, Every Model",
+        "url": "https://infoq.com/news/2026/12/netflix-ml-inference-platform",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-28T04:06:31+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-28",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-28/episode-2026-12-28.mp3",
+    "audio_bytes": 4991924,
+    "duration_seconds": 312.0065306122449,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 19.7,
+        "title": "Story of the day: Vercel's cache-aware auto routing for gateways"
+      },
+      {
+        "start": 116.1,
+        "title": "Models and vendors: Anthropic"
+      },
+      {
+        "start": 159.1,
+        "title": "Sovereignty and Europe: EuroHPC"
+      },
+      {
+        "start": 208.1,
+        "title": "Quality: OpenAI"
+      },
+      {
+        "start": 248.7,
+        "title": "Number of the day"
+      },
+      {
+        "start": 262.7,
+        "title": "What to watch"
+      },
+      {
+        "start": 292.2,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

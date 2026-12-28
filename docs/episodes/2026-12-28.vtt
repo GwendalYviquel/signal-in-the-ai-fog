@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.561
+Good morning, it's Monday, December 28.
+
+00:00:02.626 --> 00:00:09.521
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.587 --> 00:00:19.633
+Today: Vercel's cache-aware auto routing for gateways, Google blocks cryptography attacks on Gemini, and EuroHPC's gigafactory tender deadline this week.
+
+00:00:19.698 --> 00:00:21.537
+First, the story of the day.
+
+00:00:21.603 --> 00:00:29.613
+Vercel put Auto Routing on its AI Gateway into public beta on Saturday, December twenty-sixth, according to its changelog.
+
+00:00:29.679 --> 00:00:31.911
+You pass the model ID vercel auto.
+
+00:00:31.977 --> 00:00:39.528
+A classifier called vercel decision rates each request in one of four tiers: Light, Standard, Advanced or Frontier.
+
+00:00:39.594 --> 00:00:45.109
+The gateway then picks a model in that tier, based on capability and estimated cost.
+
+00:00:45.175 --> 00:00:50.887
+While a prompt cache is warm, it keeps the conversation on the same model and provider.
+
+00:00:50.953 --> 00:00:54.761
+Once the cache expires, it considers cheaper models again.
+
+00:00:54.827 --> 00:00:57.585
+Vercel says there is no routing surcharge.
+
+00:00:57.651 --> 00:01:04.414
+You pay the per-token rate of the model that serves the request, plus the classifier call when it runs.
+
+00:01:04.479 --> 00:01:06.384
+Routing decisions are logged.
+
+00:01:06.449 --> 00:01:11.111
+Press coverage says Vercel has not published a typical classifier cost.
+
+00:01:11.177 --> 00:01:12.490
+It is a public beta.
+
+00:01:13.090 --> 00:01:19.099
+The read here: this is a pattern many gateway teams build by hand, now sold as a feature.
+
+00:01:19.166 --> 00:01:21.800
+The interesting part is cache affinity.
+
+00:01:21.867 --> 00:01:30.036
+Switching models mid-conversation can cost more than it saves, so a router that respects warm caches is the right design.
+
+00:01:30.104 --> 00:01:33.412
+Whether you buy or build, ask the same questions.
+
+00:01:33.480 --> 00:01:35.640
+How is the classifier evaluated?
+
+00:01:35.708 --> 00:01:38.679
+What does a decision cost on short requests?
+
+00:01:38.746 --> 00:01:39.961
+Where does it run?
+
+00:01:40.029 --> 00:01:43.000
+Can you pin a model for regulated workloads?
+
+00:01:43.067 --> 00:01:49.076
+Then replay your own traffic and compare cost per completed task with your static routes.
+
+00:01:49.144 --> 00:01:53.059
+A public beta is a reference design, not yet a dependency.
+
+00:01:53.127 --> 00:01:55.490
+The idea is likely worth borrowing.
+
+00:01:56.090 --> 00:01:57.722
+Next, Models and vendors.
+
+00:01:57.787 --> 00:02:12.412
+A CellCog explainer says Google began blocking attempts to break widely used cryptography on Gemini on December twenty-seventh, after Anthropic's December eighth policy change banning the use of Claude to break cryptography.
+
+00:02:12.477 --> 00:02:14.240
+This is a secondary report.
+
+00:02:14.840 --> 00:02:22.144
+What this really signals: safeguards are becoming runtime behaviour you must test, not a policy page you read.
+
+00:02:22.211 --> 00:02:27.258
+The risk is the silent failure, a blocked request that looks like a success.
+
+00:02:27.324 --> 00:02:33.234
+Log which model actually served each call, and add regression tests on sensitive domains.
+
+00:02:33.300 --> 00:02:38.480
+Treat any claim about false blocks as unproven until the vendors publish data.
+
+00:02:39.090 --> 00:02:41.055
+Next, Sovereignty and Europe.
+
+00:02:41.123 --> 00:02:50.406
+According to Agence Europe, EuroHPC has postponed the submission deadline for Lot 2 of its AI gigafactories tender to December thirtieth.
+
+00:02:50.474 --> 00:02:53.117
+Lot 2 covers large-scale gigafactories.
+
+00:02:53.185 --> 00:02:57.996
+The deadline for Lot 1, medium-sized sites, had already been postponed.
+
+00:02:58.064 --> 00:03:03.146
+After expert evaluation, EuroHPC's governing board will rank the consortia.
+
+00:03:03.214 --> 00:03:04.840
+I found no later change.
+
+00:03:05.440 --> 00:03:12.996
+Why it matters: repeated postponements suggest consortia are still assembling chips, power and cloud partners.
+
+00:03:13.065 --> 00:03:20.140
+For a platform team, gigafactory capacity is a 2027-and-later story, not something to plan a budget on.
+
+00:03:20.209 --> 00:03:27.490
+Worth watching which consortia actually submit, and whether European model builders are named inside them.
+
+00:03:28.090 --> 00:03:28.963
+Next, Quality.
+
+00:03:29.025 --> 00:03:38.499
+According to The Decoder, OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems.
+
+00:03:38.562 --> 00:03:45.480
+OpenAI published the results on GitHub, days after proposing a proof of the weaker form on December nineteenth.
+
+00:03:45.543 --> 00:03:49.220
+Both proofs still need independent review and verification.
+
+00:03:49.830 --> 00:03:55.081
+The bigger picture: a vendor result is a hypothesis until someone else checks it.
+
+00:03:55.145 --> 00:03:59.878
+The same discipline applies to the benchmark scores in every launch post.
+
+00:03:59.942 --> 00:04:08.110
+For an evaluation team, keep a rule that nothing vendor-reported enters a routing decision before your own tests replicate it.
+
+00:04:08.710 --> 00:04:10.159
+The number of the day.
+
+00:04:10.225 --> 00:04:12.728
+About one million requests per second.
+
+00:04:12.794 --> 00:04:22.542
+That is the load Netflix says its unified inference platform serves across more than 300 models, per its QCon AI New York talk as reported by InfoQ.
+
+00:04:22.608 --> 00:04:23.530
+What to watch.
+
+00:04:23.596 --> 00:04:25.638
+A quiet holiday week is likely.
+
+00:04:25.704 --> 00:04:30.117
+December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline.
+
+00:04:30.183 --> 00:04:39.010
+January first: Gemini Flash introductory prices end, per Google's pricing page, so update gateway price tables with an effective date.
+
+00:04:39.076 --> 00:04:52.118
+Ongoing: whether Anthropic or Google publish false-block data for their cryptography safeguards, independent review of OpenAI's maths claims, Vercel's classifier cost, and Mistral 5 leaving preview.
+
+00:04:52.183 --> 00:04:54.094
+And a question for your team.
+
+00:04:54.160 --> 00:05:04.764
+If your gateway rerouted a request to a cheaper or older model tonight, would you see it in your logs tomorrow, and who would decide whether that was acceptable?
+
+00:05:04.830 --> 00:05:06.148
+That's it for today.
+
+00:05:06.214 --> 00:05:08.782
+Sources are in the episode description.
+
+00:05:08.848 --> 00:05:10.824
+This was Signal in the AI Fog.
+
+00:05:10.890 --> 00:05:12.010
+See you tomorrow.
