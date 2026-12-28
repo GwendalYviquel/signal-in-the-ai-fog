@@ -15,7 +15,7 @@ Claude estimates use the prices in `config.yaml` (claude-sonnet-5-5: $2.00 per m
 
 | Month | Runs | Episodes published | Claude tokens | Web searches | Claude (≈ USD) | ElevenLabs characters |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12 | 3 | 3 | 3,742,160 | 45 | $3.31 | 25,248 |
+| 2026-12 | 4 | 4 | 5,309,761 | 60 | $4.57 | 32,967 |
 | 2026-11 | 6 | 5 | 6,709,094 | 75 | $6.18 | 43,286 |
 | 2026-10 | 8 | 2 | 6,137,060 | 68 | $5.71 | 16,475 |
 
@@ -23,6 +23,7 @@ Claude estimates use the prices in `config.yaml` (claude-sonnet-5-5: $2.00 per m
 
 | Date (UTC) | Mode | Outcome | Claude calls | Input tokens | Output tokens | Web searches | Claude (≈ USD) | ElevenLabs characters | Note |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [2026-12-28 03:30](https://github.com/GwendalYviquel/signal-in-the-ai-fog/actions/runs/52214208890) | publish | ok | 2 | 1,521,792 | 45,809 | 15 | $1.26 | 7,719 | voice check 6 + episode 7713 characters |
 | [2026-12-21 03:33](https://github.com/GwendalYviquel/signal-in-the-ai-fog/actions/runs/50718668569) | publish | ok | 2 | 1,185,477 | 37,966 | 15 | $1.10 | 7,578 | voice check 6 + episode 7572 characters |
 | [2026-12-14 03:30](https://github.com/GwendalYviquel/signal-in-the-ai-fog/actions/runs/49202855160) | publish | ok | 2 | 1,719,635 | 45,495 | 15 | $1.28 | 9,162 | voice check 6 + episode 9156 characters |
 | [2026-12-07 03:27](https://github.com/GwendalYviquel/signal-in-the-ai-fog/actions/runs/47739935981) | publish | ok | 3 | 716,035 | 37,552 | 15 | $0.94 | 8,508 | voice check 6 + episode 8502 characters |

@@ -1,0 +1,205 @@
+{
+ "title": "Budget de la Sécu devant le Conseil constitutionnel",
+ "summary": "Les budgets 2027 sont adoptés mais pas promulgués : le Conseil constitutionnel est saisi. Au programme aussi : la réduction générale, la formation syndicale et les heures supplémentaires, le document d'assurance chômage, les arrêtés d'extension et le calendrier du CPF.",
+ "headlines": [
+  "Les budgets 2027 devant le Conseil constitutionnel",
+  "La formation syndicale exclue du décompte des heures supplémentaires",
+  "Un document d'assurance chômage sans signature de l'employeur"
+ ],
+ "story_of_the_day": {
+  "theme": "Paie et cotisations",
+  "facts": "Les deux budgets pour deux mille vingt-sept, celui de l'État et celui de la sécurité sociale, sont définitivement adoptés depuis le dix-huit décembre deux mille vingt-six, par le quarante-neuf trois, après le rejet des motions de censure. Aucun des deux textes n'est promulgué, et le Conseil constitutionnel est saisi des deux. Contre la loi de financement de la sécurité sociale, trois recours ont été déposés, émanant de parlementaires de gauche, députés et sénateurs. La saisine des sénateurs, reçue le vingt et un décembre, conteste des dispositions des articles trente-quatre, cinquante-trois et soixante-quatre. Contre la loi de finances, une saisine de députés vise notamment l'article deux, qui instaure un plafond unique d'exonération d'impôt sur le revenu des indemnités de rupture, égal à un plafond annuel de la sécurité sociale. En principe, le Conseil dispose d'un mois. Aucune décision n'avait été repérée avant l'heure limite. Sur la réduction générale des cotisations, un décret doit fixer le seuil de sortie, entre trois fois le SMIC du premier janvier deux mille vingt-quatre et trois fois le SMIC en vigueur. Les sommes d'épargne salariale et de partage de la valeur seraient prises en compte. Le groupe d'experts sur le SMIC recommande, dans son rapport du onze décembre, un seuil à deux SMIC, que le texte ne prévoit pas.",
+  "read": "Ce qu'il faut en retenir : l'adoption ne suffit pas, il manque la décision du Conseil, la promulgation, puis les décrets et les précisions du BOSS. Toute simulation faite sur le texte adopté reste donc une hypothèse. Les saisines citées visent des articles précis, pas l'ensemble des mesures de cotisations. Le Conseil peut censurer un article sans faire tomber la loi, ou formuler des réserves : c'est un risque de calendrier, pas une certitude. Pour un service paie, le plus utile est de bâtir un paramétrage de janvier avec des variantes, et de convenir avec l'éditeur d'une date de bascule après la décision. Sur la réduction générale, tant que le décret n'est pas paru, le paramétrage ne peut être que provisoire. L'intégration de l'épargne salariale dans l'assiette pourrait réduire l'allègement des entreprises qui en versent : à vérifier avec l'éditeur, de même que la régularisation en cours d'année. Pour les ruptures, le critère reste la date d'effet. Et la recommandation des experts n'est pas la règle.",
+  "label": "confirmed",
+  "topics": [
+   "PLFSS 2027",
+   "Allègements généraux",
+   "Rupture conventionnelle"
+  ],
+  "sources": [
+   {
+    "title": "NosParlementaires : Budget 2027 au Conseil constitutionnel, qui a saisi, sur quoi",
+    "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+    "primary": false
+   },
+   {
+    "title": "Conseil constitutionnel : saisine des sénateurs, loi de financement de la sécurité sociale pour 2027 (2026-918 DC)",
+    "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinesen.pdf",
+    "primary": true
+   },
+   {
+    "title": "Conseil constitutionnel : saisine des députés, loi de finances pour 2027 (2026-919 DC)",
+    "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-2.pdf",
+    "primary": true
+   },
+   {
+    "title": "Assemblée nationale : dossier législatif du PLFSS 2027",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
+    "primary": true
+   },
+   {
+    "title": "Village de la Justice : LFSS et loi de finances pour 2027, ce que les textes adoptés changeraient pour les charges sociales",
+    "url": "https://www.village-justice.com/articles/lfss-loi-finances-pour-2027-que-les-textes-adoptes-changeraient-pour-les,60853.html",
+    "primary": false
+   },
+   {
+    "title": "Legisocial : RGDU, les experts préconisent d'abaisser le seuil de sortie à 2 SMIC",
+    "url": "https://www.legisocial.fr/actualites-sociales/8294-rgdu-experts-preconisent-abaisser-seuil-sortie-2-smic.html",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Droit du travail",
+   "facts": "La chambre sociale de la Cour de cassation a rendu le seize décembre deux mille vingt-six un arrêt publié au Bulletin. Selon un résumé de l'arrêt, la durée du congé de formation économique, sociale, environnementale et syndicale n'est pas prise en compte pour le décompte des heures supplémentaires et des repos compensateurs. Le texte intégral n'a pas été relu au-delà d'extraits.",
+   "read": "En pratique : pour un service paie, ce congé s'impute sur l'horaire habituel, et les heures au-delà ne créent pas d'heures supplémentaires. Ne généralisez pas à d'autres formations. Vérifiez aussi si un accord collectif ou la convention applicable prévoit une règle plus favorable, avant de modifier le traitement en paie.",
+   "label": "confirmed",
+   "topics": [
+    "Forfait jours"
+   ],
+   "sources": [
+    {
+     "title": "Cour de cassation via Légifrance : chambre sociale, 16 décembre 2026, publié au Bulletin",
+     "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055271703",
+     "primary": true
+    },
+    {
+     "title": "Smartlawyer : Cour de cassation, chambre sociale, décembre 2026",
+     "url": "https://smartlawyer.ai/jurisprudence/cour-de-cassation/chambre-sociale/2026-12-16/24-22-098",
+     "primary": false
+    },
+    {
+     "title": "Dairia Avocats : Décembre 2026 à la chambre sociale, les principaux arrêts publiés au Bulletin",
+     "url": "https://www.dairia-avocats.com/blog/decembre-2026-chambre-sociale-arrets-publies-bulletin-employeur",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Emploi et retraite",
+   "facts": "Deux décrets datés du vingt et un décembre deux mille vingt-six sont parus au Journal officiel du vingt-deux décembre. Ils concernent le document d'assurance chômage, dont le ministère du Travail présente les changements. L'attestation d'emploi devient le document d'assurance chômage. À compter du premier juillet deux mille vingt-sept, France Travail le met directement à disposition des salariés. L'employeur reste responsable des informations transmises.",
+   "read": "Ce qu'il faut en retenir : deux chantiers. D'abord, mettre à jour le modèle de fin de contrat avec le nouveau nom du document. Ensuite, préparer avant juillet la procédure de sortie, car l'entreprise devra expliquer au salarié comment récupérer le document. La responsabilité sur les données reste entière : la qualité de la DSN reste le point de contrôle. Les exceptions prévues par le décret n'ont pas été relues.",
+   "label": "confirmed",
+   "topics": [
+    "Assurance chômage",
+    "France Travail"
+   ],
+   "sources": [
+    {
+     "title": "Ministère du Travail : Document d'assurance chômage, ce qui change pour les employeurs et les salariés en 2027",
+     "url": "https://travail-emploi.gouv.fr/document-dassurance-chomage-ce-qui-change-pour-les-employeurs-et-les-salaries-en-2027",
+     "primary": true
+    },
+    {
+     "title": "Légifrance : Décret n° 2026-1214 du 21 décembre 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+     "primary": true
+    },
+    {
+     "title": "Légifrance : Décret n° 2026-1215 du 21 décembre 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
+     "primary": true
+    },
+    {
+     "title": "Économie Matin : France Travail, qui fournira le document d'assurance chômage à partir de juillet 2027",
+     "url": "https://www.economiematin.fr/france-travail-document-assurance-chomage-juillet-2027",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Dialogue social",
+   "facts": "Plusieurs arrêtés d'extension sont parus au Journal officiel. Un arrêté du quatorze décembre, paru le vingt-deux, étend des accords des services de santé au travail interentreprises, dont un accord du vingt-cinq juin sur la formation professionnelle. Un arrêté du onze décembre, paru le vingt, étend un avenant des hôtels, cafés, restaurants, à compter de sa publication. Un arrêté du seize décembre étend des accords régionaux du bâtiment. Par ailleurs, le neuf décembre, la chambre sociale a rendu un arrêt publié au Bulletin sur des expertises votées par un CSE, dont une sur un logiciel SIRH.",
+   "read": "La vraie portée : un arrêté d'extension rend l'accord obligatoire pour tous les employeurs du champ. Vérifiez votre convention et ses avenants, puis intégrez en paie minima ou cotisations à la bonne date. Les montants n'ont pas été relus. Quant à l'arrêt, il rappelle seulement qu'un outil RH peut donner lieu à expertise : n'en tirez pas de règle générale.",
+   "label": "confirmed",
+   "topics": [
+    "Arrêté d'extension"
+   ],
+   "sources": [
+    {
+     "title": "Légifrance : Arrêté du 14 décembre 2026 portant extension d'accords (services de santé au travail interentreprises)",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310148",
+     "primary": true
+    },
+    {
+     "title": "Légifrance : Arrêté du 11 décembre 2026 portant extension d'un avenant (hôtels, cafés, restaurants)",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298531",
+     "primary": true
+    },
+    {
+     "title": "Légifrance : Arrêté du 16 décembre 2026 portant extension d'accords régionaux (Grand Est)",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653",
+     "primary": true
+    },
+    {
+     "title": "Cour de cassation via Légifrance : chambre sociale, 9 décembre 2026, publié au Bulletin",
+     "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055221448",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "theme": "Formation",
+   "facts": "Selon la presse spécialisée, le complément éventuel de reste à charge du CPF sera calculé et prélevé après la promulgation de la loi de finances pour deux mille vingt-sept et la publication des textes d'application. Il serait récupéré en deux mille vingt-sept sur les formations validées depuis le deux octobre deux mille vingt-six. Selon NosParlementaires, le chiffre de trois cent cinquante euros ne figure pas dans le projet de loi de finances : le montant serait fixé par décret.",
+   "read": "Pour l'instant : la version finale de l'article n'a pas été vérifiée, donc ne retenez ni principe ni montant. Le calendrier dépend de la décision du Conseil constitutionnel, de la promulgation et des décrets. Un service formation peut informer les salariés avec prudence et attendre le texte final avant de revoir les abondements de l'employeur.",
+   "label": "reported",
+   "topics": [
+    "Compte personnel de formation"
+   ],
+   "sources": [
+    {
+     "title": "NosParlementaires : CPF à 350 euros, rétroactif et sans montant dans la loi",
+     "url": "https://nosparlementaires.fr/actualites/cpf-reste-a-charge-350-euros-article-89-plf-2027-retroactif",
+     "primary": false
+    },
+    {
+     "title": "Olecio : Reste à charge CPF 2027",
+     "url": "https://go.olecio.fr/actualites/reste-a-charge-cpf-2027/",
+     "primary": false
+    },
+    {
+     "title": "Grande École du Numérique : CPF 2027, un reste à charge jusqu'à 350 euros",
+     "url": "https://www.grandeecolenumerique.fr/actualites/cpf-2027-reste-a-charge-350-euros-numerique",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "Quatre mille six cents euros : c'est la nouvelle valeur d'une somme de l'article R trois mille deux cent cinquante-deux tiret deux du Code du travail, contre quatre mille quatre cent quatre-vingts euros. Le décret du vingt-deux décembre revalorise le barème des saisies sur salaire au premier janvier. Les autres tranches sont à relire.",
+  "source": {
+   "title": "Légifrance : Décret n° 2026-1240 du 22 décembre 2026 révisant le barème des saisies et cessions des rémunérations",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333168",
+   "primary": true
+  }
+ },
+ "what_to_watch": "Première échéance : d'ici au trente et un décembre, la décision du Conseil constitutionnel sur les deux budgets, puis la promulgation et la publication au Journal officiel. Le premier janvier deux mille vingt-sept, le nouveau barème des saisies sur salaire entre en vigueur. Reste à suivre le décret sur la réduction générale, qui fixera le seuil de sortie. Le seize février deux mille vingt-sept, l'Insee doit publier le prochain taux de chômage. Le premier mars deux mille vingt-sept, l'index égalité professionnelle doit être publié. Le premier juillet deux mille vingt-sept, France Travail met à disposition le document d'assurance chômage. Le deux décembre deux mille vingt-sept, les obligations IA à haut risque en matière d'emploi doivent s'appliquer.",
+ "question": "Pour la paie de janvier, votre service a-t-il mis à jour le barème des saisies, prévu des variantes selon la décision du Conseil constitutionnel, et révisé son modèle de document de fin de contrat ?",
+ "agenda": [
+  {
+   "date": "2026-12-31",
+   "text": "Date limite visée pour la publication des lois de budget 2027"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Entrée en vigueur du nouveau barème des saisies sur salaire"
+  },
+  {
+   "date": "2027-02-16",
+   "text": "Publication par l'Insee du prochain taux de chômage"
+  },
+  {
+   "date": "2027-03-01",
+   "text": "Échéance de publication de l'index égalité professionnelle"
+  },
+  {
+   "date": "2027-07-01",
+   "text": "France Travail met à disposition le document d'assurance chômage"
+  },
+  {
+   "date": "2027-12-02",
+   "text": "Obligations IA à haut risque en matière d'emploi"
+  }
+ ]
+}

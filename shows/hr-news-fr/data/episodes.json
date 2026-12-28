@@ -1611,5 +1611,182 @@
         "title": "Question pour votre équipe"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Budget de la Sécu devant le Conseil constitutionnel",
+    "summary": "Les budgets 2027 sont adoptés mais pas promulgués : le Conseil constitutionnel est saisi. Au programme aussi : la réduction générale, la formation syndicale et les heures supplémentaires, le document d'assurance chômage, les arrêtés d'extension et le calendrier du CPF.",
+    "headlines": [
+      "Les budgets 2027 devant le Conseil constitutionnel",
+      "La formation syndicale exclue du décompte des heures supplémentaires",
+      "Un document d'assurance chômage sans signature de l'employeur"
+    ],
+    "themes": [
+      "Paie et cotisations",
+      "Droit du travail",
+      "Emploi et retraite",
+      "Dialogue social",
+      "Formation"
+    ],
+    "topics": [
+      "PLFSS 2027",
+      "Allègements généraux",
+      "Rupture conventionnelle",
+      "Forfait jours",
+      "Assurance chômage",
+      "France Travail",
+      "Arrêté d'extension",
+      "Compte personnel de formation"
+    ],
+    "sources": [
+      {
+        "title": "NosParlementaires : Budget 2027 au Conseil constitutionnel, qui a saisi, sur quoi",
+        "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+        "primary": false
+      },
+      {
+        "title": "Conseil constitutionnel : saisine des sénateurs, loi de financement de la sécurité sociale pour 2027 (2026-918 DC)",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinesen.pdf",
+        "primary": true
+      },
+      {
+        "title": "Conseil constitutionnel : saisine des députés, loi de finances pour 2027 (2026-919 DC)",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-2.pdf",
+        "primary": true
+      },
+      {
+        "title": "Assemblée nationale : dossier législatif du PLFSS 2027",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
+        "primary": true
+      },
+      {
+        "title": "Village de la Justice : LFSS et loi de finances pour 2027, ce que les textes adoptés changeraient pour les charges sociales",
+        "url": "https://www.village-justice.com/articles/lfss-loi-finances-pour-2027-que-les-textes-adoptes-changeraient-pour-les,60853.html",
+        "primary": false
+      },
+      {
+        "title": "Legisocial : RGDU, les experts préconisent d'abaisser le seuil de sortie à 2 SMIC",
+        "url": "https://www.legisocial.fr/actualites-sociales/8294-rgdu-experts-preconisent-abaisser-seuil-sortie-2-smic.html",
+        "primary": false
+      },
+      {
+        "title": "Cour de cassation via Légifrance : chambre sociale, 16 décembre 2026, publié au Bulletin",
+        "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055271703",
+        "primary": true
+      },
+      {
+        "title": "Smartlawyer : Cour de cassation, chambre sociale, décembre 2026",
+        "url": "https://smartlawyer.ai/jurisprudence/cour-de-cassation/chambre-sociale/2026-12-16/24-22-098",
+        "primary": false
+      },
+      {
+        "title": "Dairia Avocats : Décembre 2026 à la chambre sociale, les principaux arrêts publiés au Bulletin",
+        "url": "https://www.dairia-avocats.com/blog/decembre-2026-chambre-sociale-arrets-publies-bulletin-employeur",
+        "primary": false
+      },
+      {
+        "title": "Ministère du Travail : Document d'assurance chômage, ce qui change pour les employeurs et les salariés en 2027",
+        "url": "https://travail-emploi.gouv.fr/document-dassurance-chomage-ce-qui-change-pour-les-employeurs-et-les-salaries-en-2027",
+        "primary": true
+      },
+      {
+        "title": "Légifrance : Décret n° 2026-1214 du 21 décembre 2026",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+        "primary": true
+      },
+      {
+        "title": "Légifrance : Décret n° 2026-1215 du 21 décembre 2026",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
+        "primary": true
+      },
+      {
+        "title": "Économie Matin : France Travail, qui fournira le document d'assurance chômage à partir de juillet 2027",
+        "url": "https://www.economiematin.fr/france-travail-document-assurance-chomage-juillet-2027",
+        "primary": false
+      },
+      {
+        "title": "Légifrance : Arrêté du 14 décembre 2026 portant extension d'accords (services de santé au travail interentreprises)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310148",
+        "primary": true
+      },
+      {
+        "title": "Légifrance : Arrêté du 11 décembre 2026 portant extension d'un avenant (hôtels, cafés, restaurants)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298531",
+        "primary": true
+      },
+      {
+        "title": "Légifrance : Arrêté du 16 décembre 2026 portant extension d'accords régionaux (Grand Est)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653",
+        "primary": true
+      },
+      {
+        "title": "Cour de cassation via Légifrance : chambre sociale, 9 décembre 2026, publié au Bulletin",
+        "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055221448",
+        "primary": true
+      },
+      {
+        "title": "NosParlementaires : CPF à 350 euros, rétroactif et sans montant dans la loi",
+        "url": "https://nosparlementaires.fr/actualites/cpf-reste-a-charge-350-euros-article-89-plf-2027-retroactif",
+        "primary": false
+      },
+      {
+        "title": "Olecio : Reste à charge CPF 2027",
+        "url": "https://go.olecio.fr/actualites/reste-a-charge-cpf-2027/",
+        "primary": false
+      },
+      {
+        "title": "Grande École du Numérique : CPF 2027, un reste à charge jusqu'à 350 euros",
+        "url": "https://www.grandeecolenumerique.fr/actualites/cpf-2027-reste-a-charge-350-euros-numerique",
+        "primary": false
+      },
+      {
+        "title": "Légifrance : Décret n° 2026-1240 du 22 décembre 2026 révisant le barème des saisies et cessions des rémunérations",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333168",
+        "primary": true
+      }
+    ],
+    "published_at": "2026-12-28T04:21:33+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#hr-news-fr-2026-12-28",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/hr-news-fr-2026-12-28/hr-news-fr-2026-12-28.mp3",
+    "audio_bytes": 7436104,
+    "duration_seconds": 464.77061224489796,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Ouverture"
+      },
+      {
+        "start": 19.6,
+        "title": "Sujet de la semaine : Les budgets 2027 devant le Conseil constitutionnel"
+      },
+      {
+        "start": 168.3,
+        "title": "Droit du travail : Forfait jours"
+      },
+      {
+        "start": 213.4,
+        "title": "Emploi et retraite : Assurance chômage"
+      },
+      {
+        "start": 268.7,
+        "title": "Dialogue social : Arrêté d'extension"
+      },
+      {
+        "start": 331.6,
+        "title": "Formation : Compte personnel de formation"
+      },
+      {
+        "start": 383.9,
+        "title": "Chiffre de la semaine"
+      },
+      {
+        "start": 403.4,
+        "title": "À surveiller"
+      },
+      {
+        "start": 444.9,
+        "title": "Question pour votre équipe"
+      }
+    ]
   }
 ]
