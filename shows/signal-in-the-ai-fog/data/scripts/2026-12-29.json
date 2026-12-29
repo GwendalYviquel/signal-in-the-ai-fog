@@ -1,0 +1,103 @@
+{
+ "title": "The hidden check inside Claude Desktop",
+ "summary": "Anthropic removes a hidden device check from Claude Desktop after researchers documented what it could read on Windows. Also: stolen model access running up cloud bills, a reported Dutch court order on Meta smart glasses, and the debate over who pays when agents act outside their mandate.",
+ "headlines": [
+  "Claude Desktop's hidden device check removed",
+  "Stolen model access inflates cloud bills",
+  "Who pays when shopping agents go wrong"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "According to The Next Web, Anthropic has removed a hidden device check from the latest versions of Claude Desktop, after first switching it off. The check, nicknamed Umber Finch, was documented by LiteLoaderCC, an unofficial plugin project. On Windows, it could look at hardware identifiers, security chip keys, antivirus status, user names and open network ports. Cyber Security News adds that it could see whether Defender and BitLocker were on, and count keyboard and mouse activity inside the Claude window. The app sent back about twenty readable details, plus an encrypted report the researchers could not open. They found no setting to turn it off. A statement quoted by The Next Web calls it a test on some accounts, meant to catch account farms and resellers. Anthropic has not said what it collected.",
+  "read": "The read here: this is an endpoint story, not a model story. If AI desktop clients run on managed laptops, they deserve the same review as any software that talks to its vendor: an inventory, a look at what telemetry it sends, egress rules, and a contract clause on device data. Still, what Anthropic actually received remains unknown, so avoid conclusions. But in Europe, device identifiers are personal data, so a data protection officer will likely ask for the legal basis. Worth asking every assistant vendor the same question, before a researcher asks it for you.",
+  "label": "reported",
+  "topics": [
+   "Anthropic",
+   "GDPR"
+  ],
+  "sources": [
+   {
+    "title": "The Next Web: Anthropic removes hidden Claude Desktop device check after criticism",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "primary": false
+   },
+   {
+    "title": "Cyber Security News: Anthropic's Claude Desktop quietly scanned users' PCs for hardware and security details",
+    "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Platform",
+   "facts": "According to NewsBytes, cybercriminals are hijacking access to AI models running in victims' cloud accounts and running up their cloud bills, a practice known as LLMjacking. I could read only the article's headline and summary, so the scale and the technical details are not confirmed here.",
+   "read": "Why it matters: a stolen key is a cost incident before it is a security incident. At the gateway, that means per-team quotas, spend alerts on short windows, short-lived credentials and a named owner of the kill switch. A simple test: would you notice ten times normal consumption within the hour?",
+   "label": "reported",
+   "topics": [
+    "AI cost control",
+    "AI gateways"
+   ],
+   "sources": [
+    {
+     "title": "NewsBytes: LLMjacking, how hackers steal access to AI models",
+     "url": "https://newsbytesapp.com/news/science/cybercriminals-hijacking-access-to-ai-models-running-up-cloud-bills/story",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "Unconfirmed reports suggest that an Amsterdam court has issued preliminary Dutch orders restricting sales of Meta's smart glasses, and the processing of recordings of residents, after finding inadequate privacy safeguards. The only source I found is a Sunday newsletter brief. I found no court text.",
+   "read": "What this really signals, if accurate: camera wearables are being judged on bystander privacy, not only on user consent. For a retailer thinking about wearables for staff or stores, that means a data protection assessment before any pilot. Worth watching whether other European courts or authorities follow.",
+   "label": "unconfirmed",
+   "topics": [
+    "Meta",
+    "GDPR"
+   ],
+   "sources": [
+    {
+     "title": "Daily AI Brief for Business Leaders: Sunday, December 27, 2026",
+     "url": "https://daliborttc.substack.com/p/daily-ai-brief-for-business-leaders-98b",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Retail and agents",
+   "facts": "A governance newsletter, citing AI.info Daily, says that an Indian consultation and a Japanese forum are pushing AI providers to cover losses when agents act outside their mandate. I could not check either document, so the details are unverified.",
+   "read": "Reading between the lines: the question of who pays when an agent buys the wrong thing is becoming a live policy topic. For a retailer, that favours agent-facing interfaces that record who the agent is, what mandate it claims, and what was quoted, so disputes can be settled with logs.",
+   "label": "unconfirmed",
+   "topics": [
+    "Agentic commerce"
+   ],
+   "sources": [
+    {
+     "title": "Daily AI Governance Briefing: December 27, 2026",
+     "url": "https://williamfedorich.substack.com/p/daily-ai-governance-briefing-december",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "number_of_the_day": {
+  "text": "One hundred thirty-six. That is how many details about a Windows PC the hidden Claude Desktop check could report, per The Next Web. Only about twenty came back readable. The rest sat in an encrypted report.",
+  "source": {
+   "title": "The Next Web: Anthropic removes hidden Claude Desktop device check after criticism",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "primary": false
+  }
+ },
+ "what_to_watch": "A quiet holiday week is likely. December thirtieth: EuroHPC's Lot 2 AI gigafactory tender deadline, which Agence Europe reports was postponed to that date. January first: Gemini Flash introductory prices end, per Google's pricing page, so check that gateway price tables carry an effective date. Ongoing: whether Anthropic says what its device check collected, court confirmation of the Dutch Meta orders, and Mistral 5 leaving preview.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC Lot 2 AI gigafactory tender deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini Flash introductory prices end"
+  }
+ ],
+ "question": "Which AI desktop clients run on your managed laptops today, and do you know what device data each one sends back to its vendor?"
+}

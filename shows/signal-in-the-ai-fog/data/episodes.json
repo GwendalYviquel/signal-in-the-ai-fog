@@ -5852,5 +5852,95 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "The hidden check inside Claude Desktop",
+    "summary": "Anthropic removes a hidden device check from Claude Desktop after researchers documented what it could read on Windows. Also: stolen model access running up cloud bills, a reported Dutch court order on Meta smart glasses, and the debate over who pays when agents act outside their mandate.",
+    "headlines": [
+      "Claude Desktop's hidden device check removed",
+      "Stolen model access inflates cloud bills",
+      "Who pays when shopping agents go wrong"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Platform",
+      "Regulation",
+      "Retail and agents"
+    ],
+    "topics": [
+      "Anthropic",
+      "GDPR",
+      "AI cost control",
+      "AI gateways",
+      "Meta",
+      "Agentic commerce"
+    ],
+    "sources": [
+      {
+        "title": "The Next Web: Anthropic removes hidden Claude Desktop device check after criticism",
+        "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+        "primary": false
+      },
+      {
+        "title": "Cyber Security News: Anthropic's Claude Desktop quietly scanned users' PCs for hardware and security details",
+        "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
+        "primary": false
+      },
+      {
+        "title": "NewsBytes: LLMjacking, how hackers steal access to AI models",
+        "url": "https://newsbytesapp.com/news/science/cybercriminals-hijacking-access-to-ai-models-running-up-cloud-bills/story",
+        "primary": false
+      },
+      {
+        "title": "Daily AI Brief for Business Leaders: Sunday, December 27, 2026",
+        "url": "https://daliborttc.substack.com/p/daily-ai-brief-for-business-leaders-98b",
+        "primary": false
+      },
+      {
+        "title": "Daily AI Governance Briefing: December 27, 2026",
+        "url": "https://williamfedorich.substack.com/p/daily-ai-governance-briefing-december",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-29T04:06:35+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-29",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-29/episode-2026-12-29.mp3",
+    "audio_bytes": 4685559,
+    "duration_seconds": 292.8587755102041,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 17.9,
+        "title": "Story of the day: Claude Desktop's hidden device check removed"
+      },
+      {
+        "start": 111.3,
+        "title": "Platform: AI cost control"
+      },
+      {
+        "start": 152.4,
+        "title": "Regulation: Meta"
+      },
+      {
+        "start": 192.5,
+        "title": "Retail and agents: Agentic commerce"
+      },
+      {
+        "start": 229.9,
+        "title": "Number of the day"
+      },
+      {
+        "start": 245.2,
+        "title": "What to watch"
+      },
+      {
+        "start": 275.1,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

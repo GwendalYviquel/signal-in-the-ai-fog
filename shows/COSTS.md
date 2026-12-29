@@ -8,14 +8,14 @@ The projection runs the cost of a published episode over the month's episode day
 
 | Show | Runs | Episodes published | Claude (≈ USD) | ElevenLabs characters | Projection, Claude | Projection, characters |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Signal in the AI Fog](signal-in-the-ai-fog/COSTS.md) | 20 | 20 | $10.49 | 100,616 | $12.06 | 115,708 |
+| [Signal in the AI Fog](signal-in-the-ai-fog/COSTS.md) | 21 | 21 | $10.86 | 105,057 | $11.90 | 115,062 |
 | [Signal in the Tax Fog](accounting-news-fr/COSTS.md) | 4 | 4 | $4.73 | 34,156 | $4.73 | 34,156 |
 | [Signal in the HR Fog](hr-news-fr/COSTS.md) | 4 | 4 | $4.57 | 32,967 | $4.57 | 32,967 |
-| **All shows** | **28** | **28** | **$19.79** | **167,739** | **$21.36** | **182,831** |
+| **All shows** | **29** | **29** | **$20.16** | **172,180** | **$21.20** | **182,185** |
 
-**ElevenLabs credits are one quota shared by every show**: 167,739 characters used this month, about 182,831 by the end of the month at this pace. Compare with the plan's monthly credits in the ElevenLabs account.
+**ElevenLabs credits are one quota shared by every show**: 172,180 characters used this month, about 182,185 by the end of the month at this pace. Compare with the plan's monthly credits in the ElevenLabs account.
 
-**Credits left: 92,041 characters of 162,428**, renewed on 2026-12-30 (read before the run of 2026-12-28 03:30 UTC). Every publication reads them before paying for anything, and stops when they cannot voice the episode.
+**Credits left: 88,643 characters of 162,428**, renewed on 2026-12-30 (read before the run of 2026-12-29 03:09 UTC). Every publication reads them before paying for anything, and stops when they cannot voice the episode.
 
 ## Per episode and per download, since the first run
 
@@ -23,6 +23,6 @@ Every run counts, failed ones and checks included: they are part of what an epis
 
 | Show | Episodes published | Claude per episode | ElevenLabs characters per episode | Downloads | Claude per download |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Signal in the AI Fog | 51 | $0.58 | 4,987 | 117 | $0.252 |
+| Signal in the AI Fog | 52 | $0.57 | 4,976 | 117 | $0.255 |
 | Signal in the Tax Fog | 11 | $1.22 | 8,426 | 21 | $0.640 |
 | Signal in the HR Fog | 11 | $1.50 | 8,430 | 22 | $0.748 |

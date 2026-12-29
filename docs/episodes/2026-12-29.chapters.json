@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 17.9,
+   "title": "Story of the day: Claude Desktop's hidden device check removed"
+  },
+  {
+   "startTime": 111.3,
+   "title": "Platform: AI cost control"
+  },
+  {
+   "startTime": 152.4,
+   "title": "Regulation: Meta"
+  },
+  {
+   "startTime": 192.5,
+   "title": "Retail and agents: Agentic commerce"
+  },
+  {
+   "startTime": 229.9,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 245.2,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 275.1,
+   "title": "Question for your team"
+  }
+ ]
+}
