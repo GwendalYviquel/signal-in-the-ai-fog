@@ -238,5 +238,10 @@
   "title": "Gateways learn to pick the model",
   "first_seen_live": "2026-12-28T09:42:20+00:00",
   "minutes_after_publication": 396
+ },
+ "2026-12-29": {
+  "title": "The hidden check inside Claude Desktop",
+  "first_seen_live": "2026-12-29T09:25:45+00:00",
+  "minutes_after_publication": 379
  }
 }
