@@ -1,0 +1,135 @@
+{
+ "title": "Gemini code theft and the Helium price test",
+ "summary": "Google reportedly discloses that an intruder copied source code for two Gemini 4 models. Also: Gemini Helium keeps Hydrogen's price but promises fewer output tokens, EuroHPC's Lot 2 gigafactory deadline arrives, and another AI maths proof claim awaits checking. Anthropic's device test now has a scope.",
+ "headlines": [
+  "Google reports Gemini 4 source code theft",
+  "EuroHPC gigafactory tender deadline arrives",
+  "Gemini Helium keeps Hydrogen's price"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "According to reports published today, Google has disclosed a breach. An attacker got into a cloud testing environment on December twenty-fourth and twenty-fifth, using a vulnerability involving an employee's credentials. The attacker copied source code for two Gemini 4 models, Hydrogen and Carbon. The reports I found do not say whether model weights, training data or customer data were involved. Nothing I read says Gemini services were interrupted. I could not open Google's own statement, so these details rest on secondary reports.",
+  "read": "The read here: a vendor incident is a platform event, even when customer data is not touched. Source code is not a customer breach, and nothing I found says customers were affected. Still, the entry point was an employee credential, the same class of weakness as the stolen model access covered in a recent episode. For a platform team, three checks. Does the vendor contract promise breach notification, and in what delay? Is the affected model your default route? And has your gateway ever actually failed over to a second vendor, in a test? Worth waiting for Google's own account before drawing conclusions.",
+  "label": "reported",
+  "topics": [
+   "Google",
+   "Gemini"
+  ],
+  "sources": [
+   {
+    "title": "The CODEW: Daily News Coverage, December 30, 2026, Gemini Code Theft, Singapore Breach & AI Security Deals",
+    "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-30-2026.html",
+    "primary": false
+   },
+   {
+    "title": "The CODEW: Daily Tech Briefing, December 30, 2026, AI Security Breaches, Memory Market & Rising Cost of AI Debt",
+    "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-30-2026.html",
+    "primary": false
+   },
+   {
+    "title": "The Independent AI: AI news, 30 December 2026",
+    "url": "https://theindependentai.com/news/2026-12-30",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "EuroHPC's tender specification sets the Lot 2 submission deadline for its AI gigafactories at December thirtieth, 2026. Lot 1 closes on February fourth, 2027. Agence Europe reports the Lot 2 date was moved from December third, and counts at least the fifth delay since the project was presented in February 2025.",
+   "read": "Why it matters: a closed tender is not an award. Evaluation and ranking come next, so gigafactory capacity stays a 2027-and-later story, not something to budget on. For a platform team, nothing to provision today. Worth watching which consortia actually submit, and whether European model builders are named inside them.",
+   "label": "confirmed",
+   "topics": [
+    "EuroHPC",
+    "Sovereign AI infrastructure"
+   ],
+   "sources": [
+    {
+     "title": "EuroHPC JU: AI Gigafactories, Tender Specifications",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf",
+     "primary": true
+    },
+    {
+     "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+     "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Platform",
+   "facts": "Google's December roundup, as reported by press, says Gemini Helium, launched December eighteenth, matches Gemini Hydrogen on its top intelligence measure with over forty percent fewer output tokens. Google puts the saving on live coding cost at twenty to thirty percent, in internal tests. Trackers list the price as one dollar fifty per million input tokens and seven dollars fifty per million output tokens, the same as Hydrogen. It is rolling out across the Gemini API and Google AI Studio.",
+   "read": "Reading between the lines: the list price did not move, so any saving depends on fewer output tokens on your own prompts. Output is the expensive side, five times the input rate. Treat Google's figures as a hypothesis. Replay your traffic and compare cost per completed task, with the same thinking level, before moving a default route.",
+   "label": "reported",
+   "topics": [
+    "Gemini",
+    "AI cost control"
+   ],
+   "sources": [
+    {
+     "title": "AI Agent News: Google's December 2026 AI roundup covers Gemini Helium and Titanium models",
+     "url": "https://aiagentnews.io/stories/google-s-december-2026-ai-roundup-covers-gemini-helium-and-titanium-models",
+     "primary": false
+    },
+    {
+     "title": "Welp Magazine: Gemini Updates 2026, month-by-month guide",
+     "url": "https://welpmagazine.com/gemini-updates-december-2026/",
+     "primary": false
+    },
+    {
+     "title": "AIToolsReview: What's the Next Gemini Model? Google's Roadmap (December 2026)",
+     "url": "https://aitoolsreview.co.uk/insights/next-gemini-model",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Quality",
+   "facts": "SiliconANGLE reports that an anonymous author, who reportedly used AI, posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating from the 1960s. I only saw a summary of the report. It mentions no independent review.",
+   "read": "The bigger picture: this is the second AI maths claim in days, after OpenAI's. The pattern for an evaluation team is the same. Generating a result is cheap, checking it is the bottleneck. Keep your own ground truth, and let nothing vendor-reported or anonymous enter a decision before you replicate it.",
+   "label": "unconfirmed",
+   "topics": [
+    "Model evaluation"
+   ],
+   "sources": [
+    {
+     "title": "RC Labs: AI news for December 30, 2026, 5 updates (citing SiliconANGLE)",
+     "url": "https://daily.rclabs.in/day/2026-12-30",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "follow_up": {
+  "text": "Last time the question was what Anthropic's hidden Claude Desktop device check collected. Per MLQ's account of a Help Center article, it ran December fifteenth to twenty-seventh on under ten percent of accounts, data is being deleted, and the mobile apps carried code for a similar test.",
+  "source": {
+   "title": "MLQ: Anthropic says Claude device test hit under 10% of accounts, deletes data",
+   "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+   "primary": false
+  }
+ },
+ "number_of_the_day": {
+  "text": "Two hundred thirty million dollars. That is the Series B Positron raised, at a one billion dollar valuation, to compete with Nvidia's AI chips, per dailyai.report. Alternative inference hardware keeps getting funded, though availability is not stated.",
+  "source": {
+   "title": "Daily AI Report: AI News on December 30, 2026",
+   "url": "https://dailyai.report/archive/2026-12-30",
+   "primary": false
+  }
+ },
+ "what_to_watch": "Today, December thirtieth: EuroHPC's Lot 2 gigafactory tender closes. January first: Gemini Flash introductory prices end, per Google's pricing page, so check that gateway price tables carry an effective date. February fourth: Lot 1 deadline. Ongoing: Google's own account of the Gemini code theft, including whether weights or customer data were involved, Mistral 5 leaving preview, and independent checks of AI maths proofs.",
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "text": "EuroHPC Lot 2 AI gigafactory tender deadline"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Gemini Flash introductory prices end"
+  },
+  {
+   "date": "2027-02-04",
+   "text": "EuroHPC Lot 1 AI gigafactory tender deadline"
+  }
+ ],
+ "question": "If your main model vendor disclosed a breach tonight, what would your gateway do automatically, and who would decide to switch the default route to another vendor?"
+}

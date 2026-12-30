@@ -5942,5 +5942,129 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Gemini code theft and the Helium price test",
+    "summary": "Google reportedly discloses that an intruder copied source code for two Gemini 4 models. Also: Gemini Helium keeps Hydrogen's price but promises fewer output tokens, EuroHPC's Lot 2 gigafactory deadline arrives, and another AI maths proof claim awaits checking. Anthropic's device test now has a scope.",
+    "headlines": [
+      "Google reports Gemini 4 source code theft",
+      "EuroHPC gigafactory tender deadline arrives",
+      "Gemini Helium keeps Hydrogen's price"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Quality"
+    ],
+    "topics": [
+      "Google",
+      "Gemini",
+      "EuroHPC",
+      "Sovereign AI infrastructure",
+      "AI cost control",
+      "Model evaluation"
+    ],
+    "sources": [
+      {
+        "title": "The CODEW: Daily News Coverage, December 30, 2026, Gemini Code Theft, Singapore Breach & AI Security Deals",
+        "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-30-2026.html",
+        "primary": false
+      },
+      {
+        "title": "The CODEW: Daily Tech Briefing, December 30, 2026, AI Security Breaches, Memory Market & Rising Cost of AI Debt",
+        "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-30-2026.html",
+        "primary": false
+      },
+      {
+        "title": "The Independent AI: AI news, 30 December 2026",
+        "url": "https://theindependentai.com/news/2026-12-30",
+        "primary": false
+      },
+      {
+        "title": "EuroHPC JU: AI Gigafactories, Tender Specifications",
+        "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf",
+        "primary": true
+      },
+      {
+        "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+        "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+        "primary": false
+      },
+      {
+        "title": "AI Agent News: Google's December 2026 AI roundup covers Gemini Helium and Titanium models",
+        "url": "https://aiagentnews.io/stories/google-s-december-2026-ai-roundup-covers-gemini-helium-and-titanium-models",
+        "primary": false
+      },
+      {
+        "title": "Welp Magazine: Gemini Updates 2026, month-by-month guide",
+        "url": "https://welpmagazine.com/gemini-updates-december-2026/",
+        "primary": false
+      },
+      {
+        "title": "AIToolsReview: What's the Next Gemini Model? Google's Roadmap (December 2026)",
+        "url": "https://aitoolsreview.co.uk/insights/next-gemini-model",
+        "primary": false
+      },
+      {
+        "title": "RC Labs: AI news for December 30, 2026, 5 updates (citing SiliconANGLE)",
+        "url": "https://daily.rclabs.in/day/2026-12-30",
+        "primary": false
+      },
+      {
+        "title": "MLQ: Anthropic says Claude device test hit under 10% of accounts, deletes data",
+        "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+        "primary": false
+      },
+      {
+        "title": "Daily AI Report: AI News on December 30, 2026",
+        "url": "https://dailyai.report/archive/2026-12-30",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-30T04:06:28+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-30",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-30/episode-2026-12-30.mp3",
+    "audio_bytes": 5201323,
+    "duration_seconds": 325.0938775510204,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 17.6,
+        "title": "Story of the day: Google reports Gemini 4 source code theft"
+      },
+      {
+        "start": 94.2,
+        "title": "Sovereignty and Europe: EuroHPC"
+      },
+      {
+        "start": 141.9,
+        "title": "Platform: Gemini"
+      },
+      {
+        "start": 199.2,
+        "title": "Quality: Model evaluation"
+      },
+      {
+        "start": 239.5,
+        "title": "Follow-up"
+      },
+      {
+        "start": 259.0,
+        "title": "Number of the day"
+      },
+      {
+        "start": 276.8,
+        "title": "What to watch"
+      },
+      {
+        "start": 305.4,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

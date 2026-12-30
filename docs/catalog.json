@@ -16,6 +16,133 @@
  },
  "episodes": [
   {
+   "date": "2026-12-30",
+   "status": "published",
+   "title": "Gemini code theft and the Helium price test",
+   "summary": "Google reportedly discloses that an intruder copied source code for two Gemini 4 models. Also: Gemini Helium keeps Hydrogen's price but promises fewer output tokens, EuroHPC's Lot 2 gigafactory deadline arrives, and another AI maths proof claim awaits checking. Anthropic's device test now has a scope.",
+   "headlines": [
+    "Google reports Gemini 4 source code theft",
+    "EuroHPC gigafactory tender deadline arrives",
+    "Gemini Helium keeps Hydrogen's price"
+   ],
+   "themes": [
+    "Models and vendors",
+    "Sovereignty and Europe",
+    "Platform",
+    "Quality"
+   ],
+   "topics": [
+    "Google",
+    "Gemini",
+    "EuroHPC",
+    "Sovereign AI infrastructure",
+    "AI cost control",
+    "Model evaluation"
+   ],
+   "page": "episodes/2026-12-30.html",
+   "chapters": [
+    {
+     "start": 0.0,
+     "title": "Opening"
+    },
+    {
+     "start": 17.6,
+     "title": "Story of the day: Google reports Gemini 4 source code theft"
+    },
+    {
+     "start": 94.2,
+     "title": "Sovereignty and Europe: EuroHPC"
+    },
+    {
+     "start": 141.9,
+     "title": "Platform: Gemini"
+    },
+    {
+     "start": 199.2,
+     "title": "Quality: Model evaluation"
+    },
+    {
+     "start": 239.5,
+     "title": "Follow-up"
+    },
+    {
+     "start": 259.0,
+     "title": "Number of the day"
+    },
+    {
+     "start": 276.8,
+     "title": "What to watch"
+    },
+    {
+     "start": 305.4,
+     "title": "Question for your team"
+    }
+   ],
+   "corrections": [],
+   "duration_seconds": 325,
+   "downloads": null,
+   "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-30/episode-2026-12-30.mp3",
+   "spotify_url": "",
+   "sources": [
+    {
+     "title": "The CODEW: Daily News Coverage, December 30, 2026, Gemini Code Theft, Singapore Breach & AI Security Deals",
+     "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-30-2026.html",
+     "primary": false
+    },
+    {
+     "title": "The CODEW: Daily Tech Briefing, December 30, 2026, AI Security Breaches, Memory Market & Rising Cost of AI Debt",
+     "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-30-2026.html",
+     "primary": false
+    },
+    {
+     "title": "The Independent AI: AI news, 30 December 2026",
+     "url": "https://theindependentai.com/news/2026-12-30",
+     "primary": false
+    },
+    {
+     "title": "EuroHPC JU: AI Gigafactories, Tender Specifications",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf",
+     "primary": true
+    },
+    {
+     "title": "Agence Europe: AI Gigafactories, EuroHPC postpones tender submission deadline to 30 December",
+     "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+     "primary": false
+    },
+    {
+     "title": "AI Agent News: Google's December 2026 AI roundup covers Gemini Helium and Titanium models",
+     "url": "https://aiagentnews.io/stories/google-s-december-2026-ai-roundup-covers-gemini-helium-and-titanium-models",
+     "primary": false
+    },
+    {
+     "title": "Welp Magazine: Gemini Updates 2026, month-by-month guide",
+     "url": "https://welpmagazine.com/gemini-updates-december-2026/",
+     "primary": false
+    },
+    {
+     "title": "AIToolsReview: What's the Next Gemini Model? Google's Roadmap (December 2026)",
+     "url": "https://aitoolsreview.co.uk/insights/next-gemini-model",
+     "primary": false
+    },
+    {
+     "title": "RC Labs: AI news for December 30, 2026, 5 updates (citing SiliconANGLE)",
+     "url": "https://daily.rclabs.in/day/2026-12-30",
+     "primary": false
+    },
+    {
+     "title": "MLQ: Anthropic says Claude device test hit under 10% of accounts, deletes data",
+     "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+     "primary": false
+    },
+    {
+     "title": "Daily AI Report: AI News on December 30, 2026",
+     "url": "https://dailyai.report/archive/2026-12-30",
+     "primary": false
+    }
+   ],
+   "transcript": "Good morning, it's Wednesday, December 30. This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI. Today: Google reports Gemini 4 source code theft, EuroHPC gigafactory tender deadline arrives, and Gemini Helium keeps Hydrogen's price.\n\nFirst, the story of the day.\n\nAccording to reports published today, Google has disclosed a breach. An attacker got into a cloud testing environment on December twenty-fourth and twenty-fifth, using a vulnerability involving an employee's credentials. The attacker copied source code for two Gemini 4 models, Hydrogen and Carbon. The reports I found do not say whether model weights, training data or customer data were involved. Nothing I read says Gemini services were interrupted. I could not open Google's own statement, so these details rest on secondary reports.\n\nThe read here: a vendor incident is a platform event, even when customer data is not touched. Source code is not a customer breach, and nothing I found says customers were affected. Still, the entry point was an employee credential, the same class of weakness as the stolen model access covered in a recent episode. For a platform team, three checks. Does the vendor contract promise breach notification, and in what delay? Is the affected model your default route? And has your gateway ever actually failed over to a second vendor, in a test? Worth waiting for Google's own account before drawing conclusions.\n\nNext, Sovereignty and Europe.\n\nEuroHPC's tender specification sets the Lot 2 submission deadline for its AI gigafactories at December thirtieth, 2026. Lot 1 closes on February fourth, 2027. Agence Europe reports the Lot 2 date was moved from December third, and counts at least the fifth delay since the project was presented in February 2025.\n\nWhy it matters: a closed tender is not an award. Evaluation and ranking come next, so gigafactory capacity stays a 2027-and-later story, not something to budget on. For a platform team, nothing to provision today. Worth watching which consortia actually submit, and whether European model builders are named inside them.\n\nNext, Platform.\n\nGoogle's December roundup, as reported by press, says Gemini Helium, launched December eighteenth, matches Gemini Hydrogen on its top intelligence measure with over forty percent fewer output tokens. Google puts the saving on live coding cost at twenty to thirty percent, in internal tests. Trackers list the price as one dollar fifty per million input tokens and seven dollars fifty per million output tokens, the same as Hydrogen. It is rolling out across the Gemini API and Google AI Studio.\n\nReading between the lines: the list price did not move, so any saving depends on fewer output tokens on your own prompts. Output is the expensive side, five times the input rate. Treat Google's figures as a hypothesis. Replay your traffic and compare cost per completed task, with the same thinking level, before moving a default route.\n\nNext, Quality.\n\nSiliconANGLE reports that an anonymous author, who reportedly used AI, posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating from the 1960s. I only saw a summary of the report. It mentions no independent review.\n\nThe bigger picture: this is the second AI maths claim in days, after OpenAI's. The pattern for an evaluation team is the same. Generating a result is cheap, checking it is the bottleneck. Keep your own ground truth, and let nothing vendor-reported or anonymous enter a decision before you replicate it.\n\nA follow-up.\n\nLast time the question was what Anthropic's hidden Claude Desktop device check collected. Per MLQ's account of a Help Center article, it ran December fifteenth to twenty-seventh on under ten percent of accounts, data is being deleted, and the mobile apps carried code for a similar test.\n\nThe number of the day.\n\nTwo hundred thirty million dollars. That is the Series B Positron raised, at a one billion dollar valuation, to compete with Nvidia's AI chips, per dailyai.report. Alternative inference hardware keeps getting funded, though availability is not stated.\n\nWhat to watch.\n\nToday, December thirtieth: EuroHPC's Lot 2 gigafactory tender closes. January first: Gemini Flash introductory prices end, per Google's pricing page, so check that gateway price tables carry an effective date. February fourth: Lot 1 deadline. Ongoing: Google's own account of the Gemini code theft, including whether weights or customer data were involved, Mistral 5 leaving preview, and independent checks of AI maths proofs.\n\nAnd a question for your team.\n\nIf your main model vendor disclosed a breach tonight, what would your gateway do automatically, and who would decide to switch the default route to another vendor?\n\nThat's it for today. Sources are in the episode description. This was Signal in the AI Fog. See you tomorrow."
+  },
+  {
    "date": "2026-12-29",
    "status": "published",
    "title": "The hidden check inside Claude Desktop",

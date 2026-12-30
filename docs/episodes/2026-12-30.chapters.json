@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Opening"
+  },
+  {
+   "startTime": 17.6,
+   "title": "Story of the day: Google reports Gemini 4 source code theft"
+  },
+  {
+   "startTime": 94.2,
+   "title": "Sovereignty and Europe: EuroHPC"
+  },
+  {
+   "startTime": 141.9,
+   "title": "Platform: Gemini"
+  },
+  {
+   "startTime": 199.2,
+   "title": "Quality: Model evaluation"
+  },
+  {
+   "startTime": 239.5,
+   "title": "Follow-up"
+  },
+  {
+   "startTime": 259.0,
+   "title": "Number of the day"
+  },
+  {
+   "startTime": 276.8,
+   "title": "What to watch"
+  },
+  {
+   "startTime": 305.4,
+   "title": "Question for your team"
+  }
+ ]
+}
