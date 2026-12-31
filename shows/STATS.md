@@ -13,6 +13,6 @@ Downloads of each episode's MP3: the catalog site's player, podcast apps reading
 
 | Show | Episodes published | Downloads | Last 7 days | Per episode | Snapshot |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Signal in the AI Fog](signal-in-the-ai-fog/STATS.md) | 53 | 123 | +10 | 2.3 | 2026-12-31 |
+| [Signal in the AI Fog](signal-in-the-ai-fog/STATS.md) | 54 | 123 | +10 | 2.3 | 2026-12-31 |
 | [Signal in the Tax Fog](accounting-news-fr/STATS.md) | 11 | 23 | +2 | 2.1 | 2026-12-31 |
 | [Signal in the HR Fog](hr-news-fr/STATS.md) | 11 | 24 | +2 | 2.2 | 2026-12-31 |
