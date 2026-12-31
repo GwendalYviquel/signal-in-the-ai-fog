@@ -6066,5 +6066,117 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Google confirms the Gemini code theft",
+    "summary": "Google's own account of the Gemini 4 code theft confirms code was copied but is silent on weights. Also: Gemini Flash prices double tomorrow, Mistral 5 Nano and Flash are still previews, and a reported NSA warning on encryption at risk from AI. The number of the day compares Flash with Flash-Lite.",
+    "headlines": [
+      "Google confirms Gemini 4 code theft",
+      "Gemini Flash prices double tomorrow",
+      "Mistral 5 Nano and Flash still previews"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Regulation"
+    ],
+    "topics": [
+      "Google",
+      "Gemini",
+      "Mistral",
+      "Open-weight models",
+      "NVIDIA",
+      "AI cost control",
+      "NSA",
+      "Cryptography"
+    ],
+    "sources": [
+      {
+        "title": "CNBC: Google says attacker stole code of Gemini AI models in cyber breach",
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "primary": false
+      },
+      {
+        "title": "PBS NewsHour: Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+        "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
+        "primary": false
+      },
+      {
+        "title": "The Next Web: Google says an attacker stole code from two Gemini AI models",
+        "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+        "primary": false
+      },
+      {
+        "title": "CBC: Google says hacker stole code of 2 Gemini AI models in data breach",
+        "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071",
+        "primary": false
+      },
+      {
+        "title": "Mistral AI: Mistral 5. Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "primary": true
+      },
+      {
+        "title": "NoLang: Gemini Flash Pricing, API Rates, Free Tier and Real Costs",
+        "url": "https://no-lang.com/en/learn/gemini-flash-pricing",
+        "primary": false
+      },
+      {
+        "title": "ClearContext: I Priced Gemini Flash for January, and Downgrading to the Older Model Saves Nothing",
+        "url": "https://clearcontext.dev/posts/gemini-flash-price-doubles/",
+        "primary": false
+      },
+      {
+        "title": "Digital Applied: Gemini 3.8 Flash Costs the Same Until It Doubles in January",
+        "url": "https://www.digitalapplied.com/blog/gemini-3-8-flash-costs-the-same-until-it-doubles-in-january",
+        "primary": false
+      },
+      {
+        "title": "RC Labs: AI news for December 31, 2026, 11 updates (citing The Next Web)",
+        "url": "https://daily.rclabs.in/day/2026-12-31",
+        "primary": false
+      }
+    ],
+    "published_at": "2026-12-31T04:06:35+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2026-12-31",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2026-12-31/episode-2026-12-31.mp3",
+    "audio_bytes": 5144897,
+    "duration_seconds": 321.56734693877553,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 17.7,
+        "title": "Story of the day: Google confirms Gemini 4 code theft"
+      },
+      {
+        "start": 118.4,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 160.6,
+        "title": "Platform: Gemini"
+      },
+      {
+        "start": 217.4,
+        "title": "Regulation: NSA"
+      },
+      {
+        "start": 256.9,
+        "title": "Number of the day"
+      },
+      {
+        "start": 274.1,
+        "title": "What to watch"
+      },
+      {
+        "start": 301.5,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]

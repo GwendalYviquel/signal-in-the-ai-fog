@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.638
+Good morning, it's Thursday, December 31.
+
+00:00:02.702 --> 00:00:09.458
+This is Signal in the AI Fog, your daily briefing on enterprise AI in production, written and read by AI.
+
+00:00:09.522 --> 00:00:17.564
+Today: Google confirms Gemini 4 code theft, Gemini Flash prices double tomorrow, and Mistral 5 Nano and Flash still previews.
+
+00:00:17.628 --> 00:00:19.430
+First, the story of the day.
+
+00:00:19.494 --> 00:00:30.753
+Google published a blog post on Tuesday, December twenty-ninth, confirming that an attacker copied code from two Gemini 4 models, Hydrogen and Carbon, both publicly available.
+
+00:00:30.818 --> 00:00:40.854
+The intrusion happened on December twenty-fourth and twenty-fifth, in a cloud testing environment, through a vulnerability involving an employee credential.
+
+00:00:40.919 --> 00:00:48.639
+Google says it blocked the access, saw no sign that unreleased models were reached, and is working with law enforcement.
+
+00:00:48.703 --> 00:00:51.727
+Alphabet also reported the incident to the SEC.
+
+00:00:51.792 --> 00:00:58.611
+According to CNBC, Google found no signs of tampering, insider involvement or access to unauthorized data.
+
+00:00:58.676 --> 00:01:04.466
+The statement says copies of code were taken, but does not say whether model weights were.
+
+00:01:04.530 --> 00:01:08.326
+PBS notes it is unclear why Google did not disclose sooner.
+
+00:01:08.391 --> 00:01:14.760
+A Semgrep executive told CBC this is the first publicly known code theft from a leading AI company.
+
+00:01:15.360 --> 00:01:19.065
+The read here: the open question is weights versus code.
+
+00:01:19.132 --> 00:01:23.830
+Until Google answers it, treat the exposure as unknown rather than low.
+
+00:01:23.896 --> 00:01:31.373
+Nothing reported says customer data was touched, so this is a vendor-risk event, not a breach of your own tenant.
+
+00:01:31.439 --> 00:01:34.086
+Still, a platform team can use it today.
+
+00:01:34.152 --> 00:01:38.784
+Check what your contract says about breach notification, and how fast.
+
+00:01:38.850 --> 00:01:41.960
+Check whether this model is your default route.
+
+00:01:42.026 --> 00:01:47.253
+Then test a failover to a second vendor, with real traffic, before you need it.
+
+00:01:47.319 --> 00:01:52.150
+Note the entry point too: an employee credential into a test environment.
+
+00:01:52.216 --> 00:01:57.840
+Your own staging and evaluation environments deserve the same scrutiny as production.
+
+00:01:58.440 --> 00:02:00.186
+Next, Sovereignty and Europe.
+
+00:02:00.247 --> 00:02:05.607
+Mistral announced Mistral 5 Nano and Flash on December seventeenth, nicknamed NemoChonks.
+
+00:02:05.667 --> 00:02:12.231
+Its page describes two open models developed with NVIDIA, available as previews under an open-weight licence.
+
+00:02:12.292 --> 00:02:16.748
+Mistral stresses cyber defence performance and refusal of malicious tasks.
+
+00:02:16.808 --> 00:02:19.940
+I found no announcement that they have left preview.
+
+00:02:20.540 --> 00:02:28.025
+Why it matters: for a team looking for European or open options, a preview is not a production commitment.
+
+00:02:28.096 --> 00:02:35.652
+Before any pilot, ask for the full licence terms, a support commitment and a date for general availability.
+
+00:02:35.722 --> 00:02:40.030
+Then test on your own tasks, not on the cyber defence claims.
+
+00:02:40.630 --> 00:02:41.575
+Next, Platform.
+
+00:02:41.638 --> 00:02:49.643
+Trackers quoting Google's launch post say the introductory price of Gemini 3.8 Flash runs through today, December thirty-first.
+
+00:02:49.706 --> 00:02:57.332
+Until then it costs seventy-five cents per million input tokens and three dollars seventy-five per million output tokens.
+
+00:02:57.395 --> 00:03:04.959
+From January first it costs one dollar fifty per million input tokens and seven dollars fifty per million output tokens.
+
+00:03:05.022 --> 00:03:07.543
+Gemini 3.6 Flash gets the same increase.
+
+00:03:07.606 --> 00:03:14.980
+Gemini 3.5 Flash-Lite stays at thirty cents per million input tokens and two dollars fifty per million output tokens.
+
+00:03:15.580 --> 00:03:21.551
+What this really signals: the launch discount was a price lever, and the bill doubles on a date.
+
+00:03:21.613 --> 00:03:27.771
+Every gateway price table needs an effective date, and every budget forecast needs a second column.
+
+00:03:27.833 --> 00:03:31.690
+Flash-Lite is cheaper, but it is a different capability class.
+
+00:03:31.752 --> 00:03:36.790
+Replay your own traffic and compare cost per completed task before moving routes.
+
+00:03:37.390 --> 00:03:38.458
+Next, Regulation.
+
+00:03:38.520 --> 00:03:49.259
+According to The Next Web, as listed by an AI news tracker today, the US National Security Agency has named the types of encryption that recent AI discoveries put at risk.
+
+00:03:49.322 --> 00:03:52.274
+The report says much of the web relies on them.
+
+00:03:52.337 --> 00:03:58.240
+I could read only a summary, so the algorithms, timelines and recommended actions are unknown.
+
+00:03:58.840 --> 00:04:03.795
+The bigger picture: this follows last week's vendor safeguards on cryptography.
+
+00:04:03.858 --> 00:04:05.363
+Do not act on a summary.
+
+00:04:05.426 --> 00:04:12.451
+Read the original guidance, then ask whether your teams know where those encryption types sit in your own stack.
+
+00:04:12.514 --> 00:04:16.340
+For a platform team, that inventory is likely the first step.
+
+00:04:16.940 --> 00:04:18.366
+The number of the day.
+
+00:04:18.431 --> 00:04:20.829
+About two hundred twenty-one percent.
+
+00:04:20.894 --> 00:04:30.164
+From tomorrow, one million input and one million output tokens on Gemini 3.8 Flash cost nine dollars, against two dollars eighty on Flash-Lite.
+
+00:04:30.229 --> 00:04:34.054
+The gap today is about sixty-one percent, per ClearContext.
+
+00:04:34.118 --> 00:04:35.026
+What to watch.
+
+00:04:35.091 --> 00:04:39.953
+Today, December thirty-first: last day of Gemini Flash introductory prices.
+
+00:04:40.018 --> 00:04:47.019
+January first: the doubled rates apply, so check that your January invoices match your updated price tables.
+
+00:04:47.083 --> 00:04:52.982
+February fourth: EuroHPC's Lot 1 gigafactory tender deadline, per the tender specification.
+
+00:04:53.047 --> 00:05:01.474
+Ongoing: whether Google says if Gemini weights were taken, Mistral 5 leaving preview, and the original NSA guidance on encryption.
+
+00:05:01.539 --> 00:05:03.419
+And a question for your team.
+
+00:05:03.484 --> 00:05:14.439
+On January second, will your cost dashboards show the Gemini Flash price change on the right date, and who owns reconciling the invoice against your updated price table?
+
+00:05:14.504 --> 00:05:15.801
+That's it for today.
+
+00:05:15.865 --> 00:05:18.394
+Sources are in the episode description.
+
+00:05:18.458 --> 00:05:20.403
+This was Signal in the AI Fog.
+
+00:05:20.468 --> 00:05:21.570
+See you tomorrow.
