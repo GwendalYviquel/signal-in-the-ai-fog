@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/episodes.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/episodes/2027-01-01.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/episodes/2026-12-31.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/episodes/2026-12-30.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/episodes/2026-12-29.html</loc></url>
@@ -58,14 +59,18 @@
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/episodes/2026-10-19.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/google.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/gemini.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/ai-cost-control.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/mistral.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/sovereign-ai-infrastructure.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/inference-engines.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/aws.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/eu-ai-act.html</loc></url>
+  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/digital-omnibus.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/open-weight-models.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/nvidia.html</loc></url>
-  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/ai-cost-control.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/nsa.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/cryptography.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/eurohpc.html</loc></url>
-  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/sovereign-ai-infrastructure.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/model-evaluation.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/anthropic.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/gdpr.html</loc></url>
@@ -75,15 +80,12 @@
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/openai.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/microsoft-foundry.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/artificial-analysis.html</loc></url>
-  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/inference-engines.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/amazon.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/model-context-protocol.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/databricks.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/walmart.html</loc></url>
-  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/eu-ai-act.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/deepseek.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/agent-interoperability.html</loc></url>
-  <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/digital-omnibus.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/claude-duet.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/ai-office.html</loc></url>
   <url><loc>https://gwendalyviquel.github.io/signal-in-the-ai-fog/topics/gpu-pricing.html</loc></url>

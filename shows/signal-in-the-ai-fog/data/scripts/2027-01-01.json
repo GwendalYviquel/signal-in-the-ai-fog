@@ -1,0 +1,129 @@
+{
+ "title": "A week of vendor shocks",
+ "summary": "Google's Gemini code theft and a doubled Flash price made this a week of vendor-side shocks for platform teams. Also: a Mistral open-weights date, a managed inference tuning feature from AWS, and the EU AI Act calendar for 2027. A follow-up finds the original NSA encryption advisory.",
+ "headlines": [
+  "Gemini code theft and price doubling in one week",
+  "Mistral Crashtral open weights due January",
+  "EU AI Act high-risk dates in 2027"
+ ],
+ "story_of_the_day": {
+  "theme": "Models and vendors",
+  "facts": "Two vendor-side events reached platform teams this week. On December twenty-ninth, Google's security blog said an attacker exploited a vulnerability involving an employee credential and copied code for two widely available Gemini models from a standalone testing environment, on December twenty-fourth and twenty-fifth. Google has not said whether model weights were taken. The Financial Times, as relayed by The Next Web, reports the FBI is investigating; the FBI would neither confirm nor deny. Separately, Google's model page lists Gemini 3.8 Flash input at seventy-five cents per million tokens through December thirty-first, and one dollar fifty per million tokens from January first, 2027. Trackers list output rising from three dollars seventy-five to seven dollars fifty per million tokens.",
+  "read": "The bigger picture: neither of these was a model quality event. They were vendor operations events, and each landed on your platform on a date you did not choose. One difference matters. The price change was printed on a page for months, so it was scheduled. The theft was not. Treat them as two risk classes. For scheduled risk, keep price tables with effective dates and alert on invoice variance. For unscheduled risk, keep a tested failover route and contract terms on breach notice. Likely next: buyers asking vendors for notice periods on price changes.",
+  "label": "confirmed",
+  "topics": [
+   "Google",
+   "Gemini",
+   "AI cost control"
+  ],
+  "sources": [
+   {
+    "title": "Google: Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "primary": true
+   },
+   {
+    "title": "Google AI for Developers: Gemini 3.8 Flash",
+    "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+    "primary": true
+   },
+   {
+    "title": "The Next Web: FBI investigates theft of Google's Gemini code, Financial Times reports",
+    "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+    "primary": false
+   },
+   {
+    "title": "Helmhub: Gemini 3.8 Flash API prices double on January 1, 2027",
+    "url": "https://ai.helmhubtools.com/guides/gemini-price-change-january-2027/",
+    "primary": false
+   }
+  ]
+ },
+ "segments": [
+  {
+   "theme": "Sovereignty and Europe",
+   "facts": "Mistral's release notes say its Crashtral model gets open weights in January. Mistral's own news page covers the model.",
+   "read": "Reading between the lines: for a buyer, vendor staying power becomes part of the sovereignty case. Ask for continuity terms, such as escrow or open weights, and check the January release actually lands.",
+   "label": "reported",
+   "topics": [
+    "Mistral",
+    "Sovereign AI infrastructure"
+   ],
+   "sources": [
+    {
+     "title": "Mistral AI: Mistral Crash Dynamics (Crashtral)",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "primary": true
+    },
+    {
+     "title": "Releasebot: Mistral Release Notes, December 2026",
+     "url": "https://releasebot.io/updates/mistral",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Platform",
+   "facts": "An AI news tracker lists an AWS announcement from December thirty-first: optimized generative AI inference recommendations are now available on Amazon SageMaker HyperPod clusters. I saw only the headline, so supported models, benchmarks and pricing are unknown.",
+   "read": "What this signals: providers are packaging inference tuning as managed advice. Treat the recommendations as a starting hypothesis. Benchmark them against your own traffic, latency targets and cost per request before changing any serving configuration.",
+   "label": "reported",
+   "topics": [
+    "Inference engines",
+    "AWS"
+   ],
+   "sources": [
+    {
+     "title": "RC Labs: AI news for December 31, 2026, 11 updates",
+     "url": "https://daily.rclabs.in/day/2026-12-31",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "theme": "Regulation",
+   "facts": "Regulation 2026/1744, the Digital Omnibus on AI, entered into force on July twenty-seventh, 2026. According to compliance trackers, it moved Annex III high-risk obligations, covering areas such as employment and credit scoring, to December second, 2027, and Annex I product rules to August second, 2028.",
+   "read": "Why it matters: the deferral is not a cancellation. With under twelve months to the first date, 2027 is the year to inventory systems that touch hiring or staff management, and to build the evaluation evidence a regulator would ask for.",
+   "label": "reported",
+   "topics": [
+    "EU AI Act",
+    "Digital Omnibus"
+   ],
+   "sources": [
+    {
+     "title": "Acompli: AI Omnibus enters into force, high-risk deadlines move to December 2027 and August 2028",
+     "url": "https://acompli.ie/news/ai-omnibus-enters-into-force-july-2026/",
+     "primary": false
+    },
+    {
+     "title": "AI Policy Tracker: EU AI Act after the Digital Omnibus, new 2026 to 2028 deadlines",
+     "url": "https://aipolicytracker.org/guides/eu-ai-act-digital-omnibus-new-deadlines",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "follow_up": {
+  "text": "Last time, the original NSA guidance on encryption was still missing. It is an advisory from December second, by the NSA with CISA and the national cyber director. It says the AI discoveries are not an immediate widespread threat, and urges faster post-quantum migration.",
+  "source": {
+   "title": "Breaking Defense: NSA urges immediate shift to post-quantum encryption for National Security Systems",
+   "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+   "primary": false
+  }
+ },
+ "number_of_the_day": {
+  "text": "One dollar per million tokens per hour. That is the explicit cache storage rate for Gemini 3.8 Flash from January first, 2027, up from fifty cents. Caching did not escape the doubling.",
+  "source": {
+   "title": "Aireiter: Gemini 3.8 Flash API price increase on January 1, 2027",
+   "url": "https://aireiter.com/blog/gemini-3-8-flash-api-price-increase-january-2027",
+   "primary": false
+  }
+ },
+ "what_to_watch": "Today: Gemini Flash doubled rates apply, so reconcile your first invoices against your price tables. January: Mistral says Crashtral open weights arrive, and Mistral 5 Nano and Flash are still previews. February fourth: EuroHPC's Lot 1 gigafactory tender deadline. Ongoing: whether Google says if Gemini weights were taken, and the FBI investigation.",
+ "agenda": [
+  {
+   "date": "2027-02-04",
+   "text": "EuroHPC Lot 1 AI gigafactory tender deadline"
+  }
+ ],
+ "question": "If your main model vendor changed its price, its terms or its security posture next Friday, which of the three would your platform detect first, and who would act?"
+}

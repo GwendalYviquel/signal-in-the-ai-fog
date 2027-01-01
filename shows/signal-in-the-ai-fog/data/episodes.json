@@ -6178,5 +6178,132 @@
         "title": "Question for your team"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "A week of vendor shocks",
+    "summary": "Google's Gemini code theft and a doubled Flash price made this a week of vendor-side shocks for platform teams. Also: a Mistral open-weights date, a managed inference tuning feature from AWS, and the EU AI Act calendar for 2027. A follow-up finds the original NSA encryption advisory.",
+    "headlines": [
+      "Gemini code theft and price doubling in one week",
+      "Mistral Crashtral open weights due January",
+      "EU AI Act high-risk dates in 2027"
+    ],
+    "themes": [
+      "Models and vendors",
+      "Sovereignty and Europe",
+      "Platform",
+      "Regulation"
+    ],
+    "topics": [
+      "Google",
+      "Gemini",
+      "AI cost control",
+      "Mistral",
+      "Sovereign AI infrastructure",
+      "Inference engines",
+      "AWS",
+      "EU AI Act",
+      "Digital Omnibus"
+    ],
+    "sources": [
+      {
+        "title": "Google: Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+        "primary": true
+      },
+      {
+        "title": "Google AI for Developers: Gemini 3.8 Flash",
+        "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+        "primary": true
+      },
+      {
+        "title": "The Next Web: FBI investigates theft of Google's Gemini code, Financial Times reports",
+        "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+        "primary": false
+      },
+      {
+        "title": "Helmhub: Gemini 3.8 Flash API prices double on January 1, 2027",
+        "url": "https://ai.helmhubtools.com/guides/gemini-price-change-january-2027/",
+        "primary": false
+      },
+      {
+        "title": "Mistral AI: Mistral Crash Dynamics (Crashtral)",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "primary": true
+      },
+      {
+        "title": "Releasebot: Mistral Release Notes, December 2026",
+        "url": "https://releasebot.io/updates/mistral",
+        "primary": false
+      },
+      {
+        "title": "RC Labs: AI news for December 31, 2026, 11 updates",
+        "url": "https://daily.rclabs.in/day/2026-12-31",
+        "primary": false
+      },
+      {
+        "title": "Acompli: AI Omnibus enters into force, high-risk deadlines move to December 2027 and August 2028",
+        "url": "https://acompli.ie/news/ai-omnibus-enters-into-force-july-2026/",
+        "primary": false
+      },
+      {
+        "title": "AI Policy Tracker: EU AI Act after the Digital Omnibus, new 2026 to 2028 deadlines",
+        "url": "https://aipolicytracker.org/guides/eu-ai-act-digital-omnibus-new-deadlines",
+        "primary": false
+      },
+      {
+        "title": "Breaking Defense: NSA urges immediate shift to post-quantum encryption for National Security Systems",
+        "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+        "primary": false
+      },
+      {
+        "title": "Aireiter: Gemini 3.8 Flash API price increase on January 1, 2027",
+        "url": "https://aireiter.com/blog/gemini-3-8-flash-api-price-increase-january-2027",
+        "primary": false
+      }
+    ],
+    "published_at": "2027-01-01T04:06:13+01:00",
+    "guid": "GwendalYviquel/signal-in-the-ai-fog#episode-2027-01-01",
+    "audio_url": "https://github.com/GwendalYviquel/signal-in-the-ai-fog/releases/download/episode-2027-01-01/episode-2027-01-01.mp3",
+    "audio_bytes": 4579816,
+    "duration_seconds": 286.24979591836734,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening"
+      },
+      {
+        "start": 17.8,
+        "title": "Story of the day: Gemini code theft and price doubling in one week"
+      },
+      {
+        "start": 106.5,
+        "title": "Sovereignty and Europe: Mistral"
+      },
+      {
+        "start": 130.7,
+        "title": "Platform: Inference engines"
+      },
+      {
+        "start": 167.9,
+        "title": "Regulation: EU AI Act"
+      },
+      {
+        "start": 209.1,
+        "title": "Follow-up"
+      },
+      {
+        "start": 228.0,
+        "title": "Number of the day"
+      },
+      {
+        "start": 241.9,
+        "title": "What to watch"
+      },
+      {
+        "start": 266.1,
+        "title": "Question for your team"
+      }
+    ]
   }
 ]
